@@ -48,15 +48,19 @@ _REMOTO = re.compile(
 _NAO_REMOTO = re.compile(r"(?:not|no|never) (?:a |an |offer(?:ed)? |available |possible )?(?:fully )?(?:remote|online|virtual)|in[- ]person (?:program|only|fellowship|internship)|relocat")
 REGIOES = {
     "africa": r"\bafrican?s?\b|nigeri|kenya|ghana|uganda|tanzania|ethiopia|rwanda|south africa|zambia|zimbabwe|senegal|cameroon",
-    "asia": r"\basian?\b|\basean\b|\bindian?\b|pakistan|bangladesh|nepal|sri lanka|indonesia|philippin|vietnam|malaysia",
-    "europe": r"\beuropean?\b|\beu (?:citizens|students|residents)|ukrain|balkan",
+    "asia": r"\basia(?:ns?)?\b|\basean\b|\bindia(?:ns?)?\b|pakistan|bangladesh|nepal|sri lanka|indonesia|philippin|vietnam|malaysia",
+    "europe": r"\beurope(?:ans?)?\b|\beu (?:citizens|students|residents)|ukrain|balkan",
     "latam": r"latin america|south america|central america|caribbean|\bbrazil|mexic|colombia|argentin|\bchile|\bperu\b",
     "mena": r"\bmena\b|middle east|\barab\b|north africa",
     "namerica": r"\bu\.?s\.? (?:students|citizens|residents)|\bcanadians?\b|north america",
     "oceania": r"\boceania\b|\bpacific island|new zealand|\baustralians?\b",
 }
 _RREG = {k: re.compile(v) for k, v in REGIOES.items()}
-_PARA_QUEM = re.compile(r"\b(?:for|to|from)\b (?:young |emerging |aspiring |early[- ]career |women |female |the |all |outstanding |final[- ]year )*(.{0,60})")
+_GENTE = r"students?|applicants?|people|citizens?|youths?|women|professionals?|leaders?|journalists?|researchers?|founders?|entrepreneurs?|artists?|writers?|scholars?|graduates?"
+# "to" sozinho é destino da viagem, e "from" sem gente antes é quem paga: nenhum dos dois diz quem pode
+_PARA_QUEM = re.compile(
+    rf"\b(?:for|(?:open|available|offered) to|(?:{_GENTE}) from)\b (?:young |emerging |aspiring |early[- ]career |women |female |the |all |outstanding |final[- ]year )*(?=(.{{0,60}}))")
+_DESTINO = re.compile(r" (?:to|travel|trip) .*|\b(?:international|global|worldwide)\b.*")
 
 
 def lugar(pagina: str, tipo: str) -> str | None:
@@ -69,7 +73,7 @@ def lugar(pagina: str, tipo: str) -> str | None:
 def regioes(titulo: str) -> list[str]:
     """Só quando o título diz para quem é ("for young Africans"). Lugar onde acontece não conta."""
     t = normal(titulo)
-    quem = " | ".join(m[1] for m in _PARA_QUEM.finditer(t)) + " | " + (t if re.search(r"\b(?:african|asian|european|latin american|arab) (?:women|youth|students|professionals|leaders|storytell|journalis|entrepreneur)", t) else "")
+    quem = " | ".join(_DESTINO.sub("", m[1]) for m in _PARA_QUEM.finditer(t)) + " | " + (t if re.search(r"\b(?:african|asian|european|latin american|arab) (?:women|youth|students|professionals|leaders|storytell|journalis|entrepreneur)", t) else "")
     return [k for k, rx in _RREG.items() if rx.search(quem)]
 
 

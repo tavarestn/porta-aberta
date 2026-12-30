@@ -298,6 +298,11 @@ def test_lugar_do_programa(texto, tipo, esperado):
 @pytest.mark.parametrize("titulo,esperado", [
     ("Hyundai Scholarships 2027 for young Africans to study at SOAS, UK", ["africa"]), ("Leadership Camp 2027 in Africa", []), ("Global Youth Prize 2027", []),
     ("Tech Fellowship 2027: Applications Open for African Women", ["africa"]), ("Fellowship for journalists from Latin America", ["latam"]), ("European Investment Bank Prize 2027", []),
+    # destino da viagem não é regra de quem pode
+    ("Leadership Camp 2027 (Fully Funded to Nairobi, Kenya)", []), ("Fully Funded trip to Indonesia for students worldwide", []), ("Youth Summit 2027: travel to Brazil", []),
+    ("Scholarships for international students in South Africa", []), ("Exchange for Europeans to South Africa", ["europe"]), ("Fully Funded to Kenya for young Africans", ["africa"]),
+    ("Grant open to African founders", ["africa"]), ("Fellowship for women in Africa", ["africa"]),
+    ("Research grant from the European Union", []), ("Grants for artists from Latin America to travel to Europe", ["latam"]), ("Award for students from Kenya", ["africa"]),
 ])
 def test_regiao_so_quando_o_titulo_diz(titulo, esperado):
     assert oficial.regioes(titulo) == esperado
