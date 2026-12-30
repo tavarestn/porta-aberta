@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-30T15:41:13Z",
+ "atualizado": "2026-12-30T16:30:16Z",
  "dia": "2026-12-30",
- "novas": 3,
+ "novas": 0,
  "encerradas": 0,
  "fontes": [
   {
@@ -30,9 +30,10 @@
   },
   {
    "nome": "Opportunities for Youth",
-   "ok": true,
-   "lidos": 10,
-   "aproveitados": 3
+   "ok": false,
+   "lidos": 0,
+   "aproveitados": 0,
+   "erro": "HTTPError"
   },
   {
    "nome": "Opportunity Desk",
