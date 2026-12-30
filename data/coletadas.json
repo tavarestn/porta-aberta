@@ -1,1 +1,815 @@
-[]
+[
+ {
+  "id": "58e6710b18ad",
+  "titulo": "Estágio na Dell paga R$ 2.150 e fecha em 30 de dezembro",
+  "link": "https://casado.dev/carreira/estagio-dell-compras-dados-hortolandia-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": "2026-12-30",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "ea30fc0f8819",
+  "titulo": "Ifes Serra tem 30 vagas gratuitas em equipamentos biomédicos",
+  "link": "https://casado.dev/cursos/curso-tecnico-equipamentos-biomedicos-ifes-serra-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2026-12-31",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "a8ac7b421dde",
+  "titulo": "Bosch abre jovem aprendiz em soluções digitais para PcD em Campinas",
+  "link": "https://casado.dev/carreira/jovem-aprendiz-bosch-solucoes-digitais-campinas-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-27",
+  "prazo": "2027-01-03",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "2789eb3050bf",
+  "titulo": "Senac Sergipe tem cursos gratuitos de tecnologia em seis cidades",
+  "link": "https://casado.dev/cursos/cursos-gratuitos-tecnologia-senac-sergipe-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-03",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "9f7ee6c60798",
+  "titulo": "Commonwealth Young Leaders Fellowship 2027",
+  "link": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-05",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "7f4ed20315c8",
+  "titulo": "Unicamp abre 200 vagas gratuitas em inovação para pós",
+  "link": "https://casado.dev/cursos/disciplina-inovacao-gratuita-unicamp-pos-graduacao-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-05",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "406ff5fdda6e",
+  "titulo": "Bolsa Behring paga até R$ 1.700 para cursar computação",
+  "link": "https://casado.dev/carreira/bolsas-behring-scholars-computacao-universidade-publica-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-07",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "1b04543874d2",
+  "titulo": "Pós-graduação em liderança climática do Insper abre bolsas integrais para a turma de 2027",
+  "link": "https://www.estudarfora.org.br/pos-graduacao-em-lideranca-climatica-insper/",
+  "fonte": "Estudar Fora",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "publicado": "2026-12-15",
+  "prazo": "2027-01-07",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "51c948624eb3",
+  "titulo": "Bootcamp DXC de agentes de IA tem 5 mil bolsas na DIO",
+  "link": "https://casado.dev/cursos/bootcamp-dxc-agentes-ia-dio-bolsas-gratuitas-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bootcamp",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-10",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "0a1d916d30f0",
+  "titulo": "Qualifica SP abre 500 vagas gratuitas em cursos online de 40 horas",
+  "link": "https://casado.dev/cursos/cursos-gratuitos-qualifica-sp-trampolim-marketing-digital-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-10",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "adc94c9285d9",
+  "titulo": "The Earth Prize: A Global Environmental Sustainability Competition for Students($100,000+ in prizes)",
+  "link": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-10",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "0955f33c8229",
+  "titulo": "HOTMILK PUCPR tem 10 bolsas de pesquisa para graduação em IA",
+  "link": "https://casado.dev/carreira/bolsas-pesquisa-graduacao-hotmilk-pucpr-inteligencia-artificial-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-15",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "58f1683b76af",
+  "titulo": "Cosmo Hacks paga US$ 1.700 em dinheiro para estudante em hackathon online",
+  "link": "https://casado.dev/eventos/hackathon-cosmo-hacks-estudantes-premio-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2026-12-27",
+  "prazo": "2027-01-18",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "18c4c1db848b",
+  "titulo": "Petrópolis abre 20 vagas gratuitas em operador de computador com certificado Firjan Senai",
+  "link": "https://casado.dev/cursos/curso-gratuito-operador-computador-etic-petropolis-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-27",
+  "prazo": "2027-01-18",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "6851ee086c33",
+  "titulo": "Estágio Einstein tem Trilha Tech com bolsa de R$ 2.788 em São Paulo",
+  "link": "https://casado.dev/carreira/estagio-einstein-trilha-tech-dados-ia-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-20",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "a08c20f15516",
+  "titulo": "Nossa Bolsa tem 1.009 bolsas integrais e aceita ADS no ES",
+  "link": "https://casado.dev/carreira/bolsas-integrais-nossa-bolsa-espirito-santo-ads-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-20",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "7a92fba73c46",
+  "titulo": "Senac Cornélio Procópio tem 12 vagas gratuitas em informática",
+  "link": "https://casado.dev/cursos/curso-gratuito-informatica-senac-cornelio-procopio-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-25",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "55852b2e7104",
+  "titulo": "Belo Horizonte tem 15 vagas gratuitas em curso de IA até 29 de janeiro",
+  "link": "https://casado.dev/cursos/curso-gratuito-inteligencia-artificial-belo-horizonte-vagas-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-29",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "a43aed3a9c75",
+  "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
+  "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+  "fonte": "Agência Brasil",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "medio",
+   "graduacao"
+  ],
+  "publicado": "2026-12-18",
+  "prazo": "2027-01-29",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "c3a8aef3d274",
+  "titulo": "Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027",
+  "link": "https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "projeto",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-30",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "19f6cf7c26ce",
+  "titulo": "Desafio Roblox gratuito recebe jogos de jovens até 31 de janeiro",
+  "link": "https://casado.dev/eventos/desafio-expedicao-roblox-jovens-jogos-cultura-brasileira-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-31",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "79f913916d38",
+  "titulo": "Estágio na Eldorado Brasil tem 25 vagas e aceita tecnologia até 31 de janeiro",
+  "link": "https://casado.dev/carreira/estagio-eldorado-brasil-super-talentos-tecnologia-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-31",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "73ef2025453d",
+  "titulo": "PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers",
+  "link": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-31",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "2bf5028e4c62",
+  "titulo": "UNESCO-UNEVOC TVET Leadership Programme 2027: Global Systems Change Training for Mid- and Senior-Level TVET Leaders",
+  "link": "https://opportunitiesforyouth.org/2026/12/28/unesco-unevoc-tvet-leadership-programme-2027-global-systems-change-training-for-mid-and-senior-level-tvet-leaders/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": "2027-01-31",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "9ffeb2208fef",
+  "titulo": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
+  "link": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-02-12",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "51eff05a4654",
+  "titulo": "Inscrições abertas para centenas de bolsas integrais de graduação e pós na Hungria",
+  "link": "https://www.estudarfora.org.br/stipendium-hungaricum-bolsas-hungria/",
+  "fonte": "Estudar Fora",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "publicado": "2026-12-21",
+  "prazo": "2027-02-16",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "92cfbfc56cf0",
+  "titulo": "Policy Leader Fellowship 2027–2028 at the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Nationalities)",
+  "link": "https://opportunitiesforyouth.org/2026/12/29/policy-leader-fellowship-2027-2028-at-the-european-university-institute-eui-10-month-residential-fellowship-in-florence-italy-fully-funded-open-to-all-nationalities/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-02-22",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "3863124bd327",
+  "titulo": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe",
+  "link": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-03-01",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "1ca23bd96d69",
+  "titulo": "Eisenhower Fellowships USA Program 2027",
+  "link": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-03-01",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "cce07c385c45",
+  "titulo": "Senai-DF abre 6.465 vagas gratuitas com Python e IA",
+  "link": "https://casado.dev/cursos/cursos-gratuitos-senai-df-python-inteligencia-artificial-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-03-15",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "024571f56627",
+  "titulo": "Estude na University College London com bolsas integrais",
+  "link": "https://www.estudarfora.org.br/como-estudar-na-university-college-london-com-bolsas-de-estudo-integrais/",
+  "fonte": "Estudar Fora",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "publicado": "2026-12-16",
+  "prazo": "2027-05-22",
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "9f0c64742a59",
+  "titulo": "Afya abre 5 mil bolsas gratuitas em bootcamp de agentes de IA na DIO",
+  "link": "https://casado.dev/cursos/bootcamp-afya-agentes-ia-dio-bolsas-gratuitas-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bootcamp",
+  "nivel": [],
+  "publicado": "2026-12-27",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "961035fdb223",
+  "titulo": "As Melhores Bolsas de Estudo com Inscrições Abertas em Dezembro",
+  "link": "https://www.estudarfora.org.br/melhores-bolsas-com-inscricoes-abertas/",
+  "fonte": "Estudar Fora",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "publicado": "2026-12-21",
+  "prazo": null,
+  "lista": true,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "76c694f5d50a",
+  "titulo": "Atualização de cursos gratuitos de tecnologia: guia prático para devs",
+  "link": "https://casado.dev/cursos/atualizacao-de-cursos-gratuitos-de-tecnologia-guia-pratico-para-devs",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "eee2e7dbe42d",
+  "titulo": "Bolsas Erasmus Mundus 2027 para fazer mestrado na Europa com tudo pago",
+  "link": "https://partiuintercambio.org/bolsas-erasmus-mundus-para-fazer-mestrado-na-europa/",
+  "fonte": "Partiu Intercâmbio",
+  "idioma": "pt",
+  "tipo": "exterior",
+  "nivel": [
+   "pos"
+  ],
+  "publicado": "2026-12-07",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "a68c6f84d640",
+  "titulo": "Bolsas de estudo para fazer intercâmbio gratuito e estudar fora para brasileiros em 2027",
+  "link": "https://partiuintercambio.org/bolsas-de-estudo-2026-intercambio-gratuito/",
+  "fonte": "Partiu Intercâmbio",
+  "idioma": "pt",
+  "tipo": "exterior",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "publicado": "2026-12-07",
+  "prazo": null,
+  "lista": true,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "4a863fd7c8d9",
+  "titulo": "CI&T abre 5 mil bolsas gratuitas em bootcamp de GenAI na DIO",
+  "link": "https://casado.dev/cursos/bootcamp-ci-t-jornada-genai-dio-bolsas-gratuitas-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bootcamp",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "9a6d93a67cf7",
+  "titulo": "Campina Grande abre 150 vagas gratuitas em Python e IA nas férias",
+  "link": "https://casado.dev/cursos/cursos-gratuitos-ferias-campina-grande-python-ia-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "ad8d1b09481d",
+  "titulo": "Concurso de São Miguel do Tapuio tem técnico em TI a R$ 2.432",
+  "link": "https://casado.dev/carreira/concurso-sao-miguel-do-tapuio-tecnico-ti-salario-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "05d17db6f09d",
+  "titulo": "Estágio em QA na WayCarbon paga bolsa de R$ 1.750 para pessoas negras",
+  "link": "https://casado.dev/carreira/estagio-qa-waycarbon-bolsa-vaga-afirmativa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "70c771ebe7ee",
+  "titulo": "Estágio em TI no CNA paga bolsa de R$ 1.500 no Rio de Janeiro",
+  "link": "https://casado.dev/carreira/estagio-ti-cna-idiomas-bolsa-rio-de-janeiro-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "c9b464f32803",
+  "titulo": "Estágio em TI no Tecon Suape paga bolsa de R$ 1.612 em Ipojuca",
+  "link": "https://casado.dev/carreira/estagio-ti-tecon-suape-bolsa-ipojuca-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "4f3188c11f72",
+  "titulo": "Estágio em ciência de dados no Sistema Indústria paga R$ 2.390",
+  "link": "https://casado.dev/carreira/estagio-ciencia-dados-sistema-industria-brasilia-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "c6433f54fd54",
+  "titulo": "Estágio na Globo tem perfil de tecnologia, dados e IA em seis capitais",
+  "link": "https://casado.dev/carreira/estagio-globo-tecnologia-dados-ia-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "9185e4c1edb0",
+  "titulo": "Frostbyte abre hackathon gratuito de IA em saúde para estudante em janeiro",
+  "link": "https://casado.dev/eventos/hackathon-frostbyte-ia-saude-estudantes-premio-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2026-12-27",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "ab052ea45695",
+  "titulo": "Hackathon de vibecoding paga US$ 8 mil em dinheiro",
+  "link": "https://casado.dev/eventos/hackathon-ai-vibecoding-premio-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "ddadba261b49",
+  "titulo": "IFG abre especialização gratuita em prédios inteligentes com 30 vagas",
+  "link": "https://casado.dev/cursos/especializacao-gratuita-telecomunicacoes-predios-inteligentes-ifg-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [
+   "pos"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "74bfb7185740",
+  "titulo": "Imersão da ANPD paga até R$ 10 mil por solução de IA generativa",
+  "link": "https://casado.dev/carreira/programa-imersao-anpd-premio-ia-generativa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "7b0ee1dd18a2",
+  "titulo": "Jovem aprendiz em Jaguariúna tem 130 vagas e salário de R$ 1.621",
+  "link": "https://casado.dev/carreira/jovem-aprendiz-jaguariuna-multinacional-tecnologia-salario-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "13780f495580",
+  "titulo": "Niterói tem cursos gratuitos de Python e web abertos",
+  "link": "https://casado.dev/cursos/cursos-gratuitos-python-web-niteroi-plataforma-digital-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "216f1a7f34ef",
+  "titulo": "Organisation for Economic Co-operation and Development (OECD) Internships 2027",
+  "link": "https://opportunitydesk.org/2026/12/29/oecd-internships-2027/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "1e8eb6de965d",
+  "titulo": "PUC-Rio abre imersão gratuita de IA para ensino médio",
+  "link": "https://casado.dev/cursos/cursos-imersao-gratuitos-puc-rio-ia-ensino-medio-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-28",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "99625c903509",
+  "titulo": "Rede pública do DF abre cursos técnicos gratuitos com informática e sistemas",
+  "link": "https://casado.dev/cursos/cursos-tecnicos-gratuitos-seedf-desenvolvimento-sistemas-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "e5b4b11b9612",
+  "titulo": "Senac Cachoeiro tem curso gratuito de automação com IA em janeiro",
+  "link": "https://casado.dev/cursos/curso-gratuito-automacao-inteligencia-artificial-senac-cachoeiro-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "445a2f235f05",
+  "titulo": "Türkiye Bursları: bolsas integrais do governo turco para graduação, mestrado e doutorado",
+  "link": "https://www.estudarfora.org.br/turkiye-burslari-bolsas-integrais-do-governo-turco/",
+  "fonte": "Estudar Fora",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "ad4c88f988f9",
+  "titulo": "Valgroup abre estágio de dados e IA em Lorena sem exigir código",
+  "link": "https://casado.dev/carreira/estagio-dados-inteligencia-artificial-valgroup-lorena-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "e14599aea899",
+  "titulo": "What Scholarship Applications Don’t Always Capture: The Value of Community Leadership Through Sports",
+  "link": "https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ },
+ {
+  "id": "e2ce7def4518",
+  "titulo": "Yale e Instituto Trajetórias anunciam novas bolsas de mestrado para brasileiros",
+  "link": "https://www.estudarfora.org.br/yale-trajetorias-bolsas/",
+  "fonte": "Estudar Fora",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "pos"
+  ],
+  "publicado": "2026-12-15",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-29"
+ }
+]
