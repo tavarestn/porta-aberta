@@ -21,7 +21,7 @@ def atualizar(raiz: Path, hoje: date | None = None, baixar: Callable[[str], byte
     for f in fontes:
         try:
             lidos = feeds.ler(baixar(f["feed"]))
-            ok = [o for o in (base.converter(i, f, hoje) for i in lidos) if o]
+            ok = [] if f.get("so_global") else [o for o in (base.converter(i, f, hoje) for i in lidos) if o]     # a versão em português não muda
             novas += ok
             itens += [(i, f) for i in lidos]
             situacao.append({"nome": f["nome"], "ok": bool(lidos), "lidos": len(lidos), "aproveitados": len(ok)})
@@ -36,12 +36,22 @@ def atualizar(raiz: Path, hoje: date | None = None, baixar: Callable[[str], byte
     return pub
 
 
+def relatorio(r: dict) -> str:
+    """O que o robô não resolve sozinho, em Markdown. Vazio quando está tudo certo."""
+    linhas = [f"- Fonte fora do ar: {f['nome']} ({f.get('erro', 'feed vazio')})" for f in r["fontes"] if not f["ok"]]
+    linhas += [f"- {x}" for x in r.get("global", {}).get("graves", [])]
+    return "O robô precisa de uma pessoa nestes pontos. Esta lista se atualiza sozinha e a issue fecha quando tudo se resolve.\n\n" + "\n".join(linhas) + "\n" if linhas else ""
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="porta-aberta")
     p.add_argument("comando", choices=["atualizar"])
     p.add_argument("--raiz", type=Path, default=Path.cwd())
+    p.add_argument("--relatorio", type=Path, help="grava aqui o que precisa de uma pessoa")
     a = p.parse_args(argv)
     r = atualizar(a.raiz)
+    if a.relatorio:
+        a.relatorio.write_text(relatorio(r), "utf-8")
     for f in r["fontes"]:
         print(f"{'ok ' if f['ok'] else 'ERRO'} {f['nome']}: {f['lidos']} lidos, {f['aproveitados']} aproveitados {f.get('erro', '')}")
     print(f"{r['total']} abertas, {r['novas']} novas, {r['encerradas']} encerradas")

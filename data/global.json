@@ -18,7 +18,8 @@
    "January 4, 2027",
    "capped at $2,000",
    "capped at $1,500"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "nlnet",
@@ -40,7 +41,8 @@
    "Next deadline: January 3rd 2027",
    "€ 5 000 and € 50 000",
    "European dimension"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "rji",
@@ -49,18 +51,20 @@
   "url": "https://rjionline.org/about-rji-fellowships/",
   "kind": "fellowship",
   "gives": "US$75,000 or US$100,000 to build a free, open tool for newsrooms.",
-  "who": "Journalists, developers and news organizations with a tool or product idea.",
-  "where": "some",
+  "who": "Anyone with a tool or product idea for newsrooms, in any country. You do not need to be a journalist.",
+  "where": "worldwide",
   "for": [
    "other"
   ],
   "deadline": "2027-01-08",
-  "note": "The page sets no country rule. Ask first if you live outside the US.",
+  "note": "Eight months, remote, from June 28, 2027. They pay for the trips to Missouri.",
   "evidence": [
    "Deadline to apply is January 8, 2027",
    "$75,000 stipend",
-   "$100,000 stipend"
-  ]
+   "$100,000 stipend",
+   "You can be located anywhere"
+  ],
+  "place": "home"
  },
  {
   "id": "mpia",
@@ -80,7 +84,8 @@
    "January 14th, 2027",
    "1000€/month",
    "anywhere in the world"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "hansen",
@@ -108,7 +113,8 @@
      "20-25 years old on July 1, 2027"
     ]
    }
-  ]
+  ],
+  "place": "trip"
  },
  {
   "id": "kth",
@@ -126,7 +132,8 @@
   "evidence": [
    "15 January 2027: Application closes",
    "full tuition fee"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "kuleuven",
@@ -145,7 +152,8 @@
    "15 January 2027",
    "€ 13,200",
    "All nationalities are eligible"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "si-global",
@@ -166,6 +174,14 @@
    "15 January 2027",
    "SEK 12,000",
    "34 eligible countries"
+  ],
+  "place": "move",
+  "from": [
+   "africa",
+   "asia",
+   "europe",
+   "latam",
+   "mena"
   ]
  },
  {
@@ -186,7 +202,8 @@
   "evidence": [
    "Jan 30, 2027",
    "up to $5,000 per fellow"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "mbz",
@@ -208,7 +225,8 @@
    "Opens 04/01/27",
    "Closes 31/01/27",
    "without discrimination based on region or species"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "radboud",
@@ -228,7 +246,8 @@
    "31 January 2027",
    "€2,771",
    "non-EU/non-EEA passport"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "acfe",
@@ -247,7 +266,8 @@
   "evidence": [
    "Application Deadline - February 1, 2027",
    "$10,000, $7,500, $5,000 and $2,000"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "amgen-eu",
@@ -265,6 +285,10 @@
   "evidence": [
    "APPLICATION DEADLINE: 1 February 2027",
    "undergraduate students"
+  ],
+  "place": "move",
+  "from": [
+   "europe"
   ]
  },
  {
@@ -286,7 +310,8 @@
   "evidence": [
    "Deadline: February 1, 2027",
    "500 - 5,000 USD"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "pycon-us",
@@ -306,7 +331,8 @@
   "evidence": [
    "February 19, 2027: Travel grant applications close",
    "May 12 - May 16, 2027"
-  ]
+  ],
+  "place": "trip"
  },
  {
   "id": "isoc-research",
@@ -327,7 +353,8 @@
    "Closes 25 February 2027",
    "US$200,000",
    "US$500,000"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "jjwbgsp",
@@ -348,6 +375,15 @@
   "evidence": [
    "January 18 to February 26, 2027",
    "monthly living stipend, round-trip airfare"
+  ],
+  "place": "move",
+  "from": [
+   "africa",
+   "asia",
+   "europe",
+   "latam",
+   "mena",
+   "oceania"
   ]
  },
  {
@@ -369,7 +405,8 @@
    "February 28, 2027",
    "$250K Cash prize for winner",
    "$25,000 USD"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "boell",
@@ -389,7 +426,8 @@
   "evidence": [
    "15 January 2027 until 1 March 2027",
    "completed their first degree abroad"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "gsoc",
@@ -411,7 +449,8 @@
    "March 15 - 18:00 UTC",
    "March 30 - 18:00 UTC",
    "2027 Timeline"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "twente",
@@ -429,7 +468,8 @@
   "evidence": [
    "1 April 2027",
    "€ 3,000 - € 22,000"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "lse-gss",
@@ -448,7 +488,8 @@
    "22 April 2027",
    "£5,000 to £20,000",
    "Home and Overseas"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "epfl-ic",
@@ -467,7 +508,8 @@
   "evidence": [
    "28th November 2027",
    "CHF 1,800"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "kaust-vsrp",
@@ -487,7 +529,8 @@
    "USD $1000 Monthly Stipend",
    "Airfare to KAUST and back",
    "All year round"
-  ]
+  ],
+  "place": "move"
  },
  {
   "id": "thiel",
@@ -507,7 +550,8 @@
    "$250,000",
    "22 or younger",
    "we accept applications year round"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "floss-fund",
@@ -528,7 +572,8 @@
    "up to $100,000 in one year",
    "minimum of $10,000",
    "Individuals, projects, groups"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "otf-iff",
@@ -548,7 +593,8 @@
    "rolling basis",
    "between $10,000 and $900,000",
    "irrespective of nationality"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "pulitzer-data",
@@ -567,7 +613,8 @@
    "rolling basis",
    "$10,000-20,000",
    "journalists around the world"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "pulitzer-ai",
@@ -586,7 +633,8 @@
    "rolling basis",
    "Staff and freelance journalists are eligible",
    "hard costs"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "awesome",
@@ -606,7 +654,8 @@
   "evidence": [
    "We award $1,000 grants every month",
    "no strings attached"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "unitary",
@@ -625,7 +674,8 @@
   "deadline": null,
   "evidence": [
    "$4k cash grants to quantum tech projects"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "bluedot-rapid",
@@ -646,7 +696,8 @@
    "Up to $20k",
    "About 15 minutes",
    "AI safety or biosecurity"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "bluedot-seed",
@@ -665,7 +716,8 @@
   "evidence": [
    "$20k–$200k",
    "6–12 months"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "ea-ai",
@@ -684,7 +736,8 @@
   "evidence": [
    "We are always open to applications",
    "$10k-$150k"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "coefficient-career",
@@ -704,7 +757,8 @@
   "evidence": [
    "rolling basis",
    "open to applicants in any country"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "clr-fund",
@@ -723,7 +777,8 @@
   "evidence": [
    "rolling basis",
    "academic institutions or individuals"
-  ]
+  ],
+  "place": "home"
  },
  {
   "id": "magic-monero",
@@ -744,6 +799,120 @@
    "rolling basis",
    "5,000 to 20,000 USD",
    "regardless of educational attainment"
-  ]
+  ],
+  "place": "home"
+ },
+ {
+  "id": "awesome-disability",
+  "title": "Awesome Disability grants",
+  "org": "Awesome Foundation",
+  "url": "https://www.awesomefoundation.org/en/chapters/disability",
+  "kind": "project",
+  "gives": "US$1,000 for one project a month, no strings attached.",
+  "who": "Anyone with a project that benefits disabled people. Projects led by disabled people come first.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "note": "Send it between the 1st and the 10th of any month, in English.",
+  "evidence": [
+   "between the 1st and the 10th of every month",
+   "anywhere in the world",
+   "$1,000 grants"
+  ],
+  "place": "home"
+ },
+ {
+  "id": "goodwork-hackathon",
+  "title": "Data for Good Work hackathon",
+  "org": "ClickHouse, AWS and Langfuse",
+  "url": "https://globalhackathon.clickhouse.com/",
+  "kind": "prize",
+  "gives": "One winner per region gets a paid trip to an AWS Summit or US$5,000. Other prizes go from US$500 to US$2,500.",
+  "who": "People aged 18 or over with an account at ClickHouse, AWS or Langfuse. Some countries are excluded, including China, Vietnam and Russia.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-02-05",
+  "note": "Online, from January 4. All code has to be new.",
+  "evidence": [
+   "Jan 4 – Feb 5, 2027",
+   "$5,000 cash prize",
+   "Anyone 18 or older"
+  ],
+  "place": "home"
+ },
+ {
+  "id": "kubecon-eu-travel",
+  "title": "KubeCon Europe travel fund",
+  "org": "Cloud Native Computing Foundation",
+  "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/attend/scholarships-travel-funding/",
+  "kind": "travel",
+  "gives": "Pays back flights, hotel and airport transfers for the event in Barcelona.",
+  "who": "Active members of the cloud native community who could not go without support.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-01-18",
+  "note": "You pay first and get the money after the event.",
+  "evidence": [
+   "18 January 2027",
+   "Economy airfare or train tickets"
+  ],
+  "place": "trip"
+ },
+ {
+  "id": "mlh-fellowship",
+  "title": "MLH Fellowship",
+  "org": "Major League Hacking",
+  "url": "https://fellowship.mlh.io/",
+  "kind": "internship",
+  "gives": "A stipend to work on open source projects for 12 weeks with a mentor.",
+  "who": "People starting out in software. Check the age and country rules in their FAQ.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "note": "Reviewed for the next start dates. The amount is not on the page.",
+  "evidence": [
+   "fully remote, 12-week",
+   "educational stipend",
+   "upcoming start dates"
+  ],
+  "place": "home"
+ },
+ {
+  "id": "drivendata",
+  "title": "DrivenData competitions",
+  "org": "DrivenData",
+  "url": "https://www.drivendata.org/competitions/",
+  "kind": "prize",
+  "gives": "Cash prizes for data and machine learning work on health, climate and education problems.",
+  "who": "Anyone who works with data. Each contest has its own country rules.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "note": "Each contest has its own deadline.",
+  "evidence": [
+   "in prize money",
+   "Compete for prizes"
+  ],
+  "place": "home"
  }
 ]

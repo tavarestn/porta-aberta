@@ -283,3 +283,100 @@ def test_lista_global_bem_formada():
         assert o["url"].startswith("https://") and o["evidence"] and o["gives"] and o["who"]
         assert o["kind"] in {"project", "scholarship", "fellowship", "travel", "internship", "prize"} and o["where"] in {"worldwide", "some"}
         assert o["deadline"] is None or date.fromisoformat(o["deadline"])
+
+
+# ---------- v0.3: de casa, região, prazo renovado ----------
+@pytest.mark.parametrize("texto,tipo,esperado", [
+    ("A fully remote, 12-week program with a stipend.", "fellowship", "home"), ("The competition is held entirely online.", "prize", "home"),
+    ("Online hackathon with cash prizes", "prize", "home"), ("This is an in-person program. Online competition archive.", "prize", None),
+    ("The role is not remote.", "internship", None), ("Work remotely or relocate to Berlin.", "fellowship", None), ("Flights and hotel are paid.", "travel", "trip"),
+])
+def test_lugar_do_programa(texto, tipo, esperado):
+    assert oficial.lugar(texto, tipo) == esperado
+
+
+@pytest.mark.parametrize("titulo,esperado", [
+    ("Hyundai Scholarships 2027 for young Africans to study at SOAS, UK", ["africa"]), ("Leadership Camp 2027 in Africa", []), ("Global Youth Prize 2027", []),
+    ("Tech Fellowship 2027: Applications Open for African Women", ["africa"]), ("Fellowship for journalists from Latin America", ["latam"]), ("European Investment Bank Prize 2027", []),
+])
+def test_regiao_so_quando_o_titulo_diz(titulo, esperado):
+    assert oficial.regioes(titulo) == esperado
+
+
+def test_robo_adota_prazo_novo_e_guarda(tmp_path):
+    web = {"https://x.org/grant": "<p>Deadline: February 1, 2027. We give $5,000.</p>"}
+    roda = mundo(tmp_path, web, [MAO])
+    assert roda([], HOJE)["opportunities"][0]["deadline"] == "2027-02-01"
+    web["https://x.org/grant"] = "<p>Applications are open. Deadline: March 15, 2027. We give $5,000.</p>"      # prorrogou
+    r = roda([], date(2026, 12, 30))
+    assert (r["opportunities"][0]["deadline"], r["opportunities"][0]["renewed"]) == ("2027-03-15", True) and not r["graves"]
+    r = roda([], date(2026, 12, 31))                        # no dia seguinte continua valendo
+    assert r["opportunities"][0]["deadline"] == "2027-03-15"
+    web["https://x.org/grant"] = "<p>Applications are closed.</p>"
+    r = roda([], date(2027, 1, 2))
+    assert r["total"] == 0 and r["graves"]
+
+
+def test_edicao_do_ano_seguinte_volta_sozinha(tmp_path):
+    web = {"https://x.org/grant": "Deadline: February 1, 2027. We give $5,000."}
+    roda = mundo(tmp_path, web, [MAO])
+    roda([], HOJE)
+    assert roda([], date(2027, 2, 2))["total"] == 0
+    web["https://x.org/grant"] = "Call 2028 is open. Deadline: February 1, 2028. We give $5,000."
+    totais = [roda([], date(2027, 11, d))["total"] for d in range(1, 9)]
+    assert totais[-1] == 1                                  # em até uma semana
+
+
+@pytest.mark.parametrize("texto", [
+    "Deadline: March 15, 2027. Deadline for referees: April 2, 2027. We give $5,000.",      # duas datas: não adivinha
+    "Deadline: March 15, 2027. We give $3,000.",                                            # o valor mudou
+    "Deadline: March 15, 2026. We give $5,000.",                                            # data passada
+])
+def test_na_duvida_nao_renova(tmp_path, texto):
+    assert mundo(tmp_path, {"https://x.org/grant": texto}, [MAO])([], HOJE)["total"] == 0
+
+
+def test_le_o_post_quando_o_feed_so_traz_o_resumo(tmp_path):
+    post = '<article>Deadline: January 31, 2027. <a href="https://blueocean.org/apply">Official page</a></article>'
+    web = {"https://feed.org/p": post, "https://blueocean.org/apply": "Blue Ocean Fellowship. Apply by 31 January 2027. A fully remote program with a stipend."}
+    i = feeds.Item("Blue Ocean Fellowship 2027", "https://feed.org/p", HOJE, [], "Apply now [...]")
+    [o] = mundo(tmp_path, web)([(i, {"nome": "Feed", "idioma": "en"})], HOJE)["opportunities"]
+    assert (o["deadline"], o["place"], o["where"], o["from"]) == ("2027-01-31", "home", "check", [])
+
+
+def test_post_recusado_so_e_lido_tres_vezes(tmp_path):
+    lidos = []
+    post = '<article>Deadline: January 31, 2027. <a href="https://blueocean.org/apply">Official page</a></article>'
+    roda = mundo(tmp_path, {"https://feed.org/p": post, "https://blueocean.org/apply": "Outra coisa"})
+    i = feeds.Item("Blue Ocean Fellowship 2027", "https://feed.org/p", HOJE, [], "Apply now. Deadline: January 31, 2027.")
+    for d in range(1, 6):
+        roda([(i, {"nome": "Feed", "idioma": "en"})], date(2027, 1, d))
+        lidos.append(json.loads((tmp_path / "data/global_estado.json").read_text("utf-8"))["recusados"]["https://feed.org/p"]["vezes"])
+    assert lidos == [1, 2, 3, 3, 3]
+
+
+def test_fonte_so_global_nao_entra_no_portugues(pasta):
+    (pasta / "fontes.toml").write_text('[[fonte]]\nnome="A"\nfeed="https://a.org/f"\nidioma="en"\nso_global=true\n')
+    r = cli.atualizar(pasta, HOJE, lambda u: rss({"t": "Global Youth Fellowship 2027", "x": "Apply. Deadline: January 20, 2027."}))
+    assert not [o for o in r["oportunidades"] if o["fonte"] == "A"] and r["fontes"][0]["ok"]
+
+
+def test_relatorio_so_quando_precisa_de_gente():
+    bom = {"fontes": [{"nome": "A", "ok": True}], "global": {"graves": []}}
+    assert cli.relatorio(bom) == ""
+    assert "Fonte fora do ar: B" in cli.relatorio({"fontes": [{"nome": "B", "ok": False, "erro": "TimeoutError"}], "global": {"graves": []}})
+
+
+def test_todo_item_diz_onde_acontece():
+    for o in json.loads((RAIZ / "data/global.json").read_text("utf-8")):
+        assert o["place"] in {"home", "trip", "move"} and set(o.get("from", [])) <= set(oficial.REGIOES)
+        assert (o["where"] == "some") or not o.get("from"), o["id"]
+
+
+@pytest.mark.parametrize("bruto,limpo", [
+    ("Award for Storytelling (US$5,000 cash prize) in Africa", "Award for Storytelling in Africa"),
+    ("FULLY FUNDED PHD STUDENTSHIP AT UNIVERSITY COLLEGE LONDON", "Fully Funded PhD Studentship at University College London"),
+    ("UNESCO Prize 2027", "UNESCO Prize 2027"),
+])
+def test_titulo_limpo(bruto, limpo):
+    assert oficial._titulo(bruto) == limpo

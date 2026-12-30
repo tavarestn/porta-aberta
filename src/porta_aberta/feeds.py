@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from email.utils import parsedate_to_datetime
 
-AGENTE = "PortaAberta/0.2 (+https://github.com/tavarestn/porta-aberta)"
+AGENTE = "PortaAberta/0.3 (+https://github.com/tavarestn/porta-aberta)"
 LIMITE = 8_000_000
 
 

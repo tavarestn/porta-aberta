@@ -31,3 +31,22 @@ idioma = "en"
 nome = "Opportunity Desk"
 feed = "https://opportunitydesk.org/feed/"
 idioma = "en"
+
+# As três abaixo só alimentam a versão em inglês: cada programa ainda precisa ser confirmado na página oficial.
+[[fonte]]
+nome = "Opportunities for Africans"
+feed = "https://www.opportunitiesforafricans.com/feed/"
+idioma = "en"
+so_global = true
+
+[[fonte]]
+nome = "OYA Opportunities"
+feed = "https://oyaop.com/feed/"
+idioma = "en"
+so_global = true
+
+[[fonte]]
+nome = "Opportunities Circle"
+feed = "https://www.opportunitiescircle.com/feed/"
+idioma = "en"
+so_global = true

@@ -1,23 +1,25 @@
 name: atualização diária
 on:
-  schedule: [{cron: "41 8 * * *"}]   # 5h41 em Brasília
+  schedule:
+    - {cron: "41 8 * * *"}    # 5h41 em Brasília
+    - {cron: "23 20 * * *"}   # 17h23: segunda chance, porque o GitHub às vezes atrasa ou pula um horário
   workflow_dispatch:
   push:
     branches: [main]
     paths: [src/**, fontes.toml, data/curadas.json, data/global.json, .github/workflows/diario.yml]
-permissions: {contents: write}
+permissions: {contents: write, issues: write}
 concurrency: {group: diario, cancel-in-progress: false}
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: pytest -q
-      - run: porta-aberta atualizar
+      - run: porta-aberta atualizar --relatorio "$RUNNER_TEMP/relatorio.md"
       - name: grava a lista do dia
         run: |
           git config user.name "github-actions[bot]"
@@ -26,3 +28,20 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "dados: atualização de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
           git pull --rebase && git push
+      - name: avisa se algo precisa de uma pessoa
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FALHOU: ${{ job.status != 'success' }}
+          LINK: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          r="$RUNNER_TEMP/relatorio.md"; touch "$r"
+          [ "$FALHOU" = "true" ] && printf 'A atualização de hoje falhou. [Ver o registro](%s)\n\n' "$LINK" | cat - "$r" > "$r.novo" && mv "$r.novo" "$r"
+          gh label create robo --color b6f23a --description "Aviso automático do robô" --force
+          n=$(gh issue list --label robo --state open --json number --jq '.[0].number // empty')
+          if [ -s "$r" ]; then
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file "$r"; else gh issue create --title "O robô precisa de ajuda" --label robo --body-file "$r"; fi
+          elif [ -n "$n" ]; then
+            gh issue close "$n" --comment "Tudo resolvido na atualização de hoje."
+          fi

@@ -5,13 +5,15 @@ Dois caminhos:
 2. Achados do robô: o link oficial que aparece no post de uma fonte em inglês só entra se a página oficial
    disser o mesmo prazo e falar de dinheiro (bolsa, prêmio, viagem paga).
 Item que não é confirmado há mais de DIAS dias some do site; se a página abriu e o trecho sumiu, some na hora.
+Quando a página troca o prazo e o resto continua igual, o robô adota a data nova sozinho (ver renova).
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from collections.abc import Callable
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -19,7 +21,8 @@ from . import base, feeds, paginas, prazos, regras
 from .prazos import normal
 
 DIAS = 7
-MAX_PAGINAS = 90
+MAX_PAGINAS = 170
+TENTATIVAS = 3          # quantos dias o robô volta a um post que não passou na conferência
 _MES = "January February March April May June July August September October November December".split()
 
 SOCIAL = re.compile(
@@ -36,6 +39,38 @@ DINHEIRO = {
 }
 _RD = {k: re.compile(v) for k, v in DINHEIRO.items()}
 TIPO_EN = {"bolsa": "scholarship", "exterior": "scholarship", "premio": "prize", "projeto": "project", "evento": "travel", "estagio": "internship"}
+
+
+# De casa ("home"), viagem paga ("trip") ou mudança ("move"). O robô só afirma o que a página oficial diz.
+_REMOTO = re.compile(
+    r"(?:fully|100%|entirely|completely) (?:remote|online|virtual)|(?:work|works|working|participate|contribute) remotely|work from (?:home|anywhere)|"
+    r"(?:remote|online|virtual) (?:fellowship|internship|programme?|hackathon|competition|contest|challenge|position|role|residency|accelerator)|(?:held|takes? place|run) (?:entirely )?(?:online|virtually|remotely)")
+_NAO_REMOTO = re.compile(r"(?:not|no|never) (?:a |an |offer(?:ed)? |available |possible )?(?:fully )?(?:remote|online|virtual)|in[- ]person (?:program|only|fellowship|internship)|relocat")
+REGIOES = {
+    "africa": r"\bafrican?s?\b|nigeri|kenya|ghana|uganda|tanzania|ethiopia|rwanda|south africa|zambia|zimbabwe|senegal|cameroon",
+    "asia": r"\basian?\b|\basean\b|\bindian?\b|pakistan|bangladesh|nepal|sri lanka|indonesia|philippin|vietnam|malaysia",
+    "europe": r"\beuropean?\b|\beu (?:citizens|students|residents)|ukrain|balkan",
+    "latam": r"latin america|south america|central america|caribbean|\bbrazil|mexic|colombia|argentin|\bchile|\bperu\b",
+    "mena": r"\bmena\b|middle east|\barab\b|north africa",
+    "namerica": r"\bu\.?s\.? (?:students|citizens|residents)|\bcanadians?\b|north america",
+    "oceania": r"\boceania\b|\bpacific island|new zealand|\baustralians?\b",
+}
+_RREG = {k: re.compile(v) for k, v in REGIOES.items()}
+_PARA_QUEM = re.compile(r"\b(?:for|to|from)\b (?:young |emerging |aspiring |early[- ]career |women |female |the |all |outstanding |final[- ]year )*(.{0,60})")
+
+
+def lugar(pagina: str, tipo: str) -> str | None:
+    t = normal(pagina)
+    if _REMOTO.search(t) and not _NAO_REMOTO.search(t):
+        return "home"
+    return "trip" if tipo == "travel" else None
+
+
+def regioes(titulo: str) -> list[str]:
+    """Só quando o título diz para quem é ("for young Africans"). Lugar onde acontece não conta."""
+    t = normal(titulo)
+    quem = " | ".join(m[1] for m in _PARA_QUEM.finditer(t)) + " | " + (t if re.search(r"\b(?:african|asian|european|latin american|arab) (?:women|youth|students|professionals|leaders|storytell|journalis|entrepreneur)", t) else "")
+    return [k for k, rx in _RREG.items() if rx.search(quem)]
 
 
 def aperta(t: str) -> str:
@@ -55,6 +90,27 @@ def tem_data(pagina: str, d: date) -> bool:
     formas |= {f"{dia}{s}{o}{n}{d.year}" for n in nomes for s in ("", "st", "nd", "rd", "th") for o in ("", "of")}
     # "2 de março" não pode casar dentro de "12 de março": o que vem antes não pode ser número
     return any(re.search(rf"(?<!\d){re.escape(f)}(?!\d)", p) for f in formas) or d.isoformat() in pagina
+
+
+_COM_DATA = re.compile(r"\b(?:" + "|".join(m[:3].lower() for m in _MES) + r")[a-z]*\.? ?\d|\d(?:st|nd|rd|th)? (?:of )?(?:" + "|".join(m[:3].lower() for m in _MES) + r")|\b20\d\d\b")
+
+
+def sem_data(trechos: list[str]) -> list[str]:
+    return [t for t in trechos if not _COM_DATA.search(normal(t))]
+
+
+def renova(o: dict, textos: dict[str, str | None], hoje: date) -> date | None:
+    """Prazo novo na página oficial. Só aceita se o que ela paga continua escrito e se existe uma única data futura de prazo."""
+    if not o.get("deadline"):
+        return None
+    provas = [(p["url"], sem_data(p["evidence"])) for p in [o, *o.get("extra", [])]]
+    if not any(t for _, t in provas):
+        return None                                 # nada além da data para conferir: melhor uma pessoa olhar
+    if any(t and not tem_tudo(textos.get(u) or "", t) for u, t in provas):
+        return None
+    velho = date.fromisoformat(o["deadline"])
+    datas = {d for d in prazos.todos(textos.get(o["url"]) or "", hoje) if d > hoje and d != velho}
+    return datas.pop() if len(datas) == 1 else None
 
 
 _POR_CONTA = re.compile(r"(?:cover|pay|bear|fund)s? (?:for )?(?:their|your|all) own|(?:at|own) (?:their |your )?own expense|self[- ]funded|\bunpaid\b|participation fee|registration fee")
@@ -100,7 +156,9 @@ def _tipo(titulo: str, t: str) -> str:
 
 
 def _titulo(t: str) -> str:
-    t = re.sub(r"\s*[(\[](?:fully|full|funded|paid|\$|€|£|up to)[^)\]]*[)\]]?\s*$", "", t, flags=re.I).strip()
+    t = re.sub(r"\s*[(\[](?:fully|full|funded|paid|us\$|\$|€|£|up to)[^)\]]*(?:[)\]]|$)", "", t, flags=re.I).strip()
+    if sum(c.isupper() for c in t) > 0.7 * sum(c.isalpha() for c in t) and len(t) > 25:       # título todo em maiúsculas
+        t = re.sub(r"\b(At|Of|And|In|For|The|To|A)\b", lambda m: m[0].lower() if m.start() else m[0], t.title()).replace("Phd", "PhD")
     return t if len(t) <= 120 else t[:118].rsplit(" ", 1)[0] + "…"
 
 
@@ -128,16 +186,17 @@ class Leitor:
         return feeds.limpar(re.sub(r"(?is)<(script|style|noscript)\b.*?</\1>", " ", h)) if h else None
 
 
-def candidatos(itens: list[tuple[feeds.Item, dict]], hoje: date) -> list[tuple[feeds.Item, dict, str, date]]:
-    saida = []
+def candidatos(itens: list[tuple[feeds.Item, dict]], hoje: date, ler: Callable[[str], str | None] = lambda _: None, pular: frozenset | set = frozenset()):
+    """Um por vez, para a leitura das páginas parar quando o teto acabar."""
     for i, f in itens:
         t = regras.tipo(i)
-        if f["idioma"] != "en" or t not in TIPO_EN or regras.FORA.search(normal(i.titulo)):
+        if f["idioma"] != "en" or t not in TIPO_EN or i.link in pular or regras.FORA.search(normal(i.titulo)):
             continue
         fim, lista = prazos.prazo(i.titulo, i.texto, i.publicado or hoje)
+        if not fim and not lista and (h := ler(i.link)):        # muito feed só manda o começo do texto
+            fim, lista = prazos.prazo(i.titulo, feeds.limpar(paginas.miolo(h)), i.publicado or hoje)
         if fim and fim >= hoje and not lista:
-            saida.append((i, f, t, fim))
-    return saida
+            yield i, f, t, fim
 
 
 def _confirma(leitor: Leitor, url: str, titulo: str, fim: date) -> tuple[bool | None, list[str]]:
@@ -148,19 +207,23 @@ def _confirma(leitor: Leitor, url: str, titulo: str, fim: date) -> tuple[bool | 
     return bool(d and tem_data(t, fim) and mesmo_programa(titulo, t)), d
 
 
-def achar_novos(leitor: Leitor, itens, conhecidos: dict[str, dict], hoje: date) -> list[dict]:
-    novos, usados = [], {o["source"] for o in conhecidos.values()}
-    for i, f, t, fim in candidatos(itens, hoje):
-        if i.link in usados:
-            continue
+def achar_novos(leitor: Leitor, itens, conhecidos: dict[str, dict], hoje: date, pular: frozenset | set = frozenset()) -> tuple[list[dict], set[str]]:
+    """Devolve (confirmados, posts lidos que não passaram)."""
+    novos, recusados, usados = [], set(), {o["source"] for o in conhecidos.values()} | set(pular)
+    for i, f, t, fim in candidatos(itens, hoje, leitor.html, usados):
         h = leitor.html(i.link)
         for u in oficiais(h, i.link) if h else []:
             ok, d = _confirma(leitor, u, i.titulo, fim)
             if ok:
-                novos.append({"id": base.ident(u), "title": _titulo(i.titulo), "org": urlsplit(u).netloc.removeprefix("www."), "url": u, "kind": _tipo(i.titulo, t),
-                              "mentions": d, "for": _para(i), "where": "check", "deadline": fim.isoformat(), "how": "robot", "source": i.link, "found_via": f["nome"]})
+                tipo, reg = _tipo(i.titulo, t), regioes(i.titulo)
+                novos.append({"id": base.ident(u), "title": _titulo(i.titulo), "org": urlsplit(u).netloc.removeprefix("www."), "url": u, "kind": tipo,
+                              "mentions": d, "for": _para(i), "where": "some" if reg else "check", "from": reg, "place": lugar(leitor.texto(u) or "", tipo),
+                              "deadline": fim.isoformat(), "how": "robot", "source": i.link, "found_via": f["nome"]})
                 break
-    return novos
+        else:
+            if h:
+                recusados.add(i.link)
+    return novos, recusados
 
 
 def _para(i: feeds.Item) -> list[str]:
@@ -175,18 +238,21 @@ def atualizar(raiz: Path, itens: list[tuple[feeds.Item, dict]], hoje: date, baix
     vistos, achados = estado.get("vistos", {}), {o["id"]: o for o in estado.get("achados", [])}
     mao = json.loads((raiz / "data/global.json").read_text("utf-8"))
     dia, avisos = hoje.isoformat(), []
+    # prazo novo que o robô já tinha achado. Se alguém atualizar a lista à mão, vale a lista
+    renovados = {o["id"]: r for o in mao if (r := estado.get("renovados", {}).get(o["id"])) and r > (o.get("deadline") or "9999")}
+    mao = [{**o, "deadline": renovados[o["id"]], "renewed": True} if o["id"] in renovados else o for o in mao]
+    recusados = {k: v for k, v in estado.get("recusados", {}).items() if v["dia"] >= (hoje - timedelta(days=60)).isoformat()}
 
     def anota(o: dict, ok: bool | None) -> None:
         v = vistos.setdefault(o["id"], {"desde": dia})
         v["tentado"] = dia
         if ok:
             v["visto"], v["situacao"] = dia, "ok"
-        elif ok is None:
-            v["situacao"] = "sem resposta"
+            v.pop("ruim", None)
         else:
-            v["situacao"] = "mudou"
-        if not ok:
-            avisos.append(f"{o['title']}: {'página não abriu' if ok is None else 'o texto oficial mudou, revisar'} ({o['url']})")
+            v["situacao"] = "sem resposta" if ok is None else "mudou"
+            v.setdefault("ruim", dia)
+            avisos.append(f"{o['title']}: {'página não abriu' if ok is None else 'o texto oficial mudou, revisar'} desde {v['ruim']} ({o['url']})")
 
     def aberto(o: dict) -> bool:
         return not o.get("deadline") or o["deadline"] >= dia
@@ -194,23 +260,43 @@ def atualizar(raiz: Path, itens: list[tuple[feeds.Item, dict]], hoje: date, baix
     def confere(o: dict) -> bool | None:
         respostas = []
         for parte in [o, *o.get("extra", [])]:      # às vezes o valor está em outra página do mesmo site
-            t = leitor.texto(parte["url"])
-            respostas.append(tem_tudo(t, parte["evidence"]) if t else None)
+            t, provas = leitor.texto(parte["url"]), parte["evidence"]
+            if o.get("renewed"):                    # a data do trecho é a antiga: confere a nova
+                ok = tem_tudo(t or "", sem_data(provas)) if sem_data(provas) else True
+                respostas.append((ok and (parte is not o or tem_data(t, date.fromisoformat(o["deadline"])))) if t else None)
+            else:
+                respostas.append(tem_tudo(t, provas) if t else None)
         return False if False in respostas else None if None in respostas else True
 
+    def paginas_de(o: dict) -> list[str]:
+        return [o["url"], *(x["url"] for x in o.get("extra", []))]
+
+    # aberta: confere. Fechada: volta uma vez por semana para ver se abriu de novo
     primeira = {o["id"]: confere(o) for o in mao if aberto(o)}
-    for o in mao:
-        if o["id"] in primeira:
-            ok = primeira[o["id"]]
-            if ok is None:                          # site instável merece uma segunda chance
-                leitor.esquece([o["url"], *(x["url"] for x in o.get("extra", []))])
-                ok = confere(o)
+    for n, o in enumerate(mao):
+        fechada = not aberto(o)
+        if fechada and hashlib.sha256(o["id"].encode()).digest()[0] % 7 != hoje.toordinal() % 7:
+            continue
+        ok = False if fechada else primeira[o["id"]]
+        if ok is None:                              # site instável merece uma segunda chance
+            leitor.esquece(paginas_de(o))
+            ok = confere(o)
+        if ok is False and (novo := renova(o, {u: leitor.texto(u) for u in paginas_de(o)}, hoje)):
+            o = mao[n] = {**o, "deadline": novo.isoformat(), "renewed": True}
+            renovados[o["id"]], ok, fechada = o["deadline"], True, False
+            avisos.append(f"{o['title']}: prazo novo {novo:%d/%m/%Y} achado pelo robô, bom conferir ({o['url']})")
+        if not fechada:
             anota(o, ok)
     for o in list(achados.values()):
         if aberto(o):
             anota(o, _confirma(leitor, o["url"], o["title"], date.fromisoformat(o["deadline"]))[0])
+            if "place" not in o and (t := leitor.texto(o["url"])):      # achado de antes desta versão
+                o["place"], o["from"] = lugar(t, o["kind"]), regioes(o["title"])
     urls = {base.canonico(o["url"]) for o in mao}
-    for o in achar_novos(leitor, itens, achados, hoje):
+    novos, falhou = achar_novos(leitor, itens, achados, hoje, {k for k, v in recusados.items() if v["vezes"] >= TENTATIVAS or v["dia"] == dia})
+    for k in falhou:
+        recusados[k] = {"dia": dia, "vezes": recusados.get(k, {}).get("vezes", 0) + 1}
+    for o in novos:
         if base.canonico(o["url"]) not in urls:
             achados[o["id"]] = o
             vistos[o["id"]] = {"desde": dia, "tentado": dia, "visto": dia, "situacao": "ok"}
@@ -224,7 +310,8 @@ def atualizar(raiz: Path, itens: list[tuple[feeds.Item, dict]], hoje: date, baix
              for o in [*mao, *achados.values()] if publica(o)]
     todos.sort(key=lambda o: (o.get("deadline") or "9999", o["title"]))
     ids = {o["id"] for o in mao} | set(achados)
-    base._json(arq, {"vistos": {k: v for k, v in sorted(vistos.items()) if k in ids}, "achados": sorted(achados.values(), key=lambda o: o["id"])})
+    base._json(arq, {"vistos": {k: v for k, v in sorted(vistos.items()) if k in ids}, "achados": sorted(achados.values(), key=lambda o: o["id"]),
+                     "renovados": dict(sorted(renovados.items())), "recusados": dict(sorted(recusados.items()))})
     pub = {"updated": base.agora(), "day": dia, "total": len(todos), "opportunities": todos}
     destino = raiz / "docs/en"
     destino.mkdir(parents=True, exist_ok=True)
@@ -234,4 +321,6 @@ def atualizar(raiz: Path, itens: list[tuple[feeds.Item, dict]], hoje: date, baix
         [{"titulo": o["title"], "link": o["url"], "id": o["id"], "prazo": o.get("deadline"), "fonte": o["org"], "achado": o["found"]} for o in todos],
         pub["updated"], titulo="Porta Aberta: programs that pay", link="https://tavarestn.github.io/porta-aberta/en/",
         sobre="Funding and scholarships checked on the official page", rotulos=("Deadline", "open all year", "By")), "utf-8")
-    return {**pub, "avisos": avisos}
+    graves = [f"{o['title']}: {v['situacao']} desde {v['ruim']} ({o['url']})" for o in mao
+              if (v := vistos.get(o["id"], {})).get("ruim") and aberto(o) and (v["situacao"] == "mudou" or (hoje - date.fromisoformat(v["ruim"])).days >= 3)]
+    return {**pub, "avisos": avisos, "graves": graves, "renovados": len(renovados)}
