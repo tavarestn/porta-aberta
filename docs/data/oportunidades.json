@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-30T00:37:17Z",
+ "atualizado": "2026-12-30T00:38:27Z",
  "dia": "2026-12-29",
- "novas": 58,
- "encerradas": 0,
+ "novas": 0,
+ "encerradas": 6,
  "fontes": [
   {
    "nome": "Casa do Dev",
    "ok": true,
    "lidos": 50,
-   "aproveitados": 38
+   "aproveitados": 36
   },
   {
    "nome": "Partiu Intercâmbio",
@@ -32,16 +32,16 @@
    "nome": "Opportunities for Youth",
    "ok": true,
    "lidos": 10,
-   "aproveitados": 6
+   "aproveitados": 5
   },
   {
    "nome": "Opportunity Desk",
    "ok": true,
    "lidos": 10,
-   "aproveitados": 5
+   "aproveitados": 2
   }
  ],
- "total": 71,
+ "total": 65,
  "oportunidades": [
   {
    "id": "58e6710b18ad",
@@ -96,19 +96,6 @@
    "nivel": [],
    "publicado": "2026-12-29",
    "prazo": "2027-01-03",
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "9f7ee6c60798",
-   "titulo": "Commonwealth Young Leaders Fellowship 2027",
-   "link": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
-   "fonte": "Opportunity Desk",
-   "idioma": "en",
-   "tipo": "bolsa",
-   "nivel": [],
-   "publicado": "2026-12-29",
-   "prazo": "2027-01-05",
    "lista": false,
    "achado": "2026-12-29"
   },
@@ -319,6 +306,22 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "a43aed3a9c75",
+   "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
+   "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
+   "fonte": "Agência Brasil",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [
+    "medio",
+    "graduacao"
+   ],
+   "publicado": "2026-12-18",
+   "prazo": "2027-01-23",
+   "lista": false,
+   "achado": "2026-12-29"
+  },
+  {
    "id": "b9eb954b3cd8",
    "idioma": "pt",
    "nivel": [],
@@ -359,35 +362,6 @@
    "nivel": [],
    "publicado": "2026-12-28",
    "prazo": "2027-01-29",
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "a43aed3a9c75",
-   "titulo": "Inscrições para o Sisu 2027 estarão abertas de 19 a 23 de janeiro",
-   "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro",
-   "fonte": "Agência Brasil",
-   "idioma": "pt",
-   "tipo": "bolsa",
-   "nivel": [
-    "medio",
-    "graduacao"
-   ],
-   "publicado": "2026-12-18",
-   "prazo": "2027-01-29",
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "c3a8aef3d274",
-   "titulo": "Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027",
-   "link": "https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/",
-   "fonte": "Opportunities for Youth",
-   "idioma": "en",
-   "tipo": "projeto",
-   "nivel": [],
-   "publicado": "2026-12-29",
-   "prazo": "2027-01-30",
    "lista": false,
    "achado": "2026-12-29"
   },
@@ -518,6 +492,22 @@
    "permanente": false
   },
   {
+   "id": "445a2f235f05",
+   "titulo": "Türkiye Bursları: bolsas integrais do governo turco para graduação, mestrado e doutorado",
+   "link": "https://www.estudarfora.org.br/turkiye-burslari-bolsas-integrais-do-governo-turco/",
+   "fonte": "Estudar Fora",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [
+    "graduacao",
+    "pos"
+   ],
+   "publicado": "2026-12-29",
+   "prazo": "2027-02-20",
+   "lista": false,
+   "achado": "2026-12-29"
+  },
+  {
    "id": "92cfbfc56cf0",
    "titulo": "Policy Leader Fellowship 2027–2028 at the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Nationalities)",
    "link": "https://opportunitiesforyouth.org/2026/12/29/policy-leader-fellowship-2027-2028-at-the-european-university-institute-eui-10-month-residential-fellowship-in-florence-italy-fully-funded-open-to-all-nationalities/",
@@ -535,19 +525,6 @@
    "titulo": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe",
    "link": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
    "fonte": "Opportunities for Youth",
-   "idioma": "en",
-   "tipo": "bolsa",
-   "nivel": [],
-   "publicado": "2026-12-29",
-   "prazo": "2027-03-01",
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "1ca23bd96d69",
-   "titulo": "Eisenhower Fellowships USA Program 2027",
-   "link": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
-   "fonte": "Opportunity Desk",
    "idioma": "en",
    "tipo": "bolsa",
    "nivel": [],
@@ -615,19 +592,6 @@
    "achado": "2026-12-29"
   },
   {
-   "id": "76c694f5d50a",
-   "titulo": "Atualização de cursos gratuitos de tecnologia: guia prático para devs",
-   "link": "https://casado.dev/cursos/atualizacao-de-cursos-gratuitos-de-tecnologia-guia-pratico-para-devs",
-   "fonte": "Casa do Dev",
-   "idioma": "pt",
-   "tipo": "curso",
-   "nivel": [],
-   "publicado": "2026-12-28",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
    "id": "eee2e7dbe42d",
    "titulo": "Bolsas Erasmus Mundus 2027 para fazer mestrado na Europa com tudo pago",
    "link": "https://partiuintercambio.org/bolsas-erasmus-mundus-para-fazer-mestrado-na-europa/",
@@ -678,19 +642,6 @@
    "fonte": "Casa do Dev",
    "idioma": "pt",
    "tipo": "curso",
-   "nivel": [],
-   "publicado": "2026-12-29",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "ad8d1b09481d",
-   "titulo": "Concurso de São Miguel do Tapuio tem técnico em TI a R$ 2.432",
-   "link": "https://casado.dev/carreira/concurso-sao-miguel-do-tapuio-tecnico-ti-salario-inscricoes",
-   "fonte": "Casa do Dev",
-   "idioma": "pt",
-   "tipo": "premio",
    "nivel": [],
    "publicado": "2026-12-29",
    "prazo": null,
@@ -1047,22 +998,6 @@
    "achado": "2026-12-29"
   },
   {
-   "id": "445a2f235f05",
-   "titulo": "Türkiye Bursları: bolsas integrais do governo turco para graduação, mestrado e doutorado",
-   "link": "https://www.estudarfora.org.br/turkiye-burslari-bolsas-integrais-do-governo-turco/",
-   "fonte": "Estudar Fora",
-   "idioma": "pt",
-   "tipo": "bolsa",
-   "nivel": [
-    "graduacao",
-    "pos"
-   ],
-   "publicado": "2026-12-29",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
    "id": "ad4c88f988f9",
    "titulo": "Valgroup abre estágio de dados e IA em Lorena sem exigir código",
    "link": "https://casado.dev/carreira/estagio-dados-inteligencia-artificial-valgroup-lorena-inscricoes",
@@ -1072,19 +1007,6 @@
    "nivel": [
     "graduacao"
    ],
-   "publicado": "2026-12-29",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "e14599aea899",
-   "titulo": "What Scholarship Applications Don’t Always Capture: The Value of Community Leadership Through Sports",
-   "link": "https://opportunitydesk.org/2026/12/29/what-scholarship-applications-dont-always-capture-the-value-of-community-leadership-through-sports/",
-   "fonte": "Opportunity Desk",
-   "idioma": "en",
-   "tipo": "bolsa",
-   "nivel": [],
    "publicado": "2026-12-29",
    "prazo": null,
    "lista": false,
