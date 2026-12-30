@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T01:17:52Z",
- "day": "2026-12-29",
- "total": 38,
+ "updated": "2026-12-30T15:21:21Z",
+ "day": "2026-12-30",
+ "total": 47,
  "opportunities": [
   {
    "id": "nlnet",
@@ -19,9 +19,10 @@
    ],
    "deadline": "2027-01-03",
    "note": "Closes at noon, Central European Time. Read their rules on AI-written proposals first.",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "psf-grants",
@@ -38,9 +39,33 @@
     "other"
    ],
    "deadline": "2027-01-04",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "534761356452",
+   "title": "2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling.",
+   "org": "icfj.org",
+   "url": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+   "kind": "prize",
+   "mentions": [
+    "prize money",
+    "grant"
+   ],
+   "for": [],
+   "where": "some",
+   "from": [
+    "africa"
+   ],
+   "place": null,
+   "deadline": "2027-01-08",
+   "how": "robot",
+   "source": "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/",
+   "found_via": "Opportunities for Africans",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "rji",
@@ -49,16 +74,17 @@
    "url": "https://rjionline.org/about-rji-fellowships/",
    "kind": "fellowship",
    "gives": "US$75,000 or US$100,000 to build a free, open tool for newsrooms.",
-   "who": "Journalists, developers and news organizations with a tool or product idea.",
-   "where": "some",
+   "who": "Anyone with a tool or product idea for newsrooms, in any country. You do not need to be a journalist.",
+   "where": "worldwide",
    "for": [
     "other"
    ],
    "deadline": "2027-01-08",
-   "note": "The page sets no country rule. Ask first if you live outside the US.",
+   "note": "Eight months, remote, from June 28, 2027. They pay for the trips to Missouri.",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "72e2229b96b3",
@@ -76,8 +102,33 @@
    "how": "robot",
    "source": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
    "found_via": "Opportunities for Youth",
+   "place": null,
+   "from": [],
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "1839d3400544",
+   "title": "The Global Landscapes Forum (GLF) Landscape Leadership Camp 2027 for emerging Environmental Leaders",
+   "org": "events.globallandscapesforum.org",
+   "url": "https://events.globallandscapesforum.org/2027-glf-landscape-leadership-camp-in-africa/",
+   "kind": "travel",
+   "mentions": [
+    "travel",
+    "accommodation"
+   ],
+   "for": [],
+   "where": "some",
+   "from": [
+    "africa"
+   ],
+   "place": "trip",
+   "deadline": "2027-01-11",
+   "how": "robot",
+   "source": "https://www.opportunitiesforafricans.com/the-global-landscapes-forum-glf-landscape-leadership-camp-2027/",
+   "found_via": "Opportunities for Africans",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "mpia",
@@ -93,9 +144,10 @@
     "postgrad"
    ],
    "deadline": "2027-01-14",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "hansen",
@@ -111,9 +163,10 @@
     "postgrad"
    ],
    "deadline": "2027-01-15",
+   "place": "trip",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "kuleuven",
@@ -128,9 +181,10 @@
     "postgrad"
    ],
    "deadline": "2027-01-15",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "kth",
@@ -145,9 +199,10 @@
     "postgrad"
    ],
    "deadline": "2027-01-15",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "si-global",
@@ -164,9 +219,38 @@
    ],
    "deadline": "2027-01-15",
    "note": "January 15 is the university application. The scholarship form opens February 8 to 24.",
+   "place": "move",
+   "from": [
+    "africa",
+    "asia",
+    "europe",
+    "latam",
+    "mena"
+   ],
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "kubecon-eu-travel",
+   "title": "KubeCon Europe travel fund",
+   "org": "Cloud Native Computing Foundation",
+   "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/attend/scholarships-travel-funding/",
+   "kind": "travel",
+   "gives": "Pays back flights, hotel and airport transfers for the event in Barcelona.",
+   "who": "Active members of the cloud native community who could not go without support.",
+   "where": "worldwide",
+   "for": [
+    "undergrad",
+    "postgrad",
+    "other"
+   ],
+   "deadline": "2027-01-18",
+   "note": "You pay first and get the money after the event.",
+   "place": "trip",
+   "how": "hand",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "reality",
@@ -183,9 +267,10 @@
     "other"
    ],
    "deadline": "2027-01-30",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "radboud",
@@ -201,9 +286,10 @@
    ],
    "deadline": "2027-01-31",
    "note": "Living costs are not covered.",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "mbz",
@@ -221,9 +307,10 @@
    ],
    "deadline": "2027-01-31",
    "opens": "2027-01-04",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "amgen-eu",
@@ -238,6 +325,10 @@
     "undergrad"
    ],
    "deadline": "2027-02-01",
+   "place": "move",
+   "from": [
+    "europe"
+   ],
    "how": "hand",
    "found": "2026-12-29",
    "verified": "2026-12-29"
@@ -256,9 +347,10 @@
     "postgrad"
    ],
    "deadline": "2027-02-01",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "wikimedia-rapid",
@@ -276,9 +368,31 @@
    ],
    "deadline": "2027-02-01",
    "note": "The next round closes April 1, 2027.",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "goodwork-hackathon",
+   "title": "Data for Good Work hackathon",
+   "org": "ClickHouse, AWS and Langfuse",
+   "url": "https://globalhackathon.clickhouse.com/",
+   "kind": "prize",
+   "gives": "One winner per region gets a paid trip to an AWS Summit or US$5,000. Other prizes go from US$500 to US$2,500.",
+   "who": "People aged 18 or over with an account at ClickHouse, AWS or Langfuse. Some countries are excluded, including China, Vietnam and Russia.",
+   "where": "worldwide",
+   "for": [
+    "undergrad",
+    "postgrad",
+    "other"
+   ],
+   "deadline": "2027-02-05",
+   "note": "Online, from January 4. All code has to be new.",
+   "place": "home",
+   "how": "hand",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "pycon-us",
@@ -295,9 +409,10 @@
     "other"
    ],
    "deadline": "2027-02-19",
+   "place": "trip",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "isoc-research",
@@ -314,9 +429,10 @@
    ],
    "deadline": "2027-02-25",
    "opens": "2027-02-02",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "jjwbgsp",
@@ -334,9 +450,18 @@
    "deadline": "2027-02-26",
    "opens": "2027-01-18",
    "note": "You need to be admitted to one of the listed programs first. A second window runs March 29 to May 21.",
+   "place": "move",
+   "from": [
+    "africa",
+    "asia",
+    "europe",
+    "latam",
+    "mena",
+    "oceania"
+   ],
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "imagine-cup",
@@ -353,9 +478,34 @@
     "other"
    ],
    "deadline": "2027-02-28",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "21124ac39f16",
+   "title": "Blue Carbon Scholarship 2027 at the University of St Andrews, UK",
+   "org": "st-andrews.ac.uk",
+   "url": "https://www.st-andrews.ac.uk/study-abroad/at-st-andrews/summer-study/blue-carbon/",
+   "kind": "scholarship",
+   "mentions": [
+    "full funding",
+    "tuition",
+    "travel",
+    "accommodation",
+    "grant"
+   ],
+   "for": [],
+   "where": "check",
+   "from": [],
+   "place": null,
+   "deadline": "2027-03-01",
+   "how": "robot",
+   "source": "https://oyaop.com/opportunity/scholarships-and-fellowships/blue-carbon-scholarship-2027-at-the-university-of-st-andrews-uk-fully-funded/",
+   "found_via": "OYA Opportunities",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "boell",
@@ -372,9 +522,35 @@
    "deadline": "2027-03-01",
    "opens": "2027-01-15",
    "note": "Amounts and field priorities are on the official page.",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "af43c828e51e",
+   "title": "Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London",
+   "org": "soas.ac.uk",
+   "url": "https://www.soas.ac.uk/study/student-life/finance/scholarships/hyundai-motor-group-scholarship",
+   "kind": "scholarship",
+   "mentions": [
+    "stipend",
+    "tuition",
+    "accommodation",
+    "grant"
+   ],
+   "for": [
+    "postgrad"
+   ],
+   "where": "check",
+   "from": [],
+   "place": null,
+   "deadline": "2027-03-05",
+   "how": "robot",
+   "source": "https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
+   "found_via": "Opportunity Desk",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "gsoc",
@@ -392,9 +568,10 @@
    ],
    "deadline": "2027-03-30",
    "opens": "2027-03-15",
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "twente",
@@ -409,9 +586,10 @@
     "postgrad"
    ],
    "deadline": "2027-04-01",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "lse-gss",
@@ -426,9 +604,10 @@
     "postgrad"
    ],
    "deadline": "2027-04-22",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "epfl-ic",
@@ -444,9 +623,10 @@
     "postgrad"
    ],
    "deadline": "2027-11-28",
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "pulitzer-ai",
@@ -461,9 +641,31 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "awesome-disability",
+   "title": "Awesome Disability grants",
+   "org": "Awesome Foundation",
+   "url": "https://www.awesomefoundation.org/en/chapters/disability",
+   "kind": "project",
+   "gives": "US$1,000 for one project a month, no strings attached.",
+   "who": "Anyone with a project that benefits disabled people. Projects led by disabled people come first.",
+   "where": "worldwide",
+   "for": [
+    "undergrad",
+    "postgrad",
+    "other"
+   ],
+   "deadline": null,
+   "note": "Send it between the 1st and the 10th of any month, in English.",
+   "place": "home",
+   "how": "hand",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "awesome",
@@ -480,9 +682,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "bluedot-rapid",
@@ -499,9 +702,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "bluedot-seed",
@@ -517,9 +721,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "clr-fund",
@@ -535,9 +740,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "coefficient-career",
@@ -554,9 +760,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "pulitzer-data",
@@ -571,9 +778,31 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "drivendata",
+   "title": "DrivenData competitions",
+   "org": "DrivenData",
+   "url": "https://www.drivendata.org/competitions/",
+   "kind": "prize",
+   "gives": "Cash prizes for data and machine learning work on health, climate and education problems.",
+   "who": "Anyone who works with data. Each contest has its own country rules.",
+   "where": "worldwide",
+   "for": [
+    "undergrad",
+    "postgrad",
+    "other"
+   ],
+   "deadline": null,
+   "note": "Each contest has its own deadline.",
+   "place": "home",
+   "how": "hand",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "floss-fund",
@@ -590,9 +819,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "otf-iff",
@@ -608,9 +838,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "kaust-vsrp",
@@ -626,9 +857,10 @@
     "postgrad"
    ],
    "deadline": null,
+   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "magic-monero",
@@ -645,9 +877,31 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
+  },
+  {
+   "id": "mlh-fellowship",
+   "title": "MLH Fellowship",
+   "org": "Major League Hacking",
+   "url": "https://fellowship.mlh.io/",
+   "kind": "internship",
+   "gives": "A stipend to work on open source projects for 12 weeks with a mentor.",
+   "who": "People starting out in software. Check the age and country rules in their FAQ.",
+   "where": "worldwide",
+   "for": [
+    "undergrad",
+    "postgrad",
+    "other"
+   ],
+   "deadline": null,
+   "note": "Reviewed for the next start dates. The amount is not on the page.",
+   "place": "home",
+   "how": "hand",
+   "found": "2026-12-30",
+   "verified": "2026-12-30"
   },
   {
    "id": "thiel",
@@ -663,9 +917,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "ea-ai",
@@ -681,9 +936,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   },
   {
    "id": "unitary",
@@ -700,9 +956,10 @@
     "other"
    ],
    "deadline": null,
+   "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-29"
+   "verified": "2026-12-30"
   }
  ]
 }

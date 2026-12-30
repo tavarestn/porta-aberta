@@ -68,6 +68,19 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "40b18dc48469",
+  "titulo": "Bolsa do Inpa paga R$ 4.000 para projeto com Python e machine learning",
+  "link": "https://casado.dev/carreira/bolsa-inpa-bioacustica-python-machine-learning-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-05",
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
   "id": "7f4ed20315c8",
   "titulo": "Unicamp abre 200 vagas gratuitas em inovação para pós",
   "link": "https://casado.dev/cursos/disciplina-inovacao-gratuita-unicamp-pos-graduacao-inscricoes",
@@ -151,6 +164,48 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "0b29c7c9bd9d",
+  "titulo": "Matria abre estágio em tecnologia em BH com R$ 3.000 por mês",
+  "link": "https://casado.dev/carreira/estagio-matria-raw-talents-tecnologia-belo-horizonte-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-11",
+  "lista": false,
+  "achado": "2026-12-30",
+  "cidades": [
+   "Belo Horizonte, MG"
+  ],
+  "modo": [
+   "hibrido"
+  ]
+ },
+ {
+  "id": "9b7290f89b7b",
+  "titulo": "Braskem abre estágio técnico com 45 vagas e bolsa de até R$ 2.250",
+  "link": "https://casado.dev/carreira/estagio-tecnico-braskem-automacao-eletronica-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-15",
+  "lista": false,
+  "achado": "2026-12-30",
+  "cidades": [
+   "Rio Grande, RS"
+  ],
+  "modo": [
+   "presencial"
+  ]
+ },
+ {
   "id": "0955f33c8229",
   "titulo": "HOTMILK PUCPR tem 10 bolsas de pesquisa para graduação em IA",
   "link": "https://casado.dev/carreira/bolsas-pesquisa-graduacao-hotmilk-pucpr-inteligencia-artificial-inscricoes",
@@ -227,6 +282,47 @@
   "prazo": "2027-01-20",
   "lista": false,
   "achado": "2026-12-29"
+ },
+ {
+  "id": "8aa889d20422",
+  "titulo": "Ilhabela abre 20 vagas gratuitas em informática com Windows e Office",
+  "link": "https://casado.dev/cursos/curso-gratuito-informatica-essencial-ietec-ilhabela-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-21",
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
+  "id": "bb38876f3c0b",
+  "titulo": "Cachoeirinha abre 50 vagas gratuitas em tecnologia com bolsa de R$ 300",
+  "link": "https://casado.dev/cursos/programa-jovem-industrial-cachoeirinha-vagas-gratuitas-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": "2027-01-22",
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
+  "id": "33c64b9b6fda",
+  "titulo": "Graduação gratuita em IA e dados na UFCIMG tem 36 vagas pelo SiSU",
+  "link": "https://casado.dev/cursos/graduacao-gratuita-ia-ciencia-dados-ufcimg-divinopolis-sisu-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "bolsa",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-23",
+  "lista": false,
+  "achado": "2026-12-30"
  },
  {
   "id": "a43aed3a9c75",
@@ -446,6 +542,19 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "f629be35518c",
+  "titulo": "EUI School of Transnational Governance Policy Leader Fellowship 2027 (Fully-funded)",
+  "link": "https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-30",
+  "prazo": "2027-02-22",
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
   "id": "92cfbfc56cf0",
   "titulo": "Policy Leader Fellowship 2027–2028 at the European University Institute (EUI) – 10-Month Residential Fellowship in Florence, Italy (Fully Funded, Open to All Nationalities)",
   "link": "https://opportunitiesforyouth.org/2026/12/29/policy-leader-fellowship-2027-2028-at-the-european-university-institute-eui-10-month-residential-fellowship-in-florence-italy-fully-funded-open-to-all-nationalities/",
@@ -587,6 +696,19 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "82c78eafa038",
+  "titulo": "Capacita UNINASSAU Caruaru tem 33 cursos gratuitos com IA e web",
+  "link": "https://casado.dev/cursos/cursos-gratuitos-capacita-uninassau-caruaru-ia-desenvolvimento-web-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-30",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
   "id": "05d17db6f09d",
   "titulo": "Estágio em QA na WayCarbon paga bolsa de R$ 1.750 para pessoas negras",
   "link": "https://casado.dev/carreira/estagio-qa-waycarbon-bolsa-vaga-afirmativa-inscricoes",
@@ -700,6 +822,27 @@
   "modo": []
  },
  {
+  "id": "b54791ff8221",
+  "titulo": "Jovem aprendiz em TI na Logicalis pede só ensino médio em Barueri",
+  "link": "https://casado.dev/carreira/jovem-aprendiz-ti-logicalis-redes-barueri-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-24",
+  "lista": false,
+  "achado": "2026-12-30",
+  "cidades": [
+   "Barueri, SP"
+  ],
+  "modo": [
+   "hibrido"
+  ]
+ },
+ {
   "id": "13780f495580",
   "titulo": "Niterói tem cursos gratuitos de Python e web abertos",
   "link": "https://casado.dev/cursos/cursos-gratuitos-python-web-niteroi-plataforma-digital-inscricoes",
@@ -773,6 +916,25 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "915c2d19b8d7",
+  "titulo": "Trainee Veolia paga R$ 7.500 e pede automação com Apps Script",
+  "link": "https://casado.dev/carreira/trainee-veolia-transformacao-digital-apps-script-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-18",
+  "lista": false,
+  "achado": "2026-12-30",
+  "cidades": [
+   "São Paulo, SP"
+  ],
+  "modo": [
+   "hibrido"
+  ]
+ },
+ {
   "id": "ad4c88f988f9",
   "titulo": "Valgroup abre estágio de dados e IA em Lorena sem exigir código",
   "link": "https://casado.dev/carreira/estagio-dados-inteligencia-artificial-valgroup-lorena-inscricoes",
@@ -792,6 +954,19 @@
   "modo": [
    "presencial"
   ]
+ },
+ {
+  "id": "bc95e2445678",
+  "titulo": "Valinhos abre curso gratuito de iniciação à programação em janeiro",
+  "link": "https://casado.dev/cursos/curso-gratuito-iniciacao-programacao-valinhos-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2026-12-29",
+  "prazo": null,
+  "lista": false,
+  "achado": "2026-12-30"
  },
  {
   "id": "e2ce7def4518",

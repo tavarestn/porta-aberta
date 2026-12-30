@@ -1,241 +1,361 @@
 {
  "vistos": {
+  "1839d3400544": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "21124ac39f16": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "534761356452": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
   "72e2229b96b3": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "aceebd16baa4": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
+   "tentado": "2026-12-30",
    "visto": "2026-12-29",
-   "situacao": "mudou"
+   "situacao": "mudou",
+   "ruim": "2026-12-30"
   },
   "acfe": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "af43c828e51e": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "amgen-eu": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
+   "tentado": "2026-12-30",
    "visto": "2026-12-29",
-   "situacao": "ok"
+   "situacao": "sem resposta",
+   "ruim": "2026-12-30"
   },
   "awesome": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "awesome-disability": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "bluedot-rapid": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "bluedot-seed": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "boell": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "clr-fund": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "coefficient-career": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "drivendata": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "ea-ai": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "epfl-ic": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "floss-fund": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "goodwork-hackathon": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "gsoc": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "hansen": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "imagine-cup": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "isoc-research": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "jjwbgsp": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "kaust-vsrp": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "kth": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "kubecon-eu-travel": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "kuleuven": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
+   "tentado": "2026-12-30",
    "situacao": "ok",
-   "visto": "2026-12-29"
+   "visto": "2026-12-30"
   },
   "lse-gss": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "magic-monero": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "mbz": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
+  "mlh-fellowship": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "mpia": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "nlnet": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "otf-iff": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "psf-grants": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "pulitzer-ai": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "pulitzer-data": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "pycon-us": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "radboud": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "reality": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "rji": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "si-global": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "thiel": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "twente": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "unitary": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   },
   "wikimedia-rapid": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-29",
-   "visto": "2026-12-29",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
    "situacao": "ok"
   }
  },
  "achados": [
+  {
+   "id": "1839d3400544",
+   "title": "The Global Landscapes Forum (GLF) Landscape Leadership Camp 2027 for emerging Environmental Leaders",
+   "org": "events.globallandscapesforum.org",
+   "url": "https://events.globallandscapesforum.org/2027-glf-landscape-leadership-camp-in-africa/",
+   "kind": "travel",
+   "mentions": [
+    "travel",
+    "accommodation"
+   ],
+   "for": [],
+   "where": "some",
+   "from": [
+    "africa"
+   ],
+   "place": "trip",
+   "deadline": "2027-01-11",
+   "how": "robot",
+   "source": "https://www.opportunitiesforafricans.com/the-global-landscapes-forum-glf-landscape-leadership-camp-2027/",
+   "found_via": "Opportunities for Africans"
+  },
+  {
+   "id": "21124ac39f16",
+   "title": "Blue Carbon Scholarship 2027 at the University of St Andrews, UK",
+   "org": "st-andrews.ac.uk",
+   "url": "https://www.st-andrews.ac.uk/study-abroad/at-st-andrews/summer-study/blue-carbon/",
+   "kind": "scholarship",
+   "mentions": [
+    "full funding",
+    "tuition",
+    "travel",
+    "accommodation",
+    "grant"
+   ],
+   "for": [],
+   "where": "check",
+   "from": [],
+   "place": null,
+   "deadline": "2027-03-01",
+   "how": "robot",
+   "source": "https://oyaop.com/opportunity/scholarships-and-fellowships/blue-carbon-scholarship-2027-at-the-university-of-st-andrews-uk-fully-funded/",
+   "found_via": "OYA Opportunities"
+  },
+  {
+   "id": "534761356452",
+   "title": "2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling.",
+   "org": "icfj.org",
+   "url": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+   "kind": "prize",
+   "mentions": [
+    "prize money",
+    "grant"
+   ],
+   "for": [],
+   "where": "some",
+   "from": [
+    "africa"
+   ],
+   "place": null,
+   "deadline": "2027-01-08",
+   "how": "robot",
+   "source": "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/",
+   "found_via": "Opportunities for Africans"
+  },
   {
    "id": "72e2229b96b3",
    "title": "The Earth Prize: A Global Environmental Sustainability Competition for Students",
@@ -251,7 +371,9 @@
    "deadline": "2027-01-10",
    "how": "robot",
    "source": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
-   "found_via": "Opportunities for Youth"
+   "found_via": "Opportunities for Youth",
+   "place": null,
+   "from": []
   },
   {
    "id": "aceebd16baa4",
@@ -267,7 +389,71 @@
    "deadline": "2027-01-05",
    "how": "robot",
    "source": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+   "found_via": "Opportunity Desk",
+   "place": null,
+   "from": []
+  },
+  {
+   "id": "af43c828e51e",
+   "title": "Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London",
+   "org": "soas.ac.uk",
+   "url": "https://www.soas.ac.uk/study/student-life/finance/scholarships/hyundai-motor-group-scholarship",
+   "kind": "scholarship",
+   "mentions": [
+    "stipend",
+    "tuition",
+    "accommodation",
+    "grant"
+   ],
+   "for": [
+    "postgrad"
+   ],
+   "where": "check",
+   "from": [],
+   "place": null,
+   "deadline": "2027-03-05",
+   "how": "robot",
+   "source": "https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
    "found_via": "Opportunity Desk"
   }
- ]
+ ],
+ "renovados": {},
+ "recusados": {
+  "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://opportunitydesk.org/2026/12/30/eui-school-of-transnational-governance-policy-leader-fellowship-2027/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://oyaop.com/opportunity/scholarships-and-fellowships/climate-curve-constellations-fellowship-2027-remote-climate-fellowship-and-internship-opportunities/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://oyaop.com/opportunity/scholarships-and-fellowships/longworth-media-fellowships-by-pulitzer-center/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://oyaop.com/opportunity/scholarships-and-fellowships/top-20-fully-funded-masters-scholarships-in-germany-for-2027/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  }
+ }
 }
