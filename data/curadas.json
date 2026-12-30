@@ -1,0 +1,201 @@
+[
+ {
+  "titulo": "PyCon US 2027: ajuda para viagem, hotel e ingresso",
+  "link": "https://us.pycon.org/2027/attend/travel-grants/",
+  "fonte": "Python Software Foundation",
+  "tipo": "evento",
+  "ganha": "Ajuda para ir ao encontro de Python em Long Beach, EUA, de 12 a 18 de maio.",
+  "quem": "Qualquer pessoa que não conseguiria ir sem ajuda, inclusive estudante. Site em inglês.",
+  "prazo": "2027-02-19",
+  "nivel": [],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "Bolsa Ritchie-Jennings, para quem quer trabalhar contra fraude",
+  "link": "https://www.acfe.com/about-the-acfe/acfe-foundation/scholarship",
+  "fonte": "ACFE",
+  "tipo": "bolsa",
+  "ganha": "De US$ 2 mil a US$ 10 mil pagos à faculdade.",
+  "quem": "Matriculado em curso superior até 2028, em área ligada a fraude, finanças ou negócios. Pede histórico e duas cartas.",
+  "prazo": "2027-02-01",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "Construindo Democracia: formação e encontro de jovens líderes",
+  "link": "https://oei.int/oficinas/secretaria-general/noticias/la-oei-abre-una-convocatoria-para-formar-a-jovenes-iberoamericanos-en-defensa-de-la-democracia/",
+  "fonte": "OEI",
+  "tipo": "evento",
+  "ganha": "Formação gratuita e encontro presencial com despesas pagas. São 20 vagas.",
+  "quem": "De 18 a 30 anos, da América Latina. Em espanhol.",
+  "prazo": "2027-01-24",
+  "nivel": [],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "iF Design Student Award 2027",
+  "link": "https://www.cbd.org.br/noticias/if-design-student-award-2027-abre-inscricoes-e-celebra-25-anos-de-apoio-a-jovens-talentos/",
+  "fonte": "Centro Brasil Design",
+  "tipo": "premio",
+  "ganha": "Prêmios que somam 50 mil euros. Inscrição gratuita.",
+  "quem": "Estudantes e recém-formados, com projeto ligado aos Objetivos de Desenvolvimento Sustentável.",
+  "prazo": "2027-02-03",
+  "nivel": [
+   "graduacao"
+  ],
+  "conferido": null
+ },
+ {
+  "titulo": "Stipendium Hungaricum: graduação, mestrado e doutorado na Hungria",
+  "link": "https://www.estudarfora.org.br/stipendium-hungaricum-bolsas-hungria/",
+  "fonte": "Estudar Fora",
+  "tipo": "exterior",
+  "ganha": "Curso, moradia ou auxílio, seguro saúde e ajuda mensal.",
+  "quem": "Brasileiros, em até dois cursos cada. Outra fonte fala em 1º de fevereiro: use a data mais cedo.",
+  "prazo": "2027-01-15",
+  "nivel": [
+   "graduacao",
+   "pos"
+  ],
+  "conferido": null
+ },
+ {
+  "titulo": "Behring Scholars: até R$ 1.700 por mês para cursar computação",
+  "link": "https://casado.dev/carreira/bolsas-behring-scholars-computacao-universidade-publica-inscricoes",
+  "fonte": "Casa do Dev",
+  "tipo": "bolsa",
+  "ganha": "Bolsa mensal durante toda a graduação. São até 20 vagas.",
+  "quem": "Quem fez o ENEM 2026 e vai cursar computação em universidade pública.",
+  "prazo": "2027-01-07",
+  "nivel": [
+   "medio",
+   "graduacao"
+  ],
+  "conferido": null
+ },
+ {
+  "titulo": "AFS Global STEM Academies: Egito ou Índia com tudo pago",
+  "link": "https://ifmt.edu.br/blog/ate-10-de-janeiro-de-2027-afs-intercultura-brasil-inscreve-para-10-bolsas-integrais/",
+  "fonte": "IFMT",
+  "tipo": "exterior",
+  "ganha": "Curso online e quatro semanas fora do país. São 10 bolsas para o Brasil.",
+  "quem": "Ensino médio, de 15 a 17 anos e meio, de escola pública ou particular.",
+  "prazo": "2027-01-10",
+  "nivel": [
+   "medio"
+  ],
+  "conferido": null
+ },
+ {
+  "titulo": "Bootcamp de agentes de IA com 5 mil bolsas",
+  "link": "https://casado.dev/cursos/bootcamp-dxc-agentes-ia-dio-bolsas-gratuitas-inscricoes",
+  "fonte": "Casa do Dev",
+  "tipo": "bootcamp",
+  "ganha": "34 horas online com projeto em Python.",
+  "quem": "Qualquer pessoa. Precisa concluir até a data.",
+  "prazo": "2027-01-10",
+  "nivel": [],
+  "conferido": null
+ },
+ {
+  "titulo": "GitHub Student Developer Pack",
+  "link": "https://education.github.com/pack",
+  "fonte": "GitHub Education",
+  "tipo": "beneficio",
+  "ganha": "GitHub Pro, Copilot de estudante, programas da JetBrains, crédito na nuvem e domínio, de graça.",
+  "quem": "Estudante com e-mail da instituição ou comprovante de matrícula.",
+  "prazo": null,
+  "nivel": [
+   "medio",
+   "graduacao",
+   "pos"
+  ],
+  "conferido": null
+ },
+ {
+  "titulo": "Microsoft Student Ambassadors",
+  "link": "https://mvp.microsoft.com/studentambassadors",
+  "fonte": "Microsoft",
+  "tipo": "embaixador",
+  "ganha": "Treinamento, comunidade e reconhecimento. Não tem processo seletivo.",
+  "quem": "Estudantes de qualquer curso.",
+  "prazo": null,
+  "nivel": [
+   "graduacao"
+  ],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "Cursos da Fundação Bradesco, com certificado",
+  "link": "https://www.ev.org.br/",
+  "fonte": "Fundação Bradesco",
+  "tipo": "curso",
+  "ganha": "Cursos online gratuitos de tecnologia, IA, finanças, produtividade e mais.",
+  "quem": "Qualquer pessoa com cadastro.",
+  "prazo": null,
+  "nivel": [],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "Santander Open Academy: cursos e bolsas",
+  "link": "https://www.santanderopenacademy.com/pt_br/index.html",
+  "fonte": "Santander",
+  "tipo": "curso",
+  "ganha": "Cursos e editais de bolsa, sem custo.",
+  "quem": "Qualquer pessoa. Não precisa ser cliente do banco.",
+  "prazo": null,
+  "nivel": [],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "Kaggle Learn: Python, dados e IA na prática",
+  "link": "https://www.kaggle.com/learn",
+  "fonte": "Kaggle",
+  "tipo": "curso",
+  "ganha": "Cursos curtos e gratuitos, com exercícios no navegador.",
+  "quem": "Qualquer pessoa. Em inglês.",
+  "prazo": null,
+  "nivel": [],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "freeCodeCamp: programação do zero, em português",
+  "link": "https://www.freecodecamp.org/portuguese/learn",
+  "fonte": "freeCodeCamp",
+  "tipo": "curso",
+  "ganha": "Trilhas gratuitas para aprender a programar.",
+  "quem": "Qualquer pessoa.",
+  "prazo": null,
+  "nivel": [],
+  "conferido": "2026-12-29"
+ },
+ {
+  "titulo": "Escola Virtual de Governo (EV.G)",
+  "link": "https://www.escolavirtual.gov.br/",
+  "fonte": "Enap",
+  "tipo": "curso",
+  "ganha": "Cursos online do governo federal, em muitas áreas.",
+  "quem": "Aberto ao público. Confira as regras de cada curso.",
+  "prazo": null,
+  "nivel": [],
+  "conferido": null
+ },
+ {
+  "titulo": "Lista de benefícios para estudantes no Brasil",
+  "link": "https://github.com/tiagovilasboas/beneficios-estudantes-brasil",
+  "fonte": "Tiago Vilas Boas",
+  "tipo": "beneficio",
+  "ganha": "Programas, descontos e direitos de estudante, reunidos num lugar só.",
+  "quem": "Ensino médio, técnico e faculdade.",
+  "prazo": null,
+  "nivel": [
+   "medio",
+   "graduacao",
+   "pos"
+  ],
+  "conferido": "2026-12-29"
+ }
+]

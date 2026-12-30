@@ -1,0 +1,33 @@
+# Cada fonte é um feed público (RSS), feito para ser lido por outros programas.
+# Guardamos só título, link, data e prazo. O texto continua no site de quem escreveu.
+# Quer sugerir uma fonte? Abra uma issue.
+
+[[fonte]]
+nome = "Casa do Dev"
+feed = "https://casado.dev/feed"
+idioma = "pt"
+
+[[fonte]]
+nome = "Partiu Intercâmbio"
+feed = "https://partiuintercambio.org/feed/"
+idioma = "pt"
+
+[[fonte]]
+nome = "Estudar Fora"
+feed = "https://www.estudarfora.org.br/feed/"
+idioma = "pt"
+
+[[fonte]]
+nome = "Agência Brasil"
+feed = "https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml"
+idioma = "pt"
+
+[[fonte]]
+nome = "Opportunities for Youth"
+feed = "https://opportunitiesforyouth.org/feed/"
+idioma = "en"
+
+[[fonte]]
+nome = "Opportunity Desk"
+feed = "https://opportunitydesk.org/feed/"
+idioma = "en"

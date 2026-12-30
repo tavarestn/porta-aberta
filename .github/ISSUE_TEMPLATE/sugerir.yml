@@ -1,0 +1,30 @@
+name: Sugerir oportunidade ou fonte
+description: Conhece uma bolsa, curso, bootcamp ou site que falta aqui? Conte para a gente.
+title: "Sugestão: "
+labels: [sugestao]
+body:
+  - type: input
+    id: link
+    attributes: {label: Link oficial, placeholder: "https://"}
+    validations: {required: true}
+  - type: input
+    id: nome
+    attributes: {label: Nome}
+    validations: {required: true}
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Bolsa, Curso, Bootcamp, Estudar fora, Prêmio ou hackathon, Estágio, Evento com tudo pago, Verba para projeto, Embaixador, Benefício, Fonte nova (site com RSS)]
+    validations: {required: true}
+  - type: input
+    id: prazo
+    attributes: {label: Prazo, placeholder: "31/01/2027 ou sem prazo"}
+  - type: textarea
+    id: quem
+    attributes: {label: Quem pode participar e o que ganha}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Confirmação
+      options: [{label: Não cobra taxa de inscrição, required: true}]
