@@ -125,6 +125,19 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "b4a682226afc",
+  "titulo": "United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions with Opportunities to Gain Professional Experience in UN Offices",
+  "link": "https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-07",
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
   "id": "51c948624eb3",
   "titulo": "Bootcamp DXC de agentes de IA tem 5 mil bolsas na DIO",
   "link": "https://casado.dev/cursos/bootcamp-dxc-agentes-ia-dio-bolsas-gratuitas-inscricoes",
@@ -247,6 +260,25 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "915c2d19b8d7",
+  "titulo": "Trainee Veolia paga R$ 7.500 e pede automação com Apps Script",
+  "link": "https://casado.dev/carreira/trainee-veolia-transformacao-digital-apps-script-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-18",
+  "lista": false,
+  "achado": "2026-12-30",
+  "cidades": [
+   "São Paulo, SP"
+  ],
+  "modo": [
+   "hibrido"
+  ]
+ },
+ {
   "id": "6851ee086c33",
   "titulo": "Estágio Einstein tem Trilha Tech com bolsa de R$ 2.788 em São Paulo",
   "link": "https://casado.dev/carreira/estagio-einstein-trilha-tech-dados-ia-bolsa-inscricoes",
@@ -339,6 +371,27 @@
   "prazo": "2027-01-23",
   "lista": false,
   "achado": "2026-12-29"
+ },
+ {
+  "id": "b54791ff8221",
+  "titulo": "Jovem aprendiz em TI na Logicalis pede só ensino médio em Barueri",
+  "link": "https://casado.dev/carreira/jovem-aprendiz-ti-logicalis-redes-barueri-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-24",
+  "lista": false,
+  "achado": "2026-12-30",
+  "cidades": [
+   "Barueri, SP"
+  ],
+  "modo": [
+   "hibrido"
+  ]
  },
  {
   "id": "7a92fba73c46",
@@ -610,6 +663,21 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "8b20e860ebbc",
+  "titulo": "James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend for Social Scientists and Researchers",
+  "link": "https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [
+   "pos"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-08-31",
+  "lista": false,
+  "achado": "2026-12-30"
+ },
+ {
   "id": "9f0c64742a59",
   "titulo": "Afya abre 5 mil bolsas gratuitas em bootcamp de agentes de IA na DIO",
   "link": "https://casado.dev/cursos/bootcamp-afya-agentes-ia-dio-bolsas-gratuitas-inscricoes",
@@ -822,25 +890,20 @@
   "modo": []
  },
  {
-  "id": "b54791ff8221",
-  "titulo": "Jovem aprendiz em TI na Logicalis pede só ensino médio em Barueri",
-  "link": "https://casado.dev/carreira/jovem-aprendiz-ti-logicalis-redes-barueri-inscricoes",
-  "fonte": "Casa do Dev",
-  "idioma": "pt",
-  "tipo": "estagio",
+  "id": "b69850e27bdd",
+  "titulo": "MIT Climate and Energy Prize 2026–2027: Applications Now Open for Student-Led Climate Tech Startups and Innovative Energy Solutions",
+  "link": "https://opportunitiesforyouth.org/2026/12/30/mit-climate-and-energy-prize-2026-2027-applications-now-open-for-student-led-climate-tech-startups-and-innovative-energy-solutions/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "premio",
   "nivel": [
-   "medio"
+   "graduacao",
+   "pos"
   ],
   "publicado": "2026-12-30",
-  "prazo": "2027-01-24",
+  "prazo": null,
   "lista": false,
-  "achado": "2026-12-30",
-  "cidades": [
-   "Barueri, SP"
-  ],
-  "modo": [
-   "hibrido"
-  ]
+  "achado": "2026-12-30"
  },
  {
   "id": "13780f495580",
@@ -914,25 +977,6 @@
   "prazo": null,
   "lista": false,
   "achado": "2026-12-29"
- },
- {
-  "id": "915c2d19b8d7",
-  "titulo": "Trainee Veolia paga R$ 7.500 e pede automação com Apps Script",
-  "link": "https://casado.dev/carreira/trainee-veolia-transformacao-digital-apps-script-inscricoes",
-  "fonte": "Casa do Dev",
-  "idioma": "pt",
-  "tipo": "estagio",
-  "nivel": [],
-  "publicado": "2026-12-30",
-  "prazo": "2027-01-18",
-  "lista": false,
-  "achado": "2026-12-30",
-  "cidades": [
-   "São Paulo, SP"
-  ],
-  "modo": [
-   "hibrido"
-  ]
  },
  {
   "id": "ad4c88f988f9",

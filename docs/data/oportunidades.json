@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-30T15:15:55Z",
+ "atualizado": "2026-12-30T15:41:13Z",
  "dia": "2026-12-30",
- "novas": 11,
+ "novas": 3,
  "encerradas": 0,
  "fontes": [
   {
@@ -30,10 +30,9 @@
   },
   {
    "nome": "Opportunities for Youth",
-   "ok": false,
-   "lidos": 0,
-   "aproveitados": 0,
-   "erro": "HTTPError"
+   "ok": true,
+   "lidos": 10,
+   "aproveitados": 3
   },
   {
    "nome": "Opportunity Desk",
@@ -55,13 +54,12 @@
   },
   {
    "nome": "Opportunities Circle",
-   "ok": false,
-   "lidos": 0,
-   "aproveitados": 0,
-   "erro": "HTTPError"
+   "ok": true,
+   "lidos": 10,
+   "aproveitados": 0
   }
  ],
- "total": 76,
+ "total": 79,
  "oportunidades": [
   {
    "id": "58e6710b18ad",
@@ -193,6 +191,19 @@
    "prazo": "2027-01-07",
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "b4a682226afc",
+   "titulo": "United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions with Opportunities to Gain Professional Experience in UN Offices",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-07",
+   "lista": false,
+   "achado": "2026-12-30"
   },
   {
    "id": "2530793ab676",
@@ -827,6 +838,21 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "8b20e860ebbc",
+   "titulo": "James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend for Social Scientists and Researchers",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [
+    "pos"
+   ],
+   "publicado": "2026-12-30",
+   "prazo": "2027-08-31",
+   "lista": false,
+   "achado": "2026-12-30"
+  },
+  {
    "id": "9f0c64742a59",
    "titulo": "Afya abre 5 mil bolsas gratuitas em bootcamp de agentes de IA na DIO",
    "link": "https://casado.dev/cursos/bootcamp-afya-agentes-ia-dio-bolsas-gratuitas-inscricoes",
@@ -1135,6 +1161,22 @@
    "conferido": "2026-12-29",
    "curada": true,
    "permanente": true
+  },
+  {
+   "id": "b69850e27bdd",
+   "titulo": "MIT Climate and Energy Prize 2026–2027: Applications Now Open for Student-Led Climate Tech Startups and Innovative Energy Solutions",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/mit-climate-and-energy-prize-2026-2027-applications-now-open-for-student-led-climate-tech-startups-and-innovative-energy-solutions/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "premio",
+   "nivel": [
+    "graduacao",
+    "pos"
+   ],
+   "publicado": "2026-12-30",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-30"
   },
   {
    "id": "310350e66112",

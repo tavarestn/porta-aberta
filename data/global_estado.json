@@ -1,5 +1,11 @@
 {
  "vistos": {
+  "0bb0017f886a": {
+   "desde": "2026-12-30",
+   "tentado": "2026-12-30",
+   "visto": "2026-12-30",
+   "situacao": "ok"
+  },
   "1839d3400544": {
    "desde": "2026-12-30",
    "tentado": "2026-12-30",
@@ -46,9 +52,8 @@
   "amgen-eu": {
    "desde": "2026-12-29",
    "tentado": "2026-12-30",
-   "visto": "2026-12-29",
-   "situacao": "sem resposta",
-   "ruim": "2026-12-30"
+   "visto": "2026-12-30",
+   "situacao": "ok"
   },
   "awesome": {
    "desde": "2026-12-29",
@@ -293,6 +298,28 @@
  },
  "achados": [
   {
+   "id": "0bb0017f886a",
+   "title": "Fully Funded PhD Studentship at University College London (Ucl) 2027: Receive £23,805 Annual Stipend and Full Tuition…",
+   "org": "ucl.ac.uk",
+   "url": "https://www.ucl.ac.uk/population-health-sciences/global-health/study/postgraduate-research-degrees/scholarships-information/phd-studentships/chellaram-phd-studentship",
+   "kind": "scholarship",
+   "mentions": [
+    "stipend",
+    "tuition",
+    "accommodation"
+   ],
+   "for": [
+    "postgrad"
+   ],
+   "where": "check",
+   "from": [],
+   "place": null,
+   "deadline": "2027-01-12",
+   "how": "robot",
+   "source": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-phd-studentship-at-university-college-london-ucl-2027-receive-23805-annual-stipend-and-full-tuition-funding-to-research-women-led-urban-food-production-in-india/",
+   "found_via": "Opportunities for Youth"
+  },
+  {
    "id": "1839d3400544",
    "title": "The Global Landscapes Forum (GLF) Landscape Leadership Camp 2027 for emerging Environmental Leaders",
    "org": "events.globallandscapesforum.org",
@@ -419,6 +446,18 @@
  ],
  "renovados": {},
  "recusados": {
+  "https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://opportunitiesforyouth.org/2026/12/30/tech-supply-chain-fellowship-2027-applications-open-for-african-women-and-non-binary-people-to-receive-1500-stipend-through-a-12-week-virtual-programme/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
+  "https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/": {
+   "dia": "2026-12-30",
+   "vezes": 1
+  },
   "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/": {
    "dia": "2026-12-30",
    "vezes": 1
