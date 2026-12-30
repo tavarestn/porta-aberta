@@ -1,0 +1,30 @@
+name: Suggest a program (English version)
+description: Know a grant, scholarship or prize that pays people? Send the official link.
+title: "Suggestion: "
+labels: [sugestao]
+body:
+  - type: input
+    id: link
+    attributes: {label: Official link, placeholder: "https://"}
+    validations: {required: true}
+  - type: input
+    id: name
+    attributes: {label: Program name}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Project money, Scholarship, Fellowship, Paid internship, Travel paid, Prize]
+    validations: {required: true}
+  - type: input
+    id: deadline
+    attributes: {label: Deadline, placeholder: "Jan 31, 2027 or open all year"}
+  - type: textarea
+    id: who
+    attributes: {label: Who can apply and what they get}
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Confirmation
+      options: [{label: The official page states the money or benefit, required: true}, {label: It does not charge an application fee, required: true}]

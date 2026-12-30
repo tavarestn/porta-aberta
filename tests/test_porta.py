@@ -149,3 +149,137 @@ def test_fontes_validas():
     import tomllib
     fs = tomllib.loads((RAIZ / "fontes.toml").read_text("utf-8"))["fonte"]
     assert all(f["feed"].startswith("https://") and f["idioma"] in ("pt", "en") for f in fs)
+
+
+# ---------- cidade e modalidade dos estágios ----------
+from porta_aberta import lugares, oficial, paginas  # noqa: E402
+
+
+@pytest.mark.parametrize("titulo,linhas,cidades,modo", [
+    ("Estágio X", [("Local", "São Paulo, presencial ou híbrido conforme a vaga")], ["São Paulo, SP"], ["hibrido", "presencial"]),
+    ("Estágio X", [("Cidades", "São Paulo, Santos e Andradina (SP) e Três Lagoas (MS)"), ("Duração", "12 meses, presencial")],
+     ["São Paulo, SP", "Santos, SP", "Andradina, SP", "Três Lagoas, MS"], ["presencial"]),
+    ("Aprendiz em Campinas", [("Local", "Presencial em Campinas, para quem mora em Campinas, Hortolândia ou Sumaré")], ["Campinas, SP"], ["presencial"]),
+    ("Estágio em QA", [("Formato", "Quem mora em Belo Horizonte e região faz 3 dias presenciais e 2 em home office")], ["Belo Horizonte, MG"], ["hibrido"]),
+    ("Valgroup abre estágio em Lorena", [], ["Lorena, SP"], []),
+    ("Estágio em dados", [("Local", "100% remoto, de qualquer lugar do Brasil")], [], ["remoto"]),
+    ("Estágio em dados", [("Modelo", "Presencial, sem home office"), ("Local", "Recife")], ["Recife, PE"], ["presencial"]),
+])
+def test_lugar_do_estagio(titulo, linhas, cidades, modo):
+    assert lugares.do_estagio(titulo, linhas, "") == (cidades, modo)
+
+
+def test_nome_repetido_em_varios_estados_fica_sem_uf():
+    assert lugares.achar("Vaga em Bom Jesus da Lapa") == ["Bom Jesus da Lapa, BA"]
+    assert lugares.achar("Vaga em São Domingos") == ["São Domingos"]
+    assert lugares.achar("Vaga em São Domingos (GO)") == ["São Domingos, GO"]
+
+
+PAGINA = b"<article><table><tr><td>Local</td><td>Recife, h&iacute;brido</td></tr><tr><td>Prazo</td><td>Inscri&ccedil;&otilde;es at&eacute; 20 de janeiro de 2027</td></tr></table></article>"
+
+
+def test_detalhar_le_uma_vez_so_e_guarda():
+    o = {"id": "1", "tipo": "estagio", "titulo": "Estágio Y", "link": "https://ex.org/y", "prazo": None, "lista": False, "publicado": "2026-12-28", "achado": "2026-12-28"}
+    pedidos = []
+    abrir = lambda u: pedidos.append(u) or PAGINA.decode()  # noqa: E731
+    assert base.detalhar([o], HOJE, abrir) == 1
+    assert (o["cidades"], o["modo"], o["prazo"]) == (["Recife, PE"], ["hibrido"], "2027-01-20")
+    assert base.detalhar([o], HOJE, abrir) == 0 and len(pedidos) == 1
+    novo = {k: v for k, v in o.items() if k not in ("cidades", "modo")} | {"prazo": None}
+    assert base.juntar([o], [novo], HOJE)[0][0]["cidades"] == ["Recife, PE"]
+    assert base.juntar([o], [novo], HOJE)[0][0]["prazo"] == "2027-01-20"
+
+
+def test_pagina_que_nao_abre_e_tentada_de_novo():
+    o = {"id": "1", "tipo": "estagio", "titulo": "Estágio Y", "link": "https://ex.org/y", "prazo": None, "lista": False, "publicado": None, "achado": "2026-12-28"}
+    base.detalhar([o], HOJE, lambda u: None)
+    assert "cidades" not in o
+
+
+def test_respeita_robots():
+    paginas._ROBOS.clear()
+    web = {"https://fechado.org/robots.txt": b"User-agent: *\nDisallow: /", "https://fechado.org/a": b"x"}
+    assert paginas.abrir("https://fechado.org/a", web.__getitem__, 0) is None
+    paginas._ROBOS.clear()
+
+
+# ---------- versão global, só com página oficial ----------
+@pytest.mark.parametrize("texto,ok", [
+    ("Applications close January 31, 2027.", True), ("by 31st January 2027", True), ("Jan 31, 2027", True), ("deadline 2027-01-31", True),
+    ("January 31, 2026", False), ("131 January 2027", False), ("January 3, 2027", False),
+])
+def test_data_na_pagina_oficial(texto, ok):
+    assert oficial.tem_data(texto, date(2027, 1, 31)) is ok
+
+
+def test_trecho_aguenta_tag_no_meio_e_aspas():
+    assert oficial.tem_tudo("Next deadline: January 3 rd 2027", ["January 3rd 2027"])
+    assert not oficial.tem_tudo("Next deadline: April 1 2027", ["January 3rd 2027"])
+    assert not oficial.tem_tudo("qualquer coisa", [])
+
+
+def mundo(tmp_path, paginas_web, mao=()):
+    paginas._ROBOS.clear()
+    (tmp_path / "data").mkdir(exist_ok=True)
+    (tmp_path / "data/global.json").write_text(json.dumps(list(mao)), "utf-8")
+
+    def baixar(u):
+        if u not in paginas_web:
+            raise OSError("fora do ar")
+        return paginas_web[u].encode()
+    return lambda itens, hoje: oficial.atualizar(tmp_path, itens, hoje, baixar, 0)
+
+
+MAO = {"id": "x", "title": "X Grant", "org": "X", "url": "https://x.org/grant", "kind": "project", "gives": "US$1", "who": "Anyone", "where": "worldwide", "for": [],
+       "deadline": "2027-02-01", "evidence": ["February 1, 2027", "$5,000"]}
+
+
+def test_item_da_lista_precisa_estar_na_pagina_oficial(tmp_path):
+    web = {"https://x.org/grant": "<p>Deadline: February 1, 2027. We give $5,000.</p>"}
+    roda = mundo(tmp_path, web, [MAO])
+    r = roda([], HOJE)
+    assert [o["id"] for o in r["opportunities"]] == ["x"] and r["opportunities"][0]["verified"] == "2026-12-29"
+    assert "evidence" not in r["opportunities"][0]
+    web.clear()                                             # site fora do ar: fica até 7 dias
+    assert roda([], date(2027, 1, 4))["total"] == 1
+    assert roda([], date(2027, 1, 6))["total"] == 0
+    web["https://x.org/grant"] = "<p>Applications are closed.</p>"      # página mudou: sai na hora
+    r = roda([], date(2027, 1, 7))
+    assert r["total"] == 0 and "mudou" in r["avisos"][0]
+
+
+def test_vencida_sai(tmp_path):
+    web = {"https://x.org/grant": "Deadline: February 1, 2027. We give $5,000."}
+    assert mundo(tmp_path, web, [MAO])([], date(2027, 2, 2))["total"] == 0
+
+
+def achado(texto_oficial, tmp_path, titulo="Blue Ocean Fellowship 2027 (Fully Funded)", link="https://blueocean.org/apply?utm_source=y"):
+    post = f'<article><p>x</p><a href="https://facebook.com/a">f</a><a href="{link}">Official page</a></article>'
+    web = {"https://feed.org/p": post, "https://blueocean.org/apply": texto_oficial}
+    i = feeds.Item(titulo, "https://feed.org/p", HOJE, [], "Apply now. Deadline: January 31, 2027. Fully funded.")
+    return mundo(tmp_path, web)([(i, {"nome": "Feed", "idioma": "en"})], HOJE)["opportunities"]
+
+
+def test_robo_so_aceita_quando_prazo_e_dinheiro_batem(tmp_path):
+    [o] = achado("Blue Ocean Fellowship. Apply by 31 January 2027. Fellows receive a stipend and travel costs.", tmp_path)
+    assert (o["title"], o["url"], o["kind"], o["how"], o["mentions"]) == ("Blue Ocean Fellowship 2027", "https://blueocean.org/apply", "fellowship", "robot", ["stipend", "travel"])
+
+
+@pytest.mark.parametrize("texto", [
+    "Blue Ocean Fellowship. Apply by 28 February 2027. Fellows receive a stipend.",     # prazo diferente
+    "Blue Ocean Fellowship. Apply by 31 January 2027. Join our community.",             # não fala em dinheiro
+    "Blue Ocean Fellowship. Apply by 31 January 2027. Fellows cover their own travel. Partial travel grants for some.",
+    "Blue Ocean Fellowship. Apply by 31 January 2027. Accommodation in town is easy to find.",
+    "Another thing. Deadline 31 January 2027. Stipend.",                                # outro programa
+])
+def test_robo_recusa(tmp_path, texto):
+    assert achado(texto, tmp_path) == []
+
+
+def test_lista_global_bem_formada():
+    lista = json.loads((RAIZ / "data/global.json").read_text("utf-8"))
+    assert len({o["id"] for o in lista}) == len(lista) >= 30
+    for o in lista:
+        assert o["url"].startswith("https://") and o["evidence"] and o["gives"] and o["who"]
+        assert o["kind"] in {"project", "scholarship", "fellowship", "travel", "internship", "prize"} and o["where"] in {"worldwide", "some"}
+        assert o["deadline"] is None or date.fromisoformat(o["deadline"])

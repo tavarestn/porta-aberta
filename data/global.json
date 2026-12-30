@@ -1,0 +1,749 @@
+[
+ {
+  "id": "psf-grants",
+  "title": "Python event grants",
+  "org": "Python Software Foundation",
+  "url": "https://www.python.org/psf/grants/",
+  "kind": "project",
+  "gives": "Up to US$2,000 for a conference or US$1,500 for a workshop.",
+  "who": "Anyone organizing a Python conference or workshop held from May to September 2027.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-01-04",
+  "evidence": [
+   "January 4, 2027",
+   "capped at $2,000",
+   "capped at $1,500"
+  ]
+ },
+ {
+  "id": "nlnet",
+  "title": "NLnet grants for open technology",
+  "org": "NLnet Foundation",
+  "url": "https://nlnet.nl/propose/",
+  "kind": "project",
+  "gives": "Between €5,000 and €50,000 for a first grant.",
+  "who": "People and groups building open source or open hardware. EU-backed funds ask for a strong European link.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-01-03",
+  "note": "Closes at noon, Central European Time. Read their rules on AI-written proposals first.",
+  "evidence": [
+   "Next deadline: January 3rd 2027",
+   "€ 5 000 and € 50 000",
+   "European dimension"
+  ]
+ },
+ {
+  "id": "rji",
+  "title": "RJI Professional Innovation Fellowships",
+  "org": "Reynolds Journalism Institute, University of Missouri",
+  "url": "https://rjionline.org/about-rji-fellowships/",
+  "kind": "fellowship",
+  "gives": "US$75,000 or US$100,000 to build a free, open tool for newsrooms.",
+  "who": "Journalists, developers and news organizations with a tool or product idea.",
+  "where": "some",
+  "for": [
+   "other"
+  ],
+  "deadline": "2027-01-08",
+  "note": "The page sets no country rule. Ask first if you live outside the US.",
+  "evidence": [
+   "Deadline to apply is January 8, 2027",
+   "$75,000 stipend",
+   "$100,000 stipend"
+  ]
+ },
+ {
+  "id": "mpia",
+  "title": "Astronomy summer internship",
+  "org": "Max Planck Institute for Astronomy, Germany",
+  "url": "https://www.mpia.de/en/careers/internships/summer",
+  "kind": "internship",
+  "gives": "About €1,000 a month after tax, plus help with travel.",
+  "who": "Bachelor and master students from any country. Non-EU bachelor students should read the visa note.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad"
+  ],
+  "deadline": "2027-01-14",
+  "evidence": [
+   "January 14th, 2027",
+   "1000€/month",
+   "anywhere in the world"
+  ]
+ },
+ {
+  "id": "hansen",
+  "title": "Hansen Leadership Institute",
+  "org": "Fred J. Hansen Foundation, San Diego",
+  "url": "https://hansenleadershipinstitute.org/",
+  "kind": "travel",
+  "gives": "Flights, housing and meals for a three-week summer program in California.",
+  "who": "People aged 20 to 25 on July 1, 2027, in college or just graduated. This date is for applicants outside the US; US applicants have until March 15.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad"
+  ],
+  "deadline": "2027-01-15",
+  "evidence": [
+   "January 15th, 2027",
+   "three-week program"
+  ],
+  "extra": [
+   {
+    "url": "https://hansenleadershipinstitute.org/faq/",
+    "evidence": [
+     "fully funded by the Fred J. Hansen Foundation",
+     "20-25 years old on July 1, 2027"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kth",
+  "title": "KTH Scholarship",
+  "org": "KTH Royal Institute of Technology, Sweden",
+  "url": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827",
+  "kind": "scholarship",
+  "gives": "Full tuition for a one or two-year master's.",
+  "who": "Students who pay tuition in Sweden (outside the EU/EEA) and put KTH as first choice.",
+  "where": "worldwide",
+  "for": [
+   "postgrad"
+  ],
+  "deadline": "2027-01-15",
+  "evidence": [
+   "15 January 2027: Application closes",
+   "full tuition fee"
+  ]
+ },
+ {
+  "id": "kuleuven",
+  "title": "Inspiring the Outstanding Scholarship",
+  "org": "KU Leuven, Belgium",
+  "url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+  "kind": "scholarship",
+  "gives": "€13,200 a year for up to two years, and a lower tuition fee.",
+  "who": "Master's applicants of any nationality with excellent grades. One place; the same form covers other KU Leuven scholarships.",
+  "where": "worldwide",
+  "for": [
+   "postgrad"
+  ],
+  "deadline": "2027-01-15",
+  "evidence": [
+   "15 January 2027",
+   "€ 13,200",
+   "All nationalities are eligible"
+  ]
+ },
+ {
+  "id": "si-global",
+  "title": "SI Scholarship for Global Professionals",
+  "org": "Swedish Institute",
+  "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+  "kind": "scholarship",
+  "gives": "Tuition, SEK 12,000 a month and a travel grant for a master's in Sweden.",
+  "who": "Citizens of 34 listed countries, Brazil included, with work and leadership experience.",
+  "where": "some",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-01-15",
+  "note": "January 15 is the university application. The scholarship form opens February 8 to 24.",
+  "evidence": [
+   "15 January 2027",
+   "SEK 12,000",
+   "34 eligible countries"
+  ]
+ },
+ {
+  "id": "reality",
+  "title": "Reality Design Research Fellowship",
+  "org": "reality design lab",
+  "url": "https://reality.design/fellowships",
+  "kind": "fellowship",
+  "gives": "Up to US$5,000 for research and conference travel, plus mentoring.",
+  "who": "Students and artists who want to publish or exhibit work in media art and design.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-01-30",
+  "evidence": [
+   "Jan 30, 2027",
+   "up to $5,000 per fellow"
+  ]
+ },
+ {
+  "id": "mbz",
+  "title": "Species conservation grants",
+  "org": "Mohamed bin Zayed Species Conservation Fund",
+  "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+  "kind": "project",
+  "gives": "Small grants for work on one endangered animal, plant or fungus.",
+  "who": "Conservation workers and students with a species project.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-01-31",
+  "opens": "2027-01-04",
+  "evidence": [
+   "Opens 04/01/27",
+   "Closes 31/01/27",
+   "without discrimination based on region or species"
+  ]
+ },
+ {
+  "id": "radboud",
+  "title": "Radboud Scholarship",
+  "org": "Radboud University, Netherlands",
+  "url": "https://www.ru.nl/en/education/scholarships/radboud-scholarship-programme",
+  "kind": "scholarship",
+  "gives": "Cuts tuition to about €2,771 a year and pays visa and insurance costs.",
+  "who": "Master's applicants with a non-EU/EEA passport and a degree from outside the Netherlands.",
+  "where": "worldwide",
+  "for": [
+   "postgrad"
+  ],
+  "deadline": "2027-01-31",
+  "note": "Living costs are not covered.",
+  "evidence": [
+   "31 January 2027",
+   "€2,771",
+   "non-EU/non-EEA passport"
+  ]
+ },
+ {
+  "id": "acfe",
+  "title": "Ritchie-Jennings Memorial Scholarship",
+  "org": "Association of Certified Fraud Examiners",
+  "url": "https://www.acfe.com/about-the-acfe/acfe-foundation/scholarship",
+  "kind": "scholarship",
+  "gives": "US$2,000 to US$10,000, paid to your university.",
+  "who": "College students in accounting, business, finance, criminal justice or a related field, enrolled through 2027–2028.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad"
+  ],
+  "deadline": "2027-02-01",
+  "evidence": [
+   "Application Deadline - February 1, 2027",
+   "$10,000, $7,500, $5,000 and $2,000"
+  ]
+ },
+ {
+  "id": "amgen-eu",
+  "title": "Amgen Scholars Europe",
+  "org": "Amgen Foundation",
+  "url": "https://amgenscholars.com/europe-programme/",
+  "kind": "internship",
+  "gives": "Paid summer research at a leading European university, with housing or travel support that varies by host.",
+  "who": "Undergraduates enrolled at a university in Europe, in the later years of a bachelor's in science.",
+  "where": "some",
+  "for": [
+   "undergrad"
+  ],
+  "deadline": "2027-02-01",
+  "evidence": [
+   "APPLICATION DEADLINE: 1 February 2027",
+   "undergraduate students"
+  ]
+ },
+ {
+  "id": "wikimedia-rapid",
+  "title": "Wikimedia Rapid Fund",
+  "org": "Wikimedia Foundation",
+  "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+  "kind": "project",
+  "gives": "US$500 to US$5,000 for a project of up to 12 months.",
+  "who": "People and groups active in Wikipedia and its sister projects.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-02-01",
+  "note": "The next round closes April 1, 2027.",
+  "evidence": [
+   "Deadline: February 1, 2027",
+   "500 - 5,000 USD"
+  ]
+ },
+ {
+  "id": "pycon-us",
+  "title": "PyCon US travel grants",
+  "org": "Python Software Foundation",
+  "url": "https://us.pycon.org/2027/attend/travel-grants/",
+  "kind": "travel",
+  "gives": "Help to attend PyCon US in Long Beach, California, May 12 to 16, 2027.",
+  "who": "Anyone who could not go without support.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-02-19",
+  "evidence": [
+   "February 19, 2027: Travel grant applications close",
+   "May 12 - May 16, 2027"
+  ]
+ },
+ {
+  "id": "isoc-research",
+  "title": "Internet research grants",
+  "org": "Internet Society Foundation",
+  "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+  "kind": "project",
+  "gives": "Up to US$200,000 for independent researchers and US$500,000 for institutions.",
+  "who": "Researchers with a master's or PhD and published work, universities and nonprofits.",
+  "where": "worldwide",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-02-25",
+  "opens": "2027-02-02",
+  "evidence": [
+   "Closes 25 February 2027",
+   "US$200,000",
+   "US$500,000"
+  ]
+ },
+ {
+  "id": "jjwbgsp",
+  "title": "Joint Japan/World Bank Graduate Scholarship",
+  "org": "World Bank",
+  "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+  "kind": "scholarship",
+  "gives": "Tuition, a monthly stipend, flights and health insurance for a master's.",
+  "who": "Citizens of developing countries on their list, with a bachelor's from at least 3 years ago and development work experience.",
+  "where": "some",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-02-26",
+  "opens": "2027-01-18",
+  "note": "You need to be admitted to one of the listed programs first. A second window runs March 29 to May 21.",
+  "evidence": [
+   "January 18 to February 26, 2027",
+   "monthly living stipend, round-trip airfare"
+  ]
+ },
+ {
+  "id": "imagine-cup",
+  "title": "Imagine Cup 2027",
+  "org": "Microsoft",
+  "url": "https://imaginecup.microsoft.com/en-us",
+  "kind": "prize",
+  "gives": "US$250,000 for the winner and US$25,000 for the best student startup.",
+  "who": "Startups that can verify their business, with a separate category for student-led ones.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-02-28",
+  "evidence": [
+   "February 28, 2027",
+   "$250K Cash prize for winner",
+   "$25,000 USD"
+  ]
+ },
+ {
+  "id": "boell",
+  "title": "Heinrich Böll Foundation scholarships",
+  "org": "Heinrich Böll Foundation, Germany",
+  "url": "https://www.boell.de/en/scholarships",
+  "kind": "scholarship",
+  "gives": "A scholarship for a master's or PhD in Germany.",
+  "who": "International students and PhD candidates who earned their last degree outside Germany. Developing countries come first.",
+  "where": "worldwide",
+  "for": [
+   "postgrad"
+  ],
+  "deadline": "2027-03-01",
+  "opens": "2027-01-15",
+  "note": "Amounts and field priorities are on the official page.",
+  "evidence": [
+   "15 January 2027 until 1 March 2027",
+   "completed their first degree abroad"
+  ]
+ },
+ {
+  "id": "gsoc",
+  "title": "Google Summer of Code 2027",
+  "org": "Google",
+  "url": "https://developers.google.com/open-source/gsoc/timeline",
+  "kind": "project",
+  "gives": "A stipend to write open source code with a mentor. The amount depends on your country and project size.",
+  "who": "People new to open source, students or not.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": "2027-03-30",
+  "opens": "2027-03-15",
+  "evidence": [
+   "March 15 - 18:00 UTC",
+   "March 30 - 18:00 UTC",
+   "2027 Timeline"
+  ]
+ },
+ {
+  "id": "twente",
+  "title": "University of Twente Scholarship",
+  "org": "University of Twente, Netherlands",
+  "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+  "kind": "scholarship",
+  "gives": "€3,000 to €22,000 for one year.",
+  "who": "Master's applicants from the countries they list.",
+  "where": "some",
+  "for": [
+   "postgrad"
+  ],
+  "deadline": "2027-04-01",
+  "evidence": [
+   "1 April 2027",
+   "€ 3,000 - € 22,000"
+  ]
+ },
+ {
+  "id": "lse-gss",
+  "title": "LSE Graduate Support Scheme",
+  "org": "London School of Economics",
+  "url": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/secure/graduate-support-scheme",
+  "kind": "scholarship",
+  "gives": "£5,000 to £20,000, based on financial need.",
+  "who": "UK and international applicants to taught master's courses at LSE.",
+  "where": "worldwide",
+  "for": [
+   "postgrad"
+  ],
+  "deadline": "2027-04-22",
+  "evidence": [
+   "22 April 2027",
+   "£5,000 to £20,000",
+   "Home and Overseas"
+  ]
+ },
+ {
+  "id": "epfl-ic",
+  "title": "EPFL summer fellowship in computer science",
+  "org": "EPFL, Switzerland",
+  "url": "https://summer.epfl.ch/",
+  "kind": "internship",
+  "gives": "CHF 1,800 a month plus travel costs, for three months.",
+  "who": "Bachelor and master students in computer science, engineering or telecom.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad"
+  ],
+  "deadline": "2027-11-28",
+  "evidence": [
+   "28th November 2027",
+   "CHF 1,800"
+  ]
+ },
+ {
+  "id": "kaust-vsrp",
+  "title": "KAUST research internship",
+  "org": "King Abdullah University of Science and Technology, Saudi Arabia",
+  "url": "https://admissions.kaust.edu.sa/study/internships",
+  "kind": "internship",
+  "gives": "US$1,000 a month, flights and a private room, for 2 to 6 months.",
+  "who": "Students in science and engineering with good English. Recent graduates can apply within a year.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad"
+  ],
+  "deadline": null,
+  "evidence": [
+   "USD $1000 Monthly Stipend",
+   "Airfare to KAUST and back",
+   "All year round"
+  ]
+ },
+ {
+  "id": "thiel",
+  "title": "Thiel Fellowship",
+  "org": "Thiel Foundation",
+  "url": "https://thielfellowship.org/faq/",
+  "kind": "fellowship",
+  "gives": "US$250,000 over two years to build something of your own.",
+  "who": "Anyone aged 22 or younger without a degree. You have to stop college to take it.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "$250,000",
+   "22 or younger",
+   "we accept applications year round"
+  ]
+ },
+ {
+  "id": "floss-fund",
+  "title": "FLOSS/fund",
+  "org": "Zerodha",
+  "url": "https://floss.fund/faq/",
+  "kind": "project",
+  "gives": "US$10,000 to US$100,000 a year for one project.",
+  "who": "Open source projects that people already use, run by individuals or groups.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "up to $100,000 in one year",
+   "minimum of $10,000",
+   "Individuals, projects, groups"
+  ]
+ },
+ {
+  "id": "otf-iff",
+  "title": "Internet Freedom Fund",
+  "org": "Open Technology Fund",
+  "url": "https://www.opentech.fund/funds/internet-freedom-fund/",
+  "kind": "project",
+  "gives": "US$10,000 to US$900,000 for tools and research against online censorship.",
+  "who": "People aged 18 or over and organizations of any nationality, except in countries under US sanctions.",
+  "where": "worldwide",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "rolling basis",
+   "between $10,000 and $900,000",
+   "irrespective of nationality"
+  ]
+ },
+ {
+  "id": "pulitzer-data",
+  "title": "Data journalism grants",
+  "org": "Pulitzer Center",
+  "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/data-journalism-grants",
+  "kind": "project",
+  "gives": "Most awards are between US$10,000 and US$20,000.",
+  "who": "Independent journalists and newsrooms in any country.",
+  "where": "worldwide",
+  "for": [
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "rolling basis",
+   "$10,000-20,000",
+   "journalists around the world"
+  ]
+ },
+ {
+  "id": "pulitzer-ai",
+  "title": "AI reporting grants",
+  "org": "Pulitzer Center",
+  "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
+  "kind": "project",
+  "gives": "Pays the hard costs of a reporting project on artificial intelligence.",
+  "who": "Staff and freelance journalists.",
+  "where": "worldwide",
+  "for": [
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "rolling basis",
+   "Staff and freelance journalists are eligible",
+   "hard costs"
+  ]
+ },
+ {
+  "id": "awesome",
+  "title": "Awesome Foundation grants",
+  "org": "The Awesome Foundation",
+  "url": "https://www.awesomefoundation.org/en",
+  "kind": "project",
+  "gives": "US$1,000 a month per chapter, no strings attached.",
+  "who": "Anyone with an idea. Choose a local chapter or a themed one.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "We award $1,000 grants every month",
+   "no strings attached"
+  ]
+ },
+ {
+  "id": "unitary",
+  "title": "Unitary Foundation microgrants",
+  "org": "Unitary Foundation",
+  "url": "https://unitary.foundation/",
+  "kind": "project",
+  "gives": "US$4,000 in cash for a quantum technology project.",
+  "who": "Anyone building open source software, teaching material or experiments in quantum tech.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "$4k cash grants to quantum tech projects"
+  ]
+ },
+ {
+  "id": "bluedot-rapid",
+  "title": "BlueDot Rapid Grants",
+  "org": "BlueDot Impact",
+  "url": "https://bluedot.org/grants/rapid",
+  "kind": "project",
+  "gives": "Up to US$20,000 for time, compute, tools or research access.",
+  "who": "People working on AI safety or biosecurity, beginners included if the project is clear.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "Up to $20k",
+   "About 15 minutes",
+   "AI safety or biosecurity"
+  ]
+ },
+ {
+  "id": "bluedot-seed",
+  "title": "BlueDot Seed Grants",
+  "org": "BlueDot Impact",
+  "url": "https://bluedot.org/grants/seed",
+  "kind": "project",
+  "gives": "US$20,000 to US$200,000 for the first 6 to 12 months of a new project.",
+  "who": "Founders starting a project on AI safety or biosecurity.",
+  "where": "worldwide",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "$20k–$200k",
+   "6–12 months"
+  ]
+ },
+ {
+  "id": "ea-ai",
+  "title": "Transformative AI Fund",
+  "org": "EA Funds",
+  "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
+  "kind": "project",
+  "gives": "Usually US$10,000 to US$150,000.",
+  "who": "People and new organizations working to reduce risks from advanced AI.",
+  "where": "worldwide",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "We are always open to applications",
+   "$10k-$150k"
+  ]
+ },
+ {
+  "id": "coefficient-career",
+  "title": "Career development and transition funding",
+  "org": "Coefficient Giving",
+  "url": "https://coefficientgiving.org/funds/global-catastrophic-risks-opportunities/career-development-and-transition-funding/",
+  "kind": "fellowship",
+  "gives": "Money for graduate study, unpaid internships, independent study or time to change careers.",
+  "who": "People in any country moving into work on global catastrophic risks.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "rolling basis",
+   "open to applicants in any country"
+  ]
+ },
+ {
+  "id": "clr-fund",
+  "title": "CLR Fund",
+  "org": "Center on Long-Term Risk",
+  "url": "https://longtermrisk.org/grantmaking/",
+  "kind": "project",
+  "gives": "Research grants. Past ones run from US$1,300 to more than US$250,000.",
+  "who": "Individuals and academic groups researching long-term risks from AI.",
+  "where": "worldwide",
+  "for": [
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "rolling basis",
+   "academic institutions or individuals"
+  ]
+ },
+ {
+  "id": "magic-monero",
+  "title": "MAGIC Monero research grants",
+  "org": "MAGIC Grants",
+  "url": "https://donate.magicgrants.org/monero/apply_research",
+  "kind": "project",
+  "gives": "The equivalent of US$5,000 to US$20,000.",
+  "who": "Any capable researcher in privacy and cryptography, with or without a degree.",
+  "where": "worldwide",
+  "for": [
+   "undergrad",
+   "postgrad",
+   "other"
+  ],
+  "deadline": null,
+  "evidence": [
+   "rolling basis",
+   "5,000 to 20,000 USD",
+   "regardless of educational attainment"
+  ]
+ }
+]

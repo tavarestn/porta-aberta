@@ -1,6 +1,6 @@
 [project]
 name = "porta-aberta"
-version = "0.1.0"
+version = "0.2.0"
 description = "Bolsas, cursos, bootcamps e outras oportunidades gratuitas para estudantes, atualizadas todo dia"
 readme = "README.md"
 authors = [{name = "Antonio Tavares"}]

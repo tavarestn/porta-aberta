@@ -8,8 +8,8 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from xml.sax.saxutils import escape
 
-from . import prazos, regras
-from .feeds import Item
+from . import lugares, paginas, prazos, regras
+from .feeds import Item, limpar
 
 SEM_PRAZO_DIAS = 45
 MAX_DIAS_ENTRADA = 60
@@ -57,13 +57,36 @@ def juntar(antigas: list[dict], novas: list[dict], hoje: date) -> tuple[list[dic
     entraram = 0
     for n in novas:
         if n["id"] in mapa:
-            mapa[n["id"]] = {**n, "achado": mapa[n["id"]]["achado"]}
+            velho = mapa[n["id"]]
+            mapa[n["id"]] = {**n, "achado": velho["achado"], **{k: velho[k] for k in ("cidades", "modo") if k in velho}}
+            if not n["prazo"] and velho.get("prazo"):      # prazo que só apareceu dentro da página
+                mapa[n["id"]]["prazo"] = velho["prazo"]
         else:
             mapa[n["id"]] = n
             entraram += 1
     abertas = [o for o in mapa.values() if aberta(o, hoje) and not regras.barrado(o["titulo"])]
     abertas.sort(key=lambda o: (o.get("prazo") or "9999", o["titulo"]))
     return abertas, entraram, len(mapa) - len(abertas)
+
+
+def detalhar(abertas: list[dict], hoje: date, abrir, teto: int = 40) -> int:
+    """Abre a página de cada estágio uma única vez para saber cidade, modalidade e, se faltar, o prazo."""
+    n = 0
+    for o in abertas:
+        if o["tipo"] != "estagio" or "cidades" in o or n >= teto:
+            continue
+        n += 1
+        h = abrir(o["link"])
+        if not h:
+            continue        # tenta de novo amanhã
+        m = paginas.miolo(h)
+        linhas, corpo = paginas.tabela(m), limpar(m)
+        o["cidades"], o["modo"] = lugares.do_estagio(o["titulo"], linhas, corpo)
+        if not o["prazo"] and not o["lista"]:
+            fim, _ = prazos.prazo(o["titulo"], corpo, date.fromisoformat(o["publicado"]) if o["publicado"] else hoje)
+            if fim and fim >= hoje:
+                o["prazo"] = fim.isoformat()
+    return n
 
 
 def curadas(arquivo: Path, hoje: date) -> list[dict]:
@@ -94,13 +117,15 @@ def _json(p: Path, d) -> None:
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 
-def rss(ops: list[dict], quando: str) -> str:
+def rss(ops: list[dict], quando: str, titulo: str = "Porta Aberta", link: str = "https://tavarestn.github.io/porta-aberta/",
+        sobre: str = "Oportunidades gratuitas para estudantes", rotulos: tuple[str, str, str] = ("Prazo", "veja no site", "Fonte")) -> str:
+    prazo, sem, fonte = rotulos
     recentes = sorted(ops, key=lambda o: (o.get("achado") or "", o["titulo"]), reverse=True)[:40]
     itens = "".join(
         f"<item><title>{escape(o['titulo'])}</title><link>{escape(o['link'])}</link><guid isPermaLink=\"false\">{o['id']}</guid>"
-        f"<description>{escape('Prazo: ' + (o['prazo'] or 'veja no site') + '. Fonte: ' + o['fonte'])}</description></item>" for o in recentes)
-    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Porta Aberta</title>'
-            "<link>https://tavarestn.github.io/porta-aberta/</link><description>Oportunidades gratuitas para estudantes</description>"
+        f"<description>{escape(f"{prazo}: {o['prazo'] or sem}. {fonte}: {o['fonte']}")}</description></item>" for o in recentes)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            f"<title>{escape(titulo)}</title><link>{escape(link)}</link><description>{escape(sobre)}</description>"
             f"<lastBuildDate>{escape(quando)}</lastBuildDate>{itens}</channel></rss>\n")
 
 

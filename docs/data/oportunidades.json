@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-30T00:38:27Z",
+ "atualizado": "2026-12-30T01:14:00Z",
  "dia": "2026-12-29",
  "novas": 0,
- "encerradas": 6,
+ "encerradas": 0,
  "fontes": [
   {
    "nome": "Casa do Dev",
@@ -56,7 +56,13 @@
    "publicado": "2026-12-29",
    "prazo": "2026-12-30",
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [
+    "Hortolândia, SP"
+   ],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "ea30fc0f8819",
@@ -84,7 +90,13 @@
    "publicado": "2026-12-27",
    "prazo": "2027-01-03",
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [
+    "Campinas, SP"
+   ],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "2789eb3050bf",
@@ -288,7 +300,14 @@
    "publicado": "2026-12-29",
    "prazo": "2027-01-20",
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [
+    "São Paulo, SP"
+   ],
+   "modo": [
+    "hibrido",
+    "presencial"
+   ]
   },
   {
    "id": "a08c20f15516",
@@ -379,6 +398,25 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "c9b464f32803",
+   "titulo": "Estágio em TI no Tecon Suape paga bolsa de R$ 1.612 em Ipojuca",
+   "link": "https://casado.dev/carreira/estagio-ti-tecon-suape-bolsa-ipojuca-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-28",
+   "prazo": "2027-01-31",
+   "lista": false,
+   "achado": "2026-12-29",
+   "cidades": [
+    "Ipojuca, PE"
+   ],
+   "modo": []
+  },
+  {
    "id": "79f913916d38",
    "titulo": "Estágio na Eldorado Brasil tem 25 vagas e aceita tecnologia até 31 de janeiro",
    "link": "https://casado.dev/carreira/estagio-eldorado-brasil-super-talentos-tecnologia-inscricoes",
@@ -391,7 +429,43 @@
    "publicado": "2026-12-28",
    "prazo": "2027-01-31",
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [
+    "São Paulo, SP",
+    "Santos, SP",
+    "Andradina, SP",
+    "Três Lagoas, MS"
+   ],
+   "modo": [
+    "presencial"
+   ]
+  },
+  {
+   "id": "c6433f54fd54",
+   "titulo": "Estágio na Globo tem perfil de tecnologia, dados e IA em seis capitais",
+   "link": "https://casado.dev/carreira/estagio-globo-tecnologia-dados-ia-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-28",
+   "prazo": "2027-01-31",
+   "lista": false,
+   "achado": "2026-12-29",
+   "cidades": [
+    "Rio de Janeiro, RJ",
+    "São Paulo, SP",
+    "Belo Horizonte, MG",
+    "Brasília, DF",
+    "Recife, PE",
+    "Porto Alegre, RS"
+   ],
+   "modo": [
+    "hibrido",
+    "presencial"
+   ]
   },
   {
    "id": "73ef2025453d",
@@ -490,6 +564,27 @@
    "conferido": "2026-12-29",
    "curada": true,
    "permanente": false
+  },
+  {
+   "id": "70c771ebe7ee",
+   "titulo": "Estágio em TI no CNA paga bolsa de R$ 1.500 no Rio de Janeiro",
+   "link": "https://casado.dev/carreira/estagio-ti-cna-idiomas-bolsa-rio-de-janeiro-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-29",
+   "prazo": "2027-02-20",
+   "lista": false,
+   "achado": "2026-12-29",
+   "cidades": [
+    "Rio de Janeiro, RJ"
+   ],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "445a2f235f05",
@@ -697,37 +792,13 @@
    "publicado": "2026-12-29",
    "prazo": null,
    "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "70c771ebe7ee",
-   "titulo": "Estágio em TI no CNA paga bolsa de R$ 1.500 no Rio de Janeiro",
-   "link": "https://casado.dev/carreira/estagio-ti-cna-idiomas-bolsa-rio-de-janeiro-inscricoes",
-   "fonte": "Casa do Dev",
-   "idioma": "pt",
-   "tipo": "estagio",
-   "nivel": [
-    "graduacao"
+   "achado": "2026-12-29",
+   "cidades": [
+    "Belo Horizonte, MG"
    ],
-   "publicado": "2026-12-29",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "c9b464f32803",
-   "titulo": "Estágio em TI no Tecon Suape paga bolsa de R$ 1.612 em Ipojuca",
-   "link": "https://casado.dev/carreira/estagio-ti-tecon-suape-bolsa-ipojuca-inscricoes",
-   "fonte": "Casa do Dev",
-   "idioma": "pt",
-   "tipo": "estagio",
-   "nivel": [
-    "graduacao"
-   ],
-   "publicado": "2026-12-28",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
+   "modo": [
+    "hibrido"
+   ]
   },
   {
    "id": "4f3188c11f72",
@@ -742,22 +813,13 @@
    "publicado": "2026-12-29",
    "prazo": null,
    "lista": false,
-   "achado": "2026-12-29"
-  },
-  {
-   "id": "c6433f54fd54",
-   "titulo": "Estágio na Globo tem perfil de tecnologia, dados e IA em seis capitais",
-   "link": "https://casado.dev/carreira/estagio-globo-tecnologia-dados-ia-inscricoes",
-   "fonte": "Casa do Dev",
-   "idioma": "pt",
-   "tipo": "estagio",
-   "nivel": [
-    "graduacao"
+   "achado": "2026-12-29",
+   "cidades": [
+    "Brasília, DF"
    ],
-   "publicado": "2026-12-28",
-   "prazo": null,
-   "lista": false,
-   "achado": "2026-12-29"
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "9185e4c1edb0",
@@ -846,7 +908,11 @@
    "publicado": "2026-12-28",
    "prazo": null,
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [
+    "Jaguariúna, SP"
+   ],
+   "modo": []
   },
   {
    "id": "f3b9b9c46d3d",
@@ -934,7 +1000,9 @@
    "publicado": "2026-12-29",
    "prazo": null,
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [],
+   "modo": []
   },
   {
    "id": "1e8eb6de965d",
@@ -1010,7 +1078,13 @@
    "publicado": "2026-12-29",
    "prazo": null,
    "lista": false,
-   "achado": "2026-12-29"
+   "achado": "2026-12-29",
+   "cidades": [
+    "Lorena, SP"
+   ],
+   "modo": [
+    "presencial"
+   ]
   },
   {
    "id": "e2ce7def4518",
