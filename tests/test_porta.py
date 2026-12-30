@@ -27,6 +27,7 @@ def rss(*itens, quebrado=False):
     ("Inscrições até 9/1.", date(2027, 1, 9)),
     ("Deadline: January 31, 2027. Applications are open.", date(2027, 1, 31)),
     ("Applications close on 31 January 2027.", date(2027, 1, 31)),
+    ("Inscrições para o Sisu estarão abertas de 19 a 23 de janeiro. Lista de espera até 29 de janeiro.", date(2027, 1, 23)),
     ("O curso começa em 10 de março de 2027 e tem 40 horas.", None),
     ("A última edição recebeu inscrições até 10 de maio de 2025.", None),
 ])
@@ -61,6 +62,9 @@ def test_tipo(titulo, tipo):
 
 @pytest.mark.parametrize("titulo,cats", [
     ("O que é o GRE e como a prova funciona", []),
+    ("Concurso de prefeitura tem técnico em TI a R$ 2.432", []),
+    ("What Scholarship Applications Don’t Always Capture", ["America"]),
+    ("Commonwealth Fellowship 2027", ["Fellowships"]),
     ("Cupom de desconto em curso de inglês", []),
     ("Fellowship 2027 for African Professionals", ["Fellowships", "Africa"]),
     ("Health Training 2027", ["Training", "Africa"]),
@@ -68,6 +72,11 @@ def test_tipo(titulo, tipo):
 ])
 def test_fica_de_fora(titulo, cats):
     assert not regras.serve(item(titulo, cats, "inscrições abertas"))
+
+
+def test_concurso_de_redacao_fica():
+    i = item("Concurso de redação para estudantes abre inscrições")
+    assert regras.serve(i) and regras.tipo(i) == "premio"
 
 
 def test_programa_global_fica():

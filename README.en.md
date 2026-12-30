@@ -16,7 +16,7 @@ Made for students in Brazil who miss deadlines because the information is scatte
 4. A hand-made list in [`data/curadas.json`](data/curadas.json) is merged in.
 5. The static site and an RSS feed are rebuilt.
 
-One source going down does not stop the others. Standard-library Python only, with 34 automated tests.
+One source going down does not stop the others. Standard-library Python only, with automated tests.
 
 ## Limits
 

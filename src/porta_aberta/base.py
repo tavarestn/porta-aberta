@@ -61,7 +61,7 @@ def juntar(antigas: list[dict], novas: list[dict], hoje: date) -> tuple[list[dic
         else:
             mapa[n["id"]] = n
             entraram += 1
-    abertas = [o for o in mapa.values() if aberta(o, hoje)]
+    abertas = [o for o in mapa.values() if aberta(o, hoje) and not regras.barrado(o["titulo"])]
     abertas.sort(key=lambda o: (o.get("prazo") or "9999", o["titulo"]))
     return abertas, entraram, len(mapa) - len(abertas)
 

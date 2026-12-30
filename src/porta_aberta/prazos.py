@@ -17,6 +17,8 @@ _DATAS = [
     (re.compile(rf"\b({_M_EN})\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?(?:,?\s+(20\d\d))?\b"), "mda"),
     (re.compile(rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({_M_EN})\.?,?\s+(20\d\d)\b"), "dma"),
 ]
+# "inscrições de 19 a 23 de janeiro": o prazo é o dia 23
+_FAIXA = re.compile(rf"\bde\s+\d{{1,2}}(?:o)?(?:\s+de\s+(?:{_M_PT}))?\s+a\s+(\d{{1,2}})\s+de\s+({_M_PT})(?:\s+de\s+(20\d\d))?\b")
 _ANTES = re.compile(r"(inscri|candidat|prazo|deadline|apply|appl(?:y|ication)|submi|clos|regist|vagas|ate |until|by |before)")
 _ATE = re.compile(r"(ate(?:\s+(?:o\s+)?dia|\s+as\s+\S+\s+de)?|deadline[^.]{0,25}|prazo[^.]{0,25}|clos(?:e|es|ing)[^.]{0,20}|until|before|\bby)\s*:?\s*$")
 
@@ -56,6 +58,11 @@ def todos(texto: str, base: date) -> list[date]:
             if not _ANTES.search(janela):
                 continue
             d = _monta(tipo, m, base)
+            if d and base - timedelta(days=5) <= d <= base + timedelta(days=500):
+                achados.append((m.start(), d))
+    for m in _FAIXA.finditer(t):
+        if re.search(r"inscri|candidat", t[max(0, m.start() - 70):m.start()]):
+            d = _monta("dma", m, base)
             if d and base - timedelta(days=5) <= d <= base + timedelta(days=500):
                 achados.append((m.start(), d))
     achados.sort()

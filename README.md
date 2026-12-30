@@ -31,7 +31,7 @@ Para quem estuda e perde prazo porque a informação está espalhada em dezenas 
 4. A lista feita à mão, em [`data/curadas.json`](data/curadas.json), entra junto.
 5. O site é publicado de novo, e o [`feed.xml`](docs/feed.xml) também, para quem usa leitor de RSS.
 
-Se uma fonte sai do ar, as outras continuam. São 34 testes automáticos, sem nenhuma dependência além do Python.
+Se uma fonte sai do ar, as outras continuam. O código tem testes automáticos e não depende de nada além do Python.
 
 ## Limites
 

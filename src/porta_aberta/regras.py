@@ -23,11 +23,13 @@ _RX = {k: re.compile(v) for k, v in TIPOS.items()}
 SINAL = re.compile(r"inscri|\bvagas?\b|gratuit|de graca|\bbolsas?\b|selec(?:ao|iona)|\babre\b|abert[ao]s?|\bpagas?\b|tudo pago|apply|application|deadline|fully.funded|\bfree\b|\bopen\b|\bgrant|scholarship|fellowship|\bprize|\baward|internship")
 FORA = re.compile(
     r"\bcupom|sorteio|desconto|black friday|mentoria|gabarito|resultado|\brecurso\b|como estudar|o que e\b|quanto custa|quais ferramentas|"
-    r"historia de|por que uma?|\bcreche|\benamed\b|\brevalida\b|dicas|melhores universidades|vestibular: veja|encerrad")
+    r"historia de|por que uma?|\bcreche|\benamed\b|\brevalida\b|dicas|\bguia (?:pratico|para|completo)|^(?:what|how|why)\b|melhores universidades|vestibular: veja|encerrad")
+# concurso público de cargo não é prêmio de estudante; concurso de redação, artigo, foto etc. fica
+CARGO = re.compile(r"\bconcursos?\b(?!.*(?:redacao|artigo|foto|video|ideia|inovac|monografia|cultural|desenho|literari|poesia|ciencia|startup))")
 # vagas para grupos de fora do Brasil
 RESTRITO = re.compile(
     r"\bafrican?s?\b|nigeri|kenya|ghana|\buganda|south africa|\bu\.?s\.? (?:high|students|citizens)|\bcanad(?:a|ian)\b|\bindia(?:n)?\b|pakistan|bangladesh|"
-    r"\bukrain|\bbipoc\b|\bafrica\b|\basean\b|\bcaribbean only|west africa|\bmena\b|\barab\b|\basia[- ]pacific\b")
+    r"\bukrain|\bbipoc\b|\bafrica\b|\basean\b|\bcaribbean only|west africa|\bnorth america\b|\bcommonwealth\b|\busa program\b|\bmena\b|\barab\b|\basia[- ]pacific\b")
 AMERICAS = re.compile(r"\bamerica\b|latin|\bglobal\b|\bbrazil|\bbrasil|worldwide|international|south america|qualquer pais|all nationalities")
 
 NIVEIS = {
@@ -49,13 +51,17 @@ def tipo(item: Item) -> str | None:
     return melhor
 
 
+def barrado(titulo: str) -> bool:
+    """Vale também para o que já estava na lista: melhorar uma regra limpa o passado."""
+    t = normal(titulo)
+    return bool(FORA.search(t) or CARGO.search(t) or RESTRITO.search(t))
+
+
 def serve(item: Item) -> bool:
     t = normal(item.titulo)
-    if FORA.search(t) or not SINAL.search(t + " " + normal(item.texto[:400])):
+    if barrado(item.titulo) or not SINAL.search(t + " " + normal(item.texto[:400])):
         return False
     cats = normal(" | ".join(item.categorias))
-    if RESTRITO.search(t):
-        return False
     return not (RESTRITO.search(cats) and not AMERICAS.search(cats + " " + t))
 
 
