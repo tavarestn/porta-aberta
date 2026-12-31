@@ -25,7 +25,7 @@ Para quem estuda e perde prazo porque a informação está espalhada em dezenas 
 
 ## Como funciona
 
-1. Todo dia, às 5h41 e às 17h23 de Brasília, o GitHub lê os feeds públicos (RSS) listados em [`fontes.toml`](fontes.toml).
+1. Todo dia, às 5h17 e às 16h49 de Brasília (pode atrasar algumas horas), o GitHub lê os feeds públicos (RSS) listados em [`fontes.toml`](fontes.toml).
 2. Regras simples separam o que é oportunidade, definem o tipo e procuram o prazo no texto.
 3. O que venceu sai. O que não tem prazo sai depois de 45 dias.
 4. Nos estágios, o robô abre a página da vaga uma única vez para saber a cidade e se é presencial, híbrido ou remoto. Ele respeita o `robots.txt`.

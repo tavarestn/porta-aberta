@@ -1,8 +1,8 @@
 name: atualização diária
 on:
   schedule:
-    - {cron: "41 8 * * *"}    # 5h41 em Brasília
-    - {cron: "23 20 * * *"}   # 17h23: segunda chance, porque o GitHub às vezes atrasa ou pula um horário
+    - {cron: "17 8 * * *"}    # 5h17 em Brasília
+    - {cron: "49 19 * * *"}   # 16h49: segunda chance, porque o GitHub às vezes atrasa ou pula um horário
   workflow_dispatch:
   push:
     branches: [main]
