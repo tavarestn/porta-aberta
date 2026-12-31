@@ -1,14 +1,14 @@
 {
- "atualizado": "2026-12-30T16:30:16Z",
- "dia": "2026-12-30",
- "novas": 0,
- "encerradas": 0,
+ "atualizado": "2026-12-31T23:35:33Z",
+ "dia": "2026-12-31",
+ "novas": 30,
+ "encerradas": 1,
  "fontes": [
   {
    "nome": "Casa do Dev",
    "ok": true,
    "lidos": 50,
-   "aproveitados": 37
+   "aproveitados": 38
   },
   {
    "nome": "Partiu Intercâmbio",
@@ -30,16 +30,15 @@
   },
   {
    "nome": "Opportunities for Youth",
-   "ok": false,
-   "lidos": 0,
-   "aproveitados": 0,
-   "erro": "HTTPError"
+   "ok": true,
+   "lidos": 10,
+   "aproveitados": 4
   },
   {
    "nome": "Opportunity Desk",
    "ok": true,
    "lidos": 10,
-   "aproveitados": 3
+   "aproveitados": 5
   },
   {
    "nome": "Opportunities for Africans",
@@ -60,29 +59,8 @@
    "aproveitados": 0
   }
  ],
- "total": 79,
+ "total": 108,
  "oportunidades": [
-  {
-   "id": "58e6710b18ad",
-   "titulo": "Estágio na Dell paga R$ 2.150 e fecha em 30 de dezembro",
-   "link": "https://casado.dev/carreira/estagio-dell-compras-dados-hortolandia-bolsa-inscricoes",
-   "fonte": "Casa do Dev",
-   "idioma": "pt",
-   "tipo": "estagio",
-   "nivel": [
-    "graduacao"
-   ],
-   "publicado": "2026-12-29",
-   "prazo": "2026-12-30",
-   "lista": false,
-   "achado": "2026-12-29",
-   "cidades": [
-    "Hortolândia, SP"
-   ],
-   "modo": [
-    "presencial"
-   ]
-  },
   {
    "id": "ea30fc0f8819",
    "titulo": "Ifes Serra tem 30 vagas gratuitas em equipamentos biomédicos",
@@ -144,6 +122,25 @@
    "achado": "2026-12-30"
   },
   {
+   "id": "4cdecf03ed8b",
+   "titulo": "Trainee de IA do PagBank fecha em 5 de janeiro e pede Python e SQL",
+   "link": "https://casado.dev/carreira/trainee-pagbank-ia-inscricoes-python-sql",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-05",
+   "lista": false,
+   "achado": "2026-12-31",
+   "cidades": [
+    "São Paulo, SP"
+   ],
+   "modo": [
+    "hibrido"
+   ]
+  },
+  {
    "id": "7f4ed20315c8",
    "titulo": "Unicamp abre 200 vagas gratuitas em inovação para pós",
    "link": "https://casado.dev/cursos/disciplina-inovacao-gratuita-unicamp-pos-graduacao-inscricoes",
@@ -155,6 +152,32 @@
    "prazo": "2027-01-05",
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "7e0d1d373da5",
+   "titulo": "Belém tem 240 vagas gratuitas em técnico de Desenvolvimento de Sistemas",
+   "link": "https://casado.dev/cursos/curso-tecnico-desenvolvimento-sistemas-belem-sectet-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-06",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "7e4169742d84",
+   "titulo": "SENAI Amazonas abre 2.714 vagas gratuitas com Python em Manaus",
+   "link": "https://casado.dev/cursos/cursos-gratuitos-senai-amazonas-python-manaus-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-06",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "406ff5fdda6e",
@@ -207,6 +230,32 @@
    "achado": "2026-12-30"
   },
   {
+   "id": "f1df4ed08104",
+   "titulo": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,000",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-08",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "85014f983bdc",
+   "titulo": "IFMS tem 120 vagas gratuitas em informática para jovens e adultos",
+   "link": "https://casado.dev/cursos/curso-tecnico-manutencao-suporte-informatica-ifms-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-08",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "2530793ab676",
    "idioma": "pt",
    "nivel": [
@@ -227,6 +276,19 @@
    "permanente": false
   },
   {
+   "id": "ddc2a76e0701",
+   "titulo": "Bolsa de iniciação científica da UFOP paga R$ 1.275 para projeto com Python e IA",
+   "link": "https://casado.dev/carreira/bolsa-iniciacao-cientifica-ufop-python-ia-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-10",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "51c948624eb3",
    "idioma": "pt",
    "nivel": [],
@@ -243,6 +305,35 @@
    "conferido": null,
    "curada": true,
    "permanente": false
+  },
+  {
+   "id": "8b4d4249d5a6",
+   "titulo": "IF Goiano abre 1.182 vagas gratuitas de graduação, com Sistemas de Informação em cinco campi",
+   "link": "https://casado.dev/cursos/if-goiano-graduacao-sistemas-informacao-ia-vagas-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [
+    "medio",
+    "graduacao"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-10",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "a52755deea21",
+   "titulo": "Inatel abre 40 vagas com bolsa de R$ 2 mil para formar projetistas de chips",
+   "link": "https://casado.dev/cursos/inatel-ci-digital-vagas-bolsa-semicondutores-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-10",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "0a1d916d30f0",
@@ -271,6 +362,25 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "3293494e6bda",
+   "titulo": "Estágio no Procon-SP aceita TI e paga bolsa de R$ 938",
+   "link": "https://casado.dev/carreira/estagio-procon-sp-tecnologia-informacao-bolsa-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-11",
+   "lista": false,
+   "achado": "2026-12-31",
+   "cidades": [
+    "São Paulo, SP"
+   ],
+   "modo": []
+  },
+  {
    "id": "0b29c7c9bd9d",
    "titulo": "Matria abre estágio em tecnologia em BH com R$ 3.000 por mês",
    "link": "https://casado.dev/carreira/estagio-matria-raw-talents-tecnologia-belo-horizonte-bolsa-inscricoes",
@@ -290,6 +400,62 @@
    "modo": [
     "hibrido"
    ]
+  },
+  {
+   "id": "8056f05ce669",
+   "titulo": "IFB Ceilândia abre 40 vagas gratuitas em Equipamentos Biomédicos",
+   "link": "https://casado.dev/cursos/curso-tecnico-equipamentos-biomedicos-ifb-ceilandia-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-12",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "88e056fbbc7a",
+   "titulo": "IFSC abre 741 vagas gratuitas em cursos técnicos, com Informática para Internet a distância",
+   "link": "https://casado.dev/cursos/cursos-tecnicos-gratuitos-ifsc-informatica-internet-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [
+    "medio"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-12",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "3b08af2fbe85",
+   "titulo": "Competição do Google no Kaggle paga US$ 150 mil em prêmios",
+   "link": "https://casado.dev/eventos/competicao-google-quantum-kaggle-premio-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "premio",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-13",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "38e8300cf85d",
+   "titulo": "Bolsa de pós-doutorado em IA do SENAI CIMATEC paga R$ 12.570",
+   "link": "https://casado.dev/carreira/bolsa-pos-doutorado-ia-senai-cimatec-fapesp-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [
+    "pos"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-15",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "9b7290f89b7b",
@@ -313,6 +479,19 @@
    ]
   },
   {
+   "id": "30bc6e5e728b",
+   "titulo": "EJN Virtual Media Workshop on Methane Reporting 2027",
+   "link": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
+   "fonte": "Opportunity Desk",
+   "idioma": "en",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-15",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "0955f33c8229",
    "titulo": "HOTMILK PUCPR tem 10 bolsas de pesquisa para graduação em IA",
    "link": "https://casado.dev/carreira/bolsas-pesquisa-graduacao-hotmilk-pucpr-inteligencia-artificial-inscricoes",
@@ -326,6 +505,21 @@
    "prazo": "2027-01-15",
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "25a810482b48",
+   "titulo": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-15",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "51eff05a4654",
@@ -394,6 +588,21 @@
    ]
   },
   {
+   "id": "46bc5fb8a538",
+   "titulo": "IFB abre 30 vagas gratuitas em Sistemas para Internet com nota do Enem",
+   "link": "https://casado.dev/cursos/graduacao-sistemas-para-internet-ifb-enem-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [
+    "medio"
+   ],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-19",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "6851ee086c33",
    "titulo": "Estágio Einstein tem Trilha Tech com bolsa de R$ 2.788 em São Paulo",
    "link": "https://casado.dev/carreira/estagio-einstein-trilha-tech-dados-ia-bolsa-inscricoes",
@@ -457,6 +666,39 @@
    "achado": "2026-12-30"
   },
   {
+   "id": "38a6650f4412",
+   "titulo": "Estágio WEG tem área de TI e inscrições até 22 de janeiro",
+   "link": "https://casado.dev/carreira/estagio-weg-tecnologia-informacao-bolsa-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-22",
+   "lista": false,
+   "achado": "2026-12-31",
+   "cidades": [
+    "Bento Gonçalves, RS",
+    "Betim, MG",
+    "Blumenau, SC",
+    "Guaramirim, SC",
+    "Jaraguá do Sul, SC",
+    "Jundiaí, SP",
+    "Linhares, ES",
+    "Manaus, AM",
+    "São Bernardo do Campo, SP",
+    "São José, SC",
+    "São Paulo, SP",
+    "Sertãozinho"
+   ],
+   "modo": [
+    "presencial",
+    "remoto"
+   ]
+  },
+  {
    "id": "33c64b9b6fda",
    "titulo": "Graduação gratuita em IA e dados na UFCIMG tem 36 vagas pelo SiSU",
    "link": "https://casado.dev/cursos/graduacao-gratuita-ia-ciencia-dados-ufcimg-divinopolis-sisu-inscricoes",
@@ -470,6 +712,21 @@
    "prazo": "2027-01-23",
    "lista": false,
    "achado": "2026-12-30"
+  },
+  {
+   "id": "d5d2f9b8a3c6",
+   "titulo": "Ifes abre 175 vagas de tecnologia pelo SiSU, com 80 só em Sistemas de Informação na Serra",
+   "link": "https://casado.dev/cursos/ifes-sisu-sistemas-informacao-ads-vagas-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-23",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "a43aed3a9c75",
@@ -636,6 +893,40 @@
    ]
   },
   {
+   "id": "b54bab478f86",
+   "titulo": "Facepe abre 80 bolsas de até R$ 9 mil para doutores em Pernambuco",
+   "link": "https://casado.dev/carreira/bolsas-fixacao-pesquisadores-facepe-pernambuco-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-01-31",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "085f04c728a1",
+   "titulo": "Jovem aprendiz na Spread é 100% remoto e pede ensino médio incompleto",
+   "link": "https://casado.dev/carreira/jovem-aprendiz-spread-tecnologia-remoto-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "medio"
+   ],
+   "publicado": "2026-12-30",
+   "prazo": "2027-01-31",
+   "lista": false,
+   "achado": "2026-12-31",
+   "cidades": [
+    "Barueri, SP"
+   ],
+   "modo": [
+    "remoto"
+   ]
+  },
+  {
    "id": "73ef2025453d",
    "titulo": "PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers",
    "link": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
@@ -683,6 +974,19 @@
    "permanente": false
   },
   {
+   "id": "73af4ddb99b0",
+   "titulo": "UFSC abre curso gratuito online de IA para professores, com certificado de 30 horas",
+   "link": "https://casado.dev/cursos/curso-gratuito-ia-professores-ufsc-certificado-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-02-01",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "53077da99269",
    "idioma": "pt",
    "nivel": [
@@ -714,6 +1018,19 @@
    "prazo": "2027-02-12",
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "20446437cb4f",
+   "titulo": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
+   "link": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
+   "fonte": "Opportunity Desk",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [],
+   "publicado": "2026-12-31",
+   "prazo": "2027-02-19",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "fe62c95697fc",
@@ -797,6 +1114,21 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "e81580b53abb",
+   "titulo": "SEARCA Travel Grant Program 2027",
+   "link": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
+   "fonte": "Opportunity Desk",
+   "idioma": "en",
+   "tipo": "evento",
+   "nivel": [
+    "pos"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-02-28",
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "3863124bd327",
    "titulo": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe",
    "link": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
@@ -821,6 +1153,22 @@
    "prazo": "2027-03-15",
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "d99ab0443b01",
+   "titulo": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Students",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [
+    "graduacao",
+    "pos"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": "2027-04-01",
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "024571f56627",
@@ -852,6 +1200,21 @@
    "prazo": "2027-08-31",
    "lista": false,
    "achado": "2026-12-30"
+  },
+  {
+   "id": "eca23c10fcb6",
+   "titulo": "10 Grant Opportunities for NGOs and Businesses in 2027 – December 31, 2027",
+   "link": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+   "fonte": "Opportunity Desk",
+   "idioma": "en",
+   "tipo": "projeto",
+   "nivel": [
+    "pos"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "9f0c64742a59",
@@ -1044,6 +1407,21 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "96c0874046ff",
+   "titulo": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
+   "link": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
+   "fonte": "Opportunity Desk",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [
+    "pos"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "e2f0fd458fa7",
    "idioma": "pt",
    "nivel": [
@@ -1064,6 +1442,19 @@
    "conferido": null,
    "curada": true,
    "permanente": true
+  },
+  {
+   "id": "cc5453efe3b8",
+   "titulo": "Guararema tem cursos gratuitos de Excel, Word e PowerPoint com certificado",
+   "link": "https://casado.dev/cursos/cursos-gratuitos-guararema-excel-word-powerpoint-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "ab052ea45695",
@@ -1213,6 +1604,21 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "a41830baceed",
+   "titulo": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+   "fonte": "Opportunities for Youth",
+   "idioma": "en",
+   "tipo": "bolsa",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2026-12-31",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
    "id": "216f1a7f34ef",
    "titulo": "Organisation for Economic Co-operation and Development (OECD) Internships 2027",
    "link": "https://opportunitydesk.org/2026/12/29/oecd-internships-2027/",
@@ -1289,6 +1695,32 @@
    "prazo": null,
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "33f17b2bee18",
+   "titulo": "USP abre 5 mil vagas gratuitas em IA para saúde e segurança do trabalho",
+   "link": "https://casado.dev/cursos/curso-gratuito-usp-ia-saude-seguranca-trabalho-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-31"
+  },
+  {
+   "id": "2f200bb6f1af",
+   "titulo": "Unifor tem cursos gratuitos de férias com IA e gestão de TI online",
+   "link": "https://casado.dev/cursos/cursos-gratuitos-ferias-unifor-ia-gestao-ti-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2026-12-30",
+   "prazo": null,
+   "lista": false,
+   "achado": "2026-12-31"
   },
   {
    "id": "ad4c88f988f9",

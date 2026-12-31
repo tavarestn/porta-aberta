@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T16:31:39Z",
- "day": "2026-12-30",
- "total": 48,
+ "updated": "2026-12-31T23:38:25Z",
+ "day": "2026-12-31",
+ "total": 50,
  "opportunities": [
   {
    "id": "nlnet",
@@ -22,7 +22,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "psf-grants",
@@ -42,7 +42,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "534761356452",
@@ -65,7 +65,7 @@
    "source": "https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/",
    "found_via": "Opportunities for Africans",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "rji",
@@ -84,7 +84,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "72e2229b96b3",
@@ -105,7 +105,7 @@
    "place": null,
    "from": [],
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "1839d3400544",
@@ -128,7 +128,7 @@
    "source": "https://www.opportunitiesforafricans.com/the-global-landscapes-forum-glf-landscape-leadership-camp-2027/",
    "found_via": "Opportunities for Africans",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "0bb0017f886a",
@@ -152,7 +152,7 @@
    "source": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-phd-studentship-at-university-college-london-ucl-2027-receive-23805-annual-stipend-and-full-tuition-funding-to-research-women-led-urban-food-production-in-india/",
    "found_via": "Opportunities for Youth",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "mpia",
@@ -171,7 +171,30 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "d7b900ca1b81",
+   "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+   "org": "daybook.com",
+   "url": "https://www.daybook.com/job/white-house-fellowships-2027-2028-class-KxgXtt2tn5sFoBAvj",
+   "kind": "fellowship",
+   "mentions": [
+    "stipend",
+    "accommodation"
+   ],
+   "for": [],
+   "where": "some",
+   "from": [
+    "namerica"
+   ],
+   "place": null,
+   "deadline": "2027-01-14",
+   "how": "robot",
+   "source": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+   "found_via": "Opportunities for Youth",
+   "found": "2026-12-31",
+   "verified": "2026-12-31"
   },
   {
    "id": "hansen",
@@ -190,7 +213,7 @@
    "place": "trip",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "kuleuven",
@@ -208,7 +231,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "kth",
@@ -226,7 +249,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "si-global",
@@ -253,7 +276,7 @@
    ],
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "kubecon-eu-travel",
@@ -274,7 +297,7 @@
    "place": "trip",
    "how": "hand",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "reality",
@@ -294,7 +317,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "radboud",
@@ -313,7 +336,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "mbz",
@@ -334,7 +357,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "amgen-eu",
@@ -355,7 +378,7 @@
    ],
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "acfe",
@@ -374,7 +397,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "wikimedia-rapid",
@@ -395,7 +418,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "goodwork-hackathon",
@@ -416,7 +439,30 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
+  },
+  {
+   "id": "04a0239df2d1",
+   "title": "AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France",
+   "org": "challenges-prizes.vivatech.com",
+   "url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
+   "kind": "prize",
+   "mentions": [
+    "travel",
+    "accommodation"
+   ],
+   "for": [],
+   "where": "some",
+   "from": [
+    "africa"
+   ],
+   "place": null,
+   "deadline": "2027-02-10",
+   "how": "robot",
+   "source": "https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech/",
+   "found_via": "Opportunities for Africans",
+   "found": "2026-12-31",
+   "verified": "2026-12-31"
   },
   {
    "id": "pycon-us",
@@ -436,7 +482,7 @@
    "place": "trip",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "isoc-research",
@@ -456,7 +502,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "jjwbgsp",
@@ -485,7 +531,7 @@
    ],
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "imagine-cup",
@@ -505,7 +551,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "21124ac39f16",
@@ -529,7 +575,7 @@
    "source": "https://oyaop.com/opportunity/scholarships-and-fellowships/blue-carbon-scholarship-2027-at-the-university-of-st-andrews-uk-fully-funded/",
    "found_via": "OYA Opportunities",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "boell",
@@ -549,11 +595,11 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "af43c828e51e",
-   "title": "Hyundai Motor Group Scholarship 2027-2028 at SOAS University of London",
+   "title": "Hyundai Motor Group Scholarship 2027–2028 at SOAS University of London, UK | Fully Funded Master’s and PhD Scholarships",
    "org": "soas.ac.uk",
    "url": "https://www.soas.ac.uk/study/student-life/finance/scholarships/hyundai-motor-group-scholarship",
    "kind": "scholarship",
@@ -571,10 +617,10 @@
    "place": null,
    "deadline": "2027-03-05",
    "how": "robot",
-   "source": "https://opportunitydesk.org/2026/12/30/hyundai-motor-group-scholarship-2027-2028/",
-   "found_via": "Opportunity Desk",
-   "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "source": "https://oyaop.com/opportunity/scholarships-and-fellowships/hyundai-motor-group-scholarship-2027-2028-at-soas-university-of-london-uk-fully-funded-masters-and-phd-scholarships/",
+   "found_via": "OYA Opportunities",
+   "found": "2026-12-31",
+   "verified": "2026-12-31"
   },
   {
    "id": "gsoc",
@@ -595,7 +641,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "twente",
@@ -613,7 +659,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "lse-gss",
@@ -631,7 +677,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "epfl-ic",
@@ -650,7 +696,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "pulitzer-ai",
@@ -668,7 +714,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "awesome-disability",
@@ -689,7 +735,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "awesome",
@@ -709,7 +755,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "bluedot-rapid",
@@ -729,7 +775,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "bluedot-seed",
@@ -748,7 +794,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "clr-fund",
@@ -767,7 +813,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "coefficient-career",
@@ -787,7 +833,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "pulitzer-data",
@@ -805,7 +851,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "drivendata",
@@ -826,7 +872,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "floss-fund",
@@ -846,7 +892,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "otf-iff",
@@ -865,7 +911,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "kaust-vsrp",
@@ -884,7 +930,7 @@
    "place": "move",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "magic-monero",
@@ -904,7 +950,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "mlh-fellowship",
@@ -925,7 +971,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-30",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "thiel",
@@ -944,7 +990,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "ea-ai",
@@ -963,7 +1009,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   },
   {
    "id": "unitary",
@@ -983,7 +1029,7 @@
    "place": "home",
    "how": "hand",
    "found": "2026-12-29",
-   "verified": "2026-12-30"
+   "verified": "2026-12-31"
   }
  ]
 }
