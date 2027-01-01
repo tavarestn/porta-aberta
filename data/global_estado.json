@@ -1,317 +1,330 @@
 {
  "vistos": {
   "04a0239df2d1": {
-   "desde": "2026-12-31",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "desde": "2027-01-01",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "0bb0017f886a": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
+   "situacao": "ok"
+  },
+  "11b65e488afd": {
+   "desde": "2027-01-01",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "1839d3400544": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "21124ac39f16": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "534761356452": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "72e2229b96b3": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
+   "situacao": "ok"
+  },
+  "8c45f8336f48": {
+   "desde": "2027-01-01",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "aceebd16baa4": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
+   "tentado": "2027-01-01",
    "visto": "2026-12-29",
    "situacao": "mudou",
    "ruim": "2026-12-30"
   },
   "acfe": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "af43c828e51e": {
    "desde": "2026-12-31",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "amgen-eu": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
+   "tentado": "2027-01-01",
    "visto": "2026-12-31",
-   "situacao": "ok"
+   "situacao": "sem resposta",
+   "ruim": "2027-01-01"
   },
   "awesome": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "awesome-disability": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "bluedot-rapid": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "bluedot-seed": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "boell": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "clr-fund": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "coefficient-career": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "d7b900ca1b81": {
    "desde": "2026-12-31",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "drivendata": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "ea-ai": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "epfl-ic": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "floss-fund": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "goodwork-hackathon": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "gsoc": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "hansen": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "imagine-cup": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "isoc-research": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "jjwbgsp": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "kaust-vsrp": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "kth": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "kubecon-eu-travel": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "kuleuven": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
+   "tentado": "2027-01-01",
    "situacao": "ok",
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   "lse-gss": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "magic-monero": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "mbz": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "mlh-fellowship": {
    "desde": "2026-12-30",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "mpia": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "nlnet": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "otf-iff": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "psf-grants": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "pulitzer-ai": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "pulitzer-data": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "pycon-us": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "radboud": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "reality": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "rji": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "si-global": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "thiel": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "twente": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "unitary": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   },
   "wikimedia-rapid": {
    "desde": "2026-12-29",
-   "tentado": "2026-12-31",
-   "visto": "2026-12-31",
+   "tentado": "2027-01-01",
+   "visto": "2027-01-01",
    "situacao": "ok"
   }
  },
  "achados": [
   {
    "id": "04a0239df2d1",
-   "title": "AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France",
+   "title": "AfricaTech Prize 2027 for African Startups",
    "org": "challenges-prizes.vivatech.com",
    "url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
    "kind": "prize",
@@ -327,8 +340,8 @@
    "place": null,
    "deadline": "2027-02-10",
    "how": "robot",
-   "source": "https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech/",
-   "found_via": "Opportunities for Africans"
+   "source": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+   "found_via": "Opportunity Desk"
   },
   {
    "id": "0bb0017f886a",
@@ -351,6 +364,24 @@
    "how": "robot",
    "source": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-phd-studentship-at-university-college-london-ucl-2027-receive-23805-annual-stipend-and-full-tuition-funding-to-research-women-led-urban-food-production-in-india/",
    "found_via": "Opportunities for Youth"
+  },
+  {
+   "id": "11b65e488afd",
+   "title": "African Skills Hubs Competition 2027",
+   "org": "humana.org",
+   "url": "https://www.humana.org/more/africa-skills-hub-competition?view=apply",
+   "kind": "prize",
+   "mentions": [
+    "grant"
+   ],
+   "for": [],
+   "where": "check",
+   "from": [],
+   "place": null,
+   "deadline": "2027-02-28",
+   "how": "robot",
+   "source": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+   "found_via": "Opportunity Desk"
   },
   {
    "id": "1839d3400544",
@@ -434,6 +465,26 @@
    "found_via": "Opportunities for Youth",
    "place": null,
    "from": []
+  },
+  {
+   "id": "8c45f8336f48",
+   "title": "University of St Andrews Global Fellowship 2027–2028 in the UK | Fully Funded Research Fellowship",
+   "org": "st-andrews.ac.uk",
+   "url": "https://www.st-andrews.ac.uk/research/global-fellowship-scheme/global-fellows/",
+   "kind": "fellowship",
+   "mentions": [
+    "stipend",
+    "travel",
+    "accommodation"
+   ],
+   "for": [],
+   "where": "check",
+   "from": [],
+   "place": "home",
+   "deadline": "2027-03-01",
+   "how": "robot",
+   "source": "https://oyaop.com/opportunity/scholarships-and-fellowships/university-of-st-andrews-global-fellowship-2027-2028-in-the-uk-fully-funded-research-fellowship/",
+   "found_via": "OYA Opportunities"
   },
   {
    "id": "aceebd16baa4",
@@ -521,15 +572,23 @@
    "vezes": 1
   },
   "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/": {
-   "dia": "2026-12-31",
-   "vezes": 1
+   "dia": "2027-01-01",
+   "vezes": 2
   },
   "https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/": {
-   "dia": "2026-12-31",
-   "vezes": 1
+   "dia": "2027-01-01",
+   "vezes": 2
   },
   "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/": {
-   "dia": "2026-12-31",
+   "dia": "2027-01-01",
+   "vezes": 2
+  },
+  "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/": {
+   "dia": "2027-01-01",
+   "vezes": 1
+  },
+  "https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/": {
+   "dia": "2027-01-01",
    "vezes": 1
   },
   "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/": {
@@ -552,49 +611,57 @@
    "dia": "2026-12-31",
    "vezes": 1
   },
+  "https://opportunitydesk.org/2027/01/01/seeding-the-future-global-food-system-challenge-2027/": {
+   "dia": "2027-01-01",
+   "vezes": 1
+  },
   "https://oyaop.com/opportunity/scholarships-and-fellowships/climate-curve-constellations-fellowship-2027-remote-climate-fellowship-and-internship-opportunities/": {
    "dia": "2026-12-31",
    "vezes": 2
   },
   "https://oyaop.com/opportunity/scholarships-and-fellowships/eisenhower-fellowships-2027-innovative-entrepreneurs-program-in-the-usa-international-fellowship/": {
-   "dia": "2026-12-31",
+   "dia": "2027-01-01",
+   "vezes": 2
+  },
+  "https://oyaop.com/opportunity/scholarships-and-fellowships/great-scholarships-2027-2028-in-the-uk-10000-scholarships-for-international-students/": {
+   "dia": "2027-01-01",
    "vezes": 1
   },
   "https://oyaop.com/opportunity/scholarships-and-fellowships/longworth-media-fellowships-by-pulitzer-center/": {
-   "dia": "2026-12-31",
-   "vezes": 2
+   "dia": "2027-01-01",
+   "vezes": 3
   },
   "https://oyaop.com/opportunity/scholarships-and-fellowships/top-20-fully-funded-masters-scholarships-in-germany-for-2027/": {
    "dia": "2026-12-31",
    "vezes": 2
   },
   "https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/": {
-   "dia": "2026-12-31",
-   "vezes": 2
+   "dia": "2027-01-01",
+   "vezes": 3
   },
   "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london/": {
-   "dia": "2026-12-31",
-   "vezes": 2
+   "dia": "2027-01-01",
+   "vezes": 3
   },
   "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme/": {
-   "dia": "2026-12-31",
-   "vezes": 1
+   "dia": "2027-01-01",
+   "vezes": 2
   },
   "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/": {
-   "dia": "2026-12-31",
-   "vezes": 1
+   "dia": "2027-01-01",
+   "vezes": 2
   },
   "https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/": {
-   "dia": "2026-12-31",
-   "vezes": 2
+   "dia": "2027-01-01",
+   "vezes": 3
   },
   "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/": {
    "dia": "2026-12-30",
    "vezes": 1
   },
   "https://www.opportunitiesforafricans.com/unido-ilo-african-skills-hubs-competition-2027/": {
-   "dia": "2026-12-31",
-   "vezes": 1
+   "dia": "2027-01-01",
+   "vezes": 2
   }
  }
 }

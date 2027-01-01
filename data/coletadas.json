@@ -1,18 +1,5 @@
 [
  {
-  "id": "ea30fc0f8819",
-  "titulo": "Ifes Serra tem 30 vagas gratuitas em equipamentos biomédicos",
-  "link": "https://casado.dev/cursos/curso-tecnico-equipamentos-biomedicos-ifes-serra-inscricoes",
-  "fonte": "Casa do Dev",
-  "idioma": "pt",
-  "tipo": "curso",
-  "nivel": [],
-  "publicado": "2026-12-28",
-  "prazo": "2026-12-31",
-  "lista": false,
-  "achado": "2026-12-29"
- },
- {
   "id": "a8ac7b421dde",
   "titulo": "Bosch abre jovem aprendiz em soluções digitais para PcD em Campinas",
   "link": "https://casado.dev/carreira/jovem-aprendiz-bosch-solucoes-digitais-campinas-inscricoes",
@@ -58,6 +45,46 @@
   "prazo": "2027-01-05",
   "lista": false,
   "achado": "2026-12-30"
+ },
+ {
+  "id": "02ac423db6d0",
+  "titulo": "Estágio Shell tem vaga de inovação digital e IA no Rio",
+  "link": "https://casado.dev/carreira/estagio-shell-inovacao-digital-inteligencia-artificial-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-05",
+  "lista": false,
+  "achado": "2027-01-01",
+  "cidades": [
+   "Rio de Janeiro, RJ"
+  ],
+  "modo": [
+   "hibrido"
+  ]
+ },
+ {
+  "id": "4cdecf03ed8b",
+  "titulo": "Trainee de IA do PagBank fecha em 5 de janeiro e pede Python e SQL",
+  "link": "https://casado.dev/carreira/trainee-pagbank-ia-inscricoes-python-sql",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [],
+  "publicado": "2026-12-31",
+  "prazo": "2027-01-05",
+  "lista": false,
+  "achado": "2026-12-31",
+  "cidades": [
+   "São Paulo, SP"
+  ],
+  "modo": [
+   "hibrido"
+  ]
  },
  {
   "id": "7f4ed20315c8",
@@ -112,6 +139,19 @@
   "prazo": "2027-01-07",
   "lista": false,
   "achado": "2026-12-29"
+ },
+ {
+  "id": "aea07de991ed",
+  "titulo": "Ceilândia reabre 60 vagas gratuitas em informática profissional",
+  "link": "https://casado.dev/cursos/curso-gratuito-informatica-profissional-ceilandia-profissionaliza-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-07",
+  "lista": false,
+  "achado": "2027-01-01"
  },
  {
   "id": "1b04543874d2",
@@ -331,6 +371,19 @@
   "achado": "2026-12-31"
  },
  {
+  "id": "850f95d843c2",
+  "titulo": "CETAM abre 5.719 vagas gratuitas com técnico em IA e jogos digitais",
+  "link": "https://casado.dev/cursos/cursos-tecnicos-gratuitos-cetam-inteligencia-artificial-jogos-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "curso",
+  "nivel": [],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-14",
+  "lista": false,
+  "achado": "2027-01-01"
+ },
+ {
   "id": "38e8300cf85d",
   "titulo": "Bolsa de pós-doutorado em IA do SENAI CIMATEC paga R$ 12.570",
   "link": "https://casado.dev/carreira/bolsa-pos-doutorado-ia-senai-cimatec-fapesp-inscricoes",
@@ -423,6 +476,25 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "8b5fe18321d8",
+  "titulo": "Estágio em Jaguari paga até R$ 850 e tem prova online em janeiro",
+  "link": "https://casado.dev/carreira/estagio-jaguari-informatica-tecnologia-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-18",
+  "lista": false,
+  "achado": "2027-01-01",
+  "cidades": [
+   "Jaguari, RS"
+  ],
+  "modo": []
+ },
+ {
   "id": "18c4c1db848b",
   "titulo": "Petrópolis abre 20 vagas gratuitas em operador de computador com certificado Firjan Senai",
   "link": "https://casado.dev/cursos/curso-gratuito-operador-computador-etic-petropolis-inscricoes",
@@ -434,6 +506,23 @@
   "prazo": "2027-01-18",
   "lista": false,
   "achado": "2026-12-29"
+ },
+ {
+  "id": "272da9981bd2",
+  "titulo": "Trainee Samarco paga R$ 10.860 e aceita automação e mecatrônica",
+  "link": "https://casado.dev/carreira/trainee-samarco-automacao-instrumentacao-salario-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-18",
+  "lista": false,
+  "achado": "2027-01-01",
+  "cidades": [
+   "Mariana, MG"
+  ],
+  "modo": []
  },
  {
   "id": "915c2d19b8d7",
@@ -490,6 +579,25 @@
    "hibrido",
    "presencial"
   ]
+ },
+ {
+  "id": "268ebaf2644a",
+  "titulo": "Estágio em Gramado tem 1 vaga de TI e bolsa de até R$ 1.446",
+  "link": "https://casado.dev/carreira/estagio-gramado-tecnologia-informacao-bolsa-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "graduacao"
+  ],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-20",
+  "lista": false,
+  "achado": "2027-01-01",
+  "cidades": [
+   "Gramado, RS"
+  ],
+  "modo": []
  },
  {
   "id": "a08c20f15516",
@@ -659,6 +767,21 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "3a2931b2a7fe",
+  "titulo": "The New York Community Trust 2027 Paid Philanthropy Fellowships: Earn $25 Per Hour Through a One-Year Fellowship in New York, USA",
+  "link": "https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [
+   "pos"
+  ],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-29",
+  "lista": false,
+  "achado": "2027-01-01"
+ },
+ {
   "id": "19f6cf7c26ce",
   "titulo": "Desafio Roblox gratuito recebe jogos de jovens até 31 de janeiro",
   "link": "https://casado.dev/eventos/desafio-expedicao-roblox-jovens-jogos-cultura-brasileira-inscricoes",
@@ -755,6 +878,27 @@
   "achado": "2026-12-31"
  },
  {
+  "id": "085f04c728a1",
+  "titulo": "Jovem aprendiz na Spread é 100% remoto e pede ensino médio incompleto",
+  "link": "https://casado.dev/carreira/jovem-aprendiz-spread-tecnologia-remoto-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [
+   "medio"
+  ],
+  "publicado": "2026-12-30",
+  "prazo": "2027-01-31",
+  "lista": false,
+  "achado": "2026-12-31",
+  "cidades": [
+   "Barueri, SP"
+  ],
+  "modo": [
+   "remoto"
+  ]
+ },
+ {
   "id": "73ef2025453d",
   "titulo": "PRISM AI Safety Research Fellowship 2027: Fully Remote International Research Opportunity for Aspiring AI Researchers",
   "link": "https://opportunitiesforyouth.org/2026/12/29/prism-ai-safety-research-fellowship-2027-fully-remote-international-research-opportunity-for-aspiring-ai-researchers/",
@@ -805,6 +949,19 @@
   "prazo": "2027-02-12",
   "lista": false,
   "achado": "2026-12-29"
+ },
+ {
+  "id": "b13254bdab64",
+  "titulo": "Seeding The Future Global Food System Challenge 2027 ($250,000 prize)",
+  "link": "https://opportunitydesk.org/2027/01/01/seeding-the-future-global-food-system-challenge-2027/",
+  "fonte": "Opportunity Desk",
+  "idioma": "en",
+  "tipo": "premio",
+  "nivel": [],
+  "publicado": "2027-01-01",
+  "prazo": "2027-02-15",
+  "lista": false,
+  "achado": "2027-01-01"
  },
  {
   "id": "51eff05a4654",
@@ -871,6 +1028,19 @@
   "prazo": "2027-02-20",
   "lista": false,
   "achado": "2026-12-29"
+ },
+ {
+  "id": "056079aa5cbb",
+  "titulo": "Baldy Center Fellowship 2027–2028 in the USA: Earn $2,200 Monthly Research Funding at the University at Buffalo – International Scholars Eligible",
+  "link": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+  "fonte": "Opportunities for Youth",
+  "idioma": "en",
+  "tipo": "bolsa",
+  "nivel": [],
+  "publicado": "2027-01-01",
+  "prazo": "2027-02-21",
+  "lista": false,
+  "achado": "2027-01-01"
  },
  {
   "id": "f629be35518c",
@@ -1225,6 +1395,26 @@
   "achado": "2026-12-29"
  },
  {
+  "id": "eb96b6d399a9",
+  "titulo": "Jovem aprendiz de TI no Sicoob Arenito, em Umuarama, pede curso na área",
+  "link": "https://casado.dev/carreira/jovem-aprendiz-ti-sicoob-arenito-umuarama-inscricoes",
+  "fonte": "Casa do Dev",
+  "idioma": "pt",
+  "tipo": "estagio",
+  "nivel": [],
+  "publicado": "2027-01-01",
+  "prazo": "2027-01-07",
+  "lista": false,
+  "achado": "2027-01-01",
+  "cidades": [
+   "Umuarama, PR",
+   "Paraná, RN"
+  ],
+  "modo": [
+   "presencial"
+  ]
+ },
+ {
   "id": "7b0ee1dd18a2",
   "titulo": "Jovem aprendiz em Jaguariúna tem 130 vagas e salário de R$ 1.621",
   "link": "https://casado.dev/carreira/jovem-aprendiz-jaguariuna-multinacional-tecnologia-salario-inscricoes",
@@ -1240,27 +1430,6 @@
    "Jaguariúna, SP"
   ],
   "modo": []
- },
- {
-  "id": "085f04c728a1",
-  "titulo": "Jovem aprendiz na Spread é 100% remoto e pede ensino médio incompleto",
-  "link": "https://casado.dev/carreira/jovem-aprendiz-spread-tecnologia-remoto-inscricoes",
-  "fonte": "Casa do Dev",
-  "idioma": "pt",
-  "tipo": "estagio",
-  "nivel": [
-   "medio"
-  ],
-  "publicado": "2026-12-30",
-  "prazo": "2027-01-31",
-  "lista": false,
-  "achado": "2026-12-31",
-  "cidades": [
-   "Barueri, SP"
-  ],
-  "modo": [
-   "remoto"
-  ]
  },
  {
   "id": "b69850e27bdd",
@@ -1365,25 +1534,6 @@
   "prazo": null,
   "lista": false,
   "achado": "2026-12-29"
- },
- {
-  "id": "4cdecf03ed8b",
-  "titulo": "Trainee de IA do PagBank fecha em 5 de janeiro e pede Python e SQL",
-  "link": "https://casado.dev/carreira/trainee-pagbank-ia-inscricoes-python-sql",
-  "fonte": "Casa do Dev",
-  "idioma": "pt",
-  "tipo": "estagio",
-  "nivel": [],
-  "publicado": "2026-12-31",
-  "prazo": "2027-01-05",
-  "lista": false,
-  "achado": "2026-12-31",
-  "cidades": [
-   "São Paulo, SP"
-  ],
-  "modo": [
-   "hibrido"
-  ]
  },
  {
   "id": "33f17b2bee18",
