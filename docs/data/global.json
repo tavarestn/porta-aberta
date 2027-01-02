@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T16:47:13Z",
+ "updated": "2027-01-02T00:58:28Z",
  "day": "2027-01-01",
- "total": 52,
+ "total": 51,
  "opportunities": [
   {
    "id": "nlnet",
@@ -443,7 +443,7 @@
   },
   {
    "id": "04a0239df2d1",
-   "title": "AfricaTech Prize 2027 for African Startups",
+   "title": "AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France",
    "org": "challenges-prizes.vivatech.com",
    "url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
    "kind": "prize",
@@ -459,8 +459,8 @@
    "place": null,
    "deadline": "2027-02-10",
    "how": "robot",
-   "source": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
-   "found_via": "Opportunity Desk",
+   "source": "https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech/",
+   "found_via": "Opportunities for Africans",
    "found": "2027-01-01",
    "verified": "2027-01-01"
   },
@@ -951,25 +951,6 @@
    ],
    "deadline": null,
    "place": "home",
-   "how": "hand",
-   "found": "2026-12-29",
-   "verified": "2027-01-01"
-  },
-  {
-   "id": "kaust-vsrp",
-   "title": "KAUST research internship",
-   "org": "King Abdullah University of Science and Technology, Saudi Arabia",
-   "url": "https://admissions.kaust.edu.sa/study/internships",
-   "kind": "internship",
-   "gives": "US$1,000 a month, flights and a private room, for 2 to 6 months.",
-   "who": "Students in science and engineering with good English. Recent graduates can apply within a year.",
-   "where": "worldwide",
-   "for": [
-    "undergrad",
-    "postgrad"
-   ],
-   "deadline": null,
-   "place": "move",
    "how": "hand",
    "found": "2026-12-29",
    "verified": "2027-01-01"

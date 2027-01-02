@@ -186,7 +186,8 @@
    "desde": "2026-12-29",
    "tentado": "2027-01-01",
    "visto": "2027-01-01",
-   "situacao": "ok"
+   "situacao": "mudou",
+   "ruim": "2027-01-01"
   },
   "kth": {
    "desde": "2026-12-29",
@@ -324,7 +325,7 @@
  "achados": [
   {
    "id": "04a0239df2d1",
-   "title": "AfricaTech Prize 2027 for African Startups",
+   "title": "AfricaTech Prize 2027 for African Startups to Pitch at VivaTech in Paris, France",
    "org": "challenges-prizes.vivatech.com",
    "url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
    "kind": "prize",
@@ -340,8 +341,8 @@
    "place": null,
    "deadline": "2027-02-10",
    "how": "robot",
-   "source": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
-   "found_via": "Opportunity Desk"
+   "source": "https://www.opportunitiesforafricans.com/africatech-prize-2027-for-african-startups-to-pitch-at-vivatech/",
+   "found_via": "Opportunities for Africans"
   },
   {
    "id": "0bb0017f886a",

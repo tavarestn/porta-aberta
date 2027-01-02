@@ -1,14 +1,14 @@
 {
- "atualizado": "2027-01-01T16:44:47Z",
+ "atualizado": "2027-01-02T00:56:57Z",
  "dia": "2027-01-01",
- "novas": 10,
- "encerradas": 1,
+ "novas": 5,
+ "encerradas": 0,
  "fontes": [
   {
    "nome": "Casa do Dev",
    "ok": true,
    "lidos": 50,
-   "aproveitados": 32
+   "aproveitados": 30
   },
   {
    "nome": "Partiu Intercâmbio",
@@ -60,7 +60,7 @@
    "erro": "HTTPError"
   }
  ],
- "total": 117,
+ "total": 122,
  "oportunidades": [
   {
    "id": "a8ac7b421dde",
@@ -132,7 +132,7 @@
   },
   {
    "id": "4cdecf03ed8b",
-   "titulo": "Trainee de IA do PagBank fecha em 5 de janeiro e pede Python e SQL",
+   "titulo": "Trainee de IA do PagBank encerrou inscrições antes do prazo de 5 de janeiro",
    "link": "https://casado.dev/carreira/trainee-pagbank-ia-inscricoes-python-sql",
    "fonte": "Casa do Dev",
    "idioma": "pt",
@@ -221,6 +221,27 @@
    "prazo": "2027-01-07",
    "lista": false,
    "achado": "2027-01-01"
+  },
+  {
+   "id": "2bb28e54dd0d",
+   "titulo": "Estágio Mondelēz paga até R$ 2.290 e fecha em 7 de janeiro",
+   "link": "https://casado.dev/carreira/estagio-mondelez-servicos-digitais-bolsa-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "estagio",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2027-01-01",
+   "prazo": "2027-01-07",
+   "lista": false,
+   "achado": "2027-01-01",
+   "cidades": [
+    "São Paulo, SP",
+    "Curitiba, PR",
+    "Vitória de Santo Antão, PE"
+   ],
+   "modo": []
   },
   {
    "id": "eb96b6d399a9",
@@ -855,6 +876,21 @@
    "achado": "2026-12-29"
   },
   {
+   "id": "a88008155833",
+   "titulo": "UFRB estreia curso de IA com 50 vagas gratuitas pelo SiSU",
+   "link": "https://casado.dev/cursos/ufrb-sisu-inteligencia-artificial-computacao-vagas-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [
+    "graduacao"
+   ],
+   "publicado": "2027-01-01",
+   "prazo": "2027-01-23",
+   "lista": false,
+   "achado": "2027-01-01"
+  },
+  {
    "id": "b9eb954b3cd8",
    "idioma": "pt",
    "nivel": [],
@@ -1132,6 +1168,21 @@
    "permanente": false
   },
   {
+   "id": "99551ca274b3",
+   "titulo": "Udesc abre mestrado e doutorado em Computação com 7 bolsas",
+   "link": "https://casado.dev/cursos/mestrado-doutorado-computacao-aplicada-udesc-bolsas-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "bolsa",
+   "nivel": [
+    "pos"
+   ],
+   "publicado": "2027-01-01",
+   "prazo": "2027-02-09",
+   "lista": false,
+   "achado": "2027-01-01"
+  },
+  {
    "id": "9ffeb2208fef",
    "titulo": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
    "link": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
@@ -1291,6 +1342,19 @@
    "prazo": "2027-03-01",
    "lista": false,
    "achado": "2026-12-29"
+  },
+  {
+   "id": "2e0d1e278e91",
+   "titulo": "Hackathon JanHacks dá dois meses para estudante criar projeto sem IA",
+   "link": "https://casado.dev/eventos/hackathon-janhacks-estudantes-sem-ia-premios-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "premio",
+   "nivel": [],
+   "publicado": "2027-01-01",
+   "prazo": "2027-03-01",
+   "lista": false,
+   "achado": "2027-01-01"
   },
   {
    "id": "cce07c385c45",
@@ -1465,6 +1529,19 @@
    "prazo": null,
    "lista": false,
    "achado": "2026-12-30"
+  },
+  {
+   "id": "583df8472acc",
+   "titulo": "Cotec abre 43 mil vagas gratuitas em Goiás, com e-commerce e IA",
+   "link": "https://casado.dev/cursos/cursos-gratuitos-cotec-goias-ecommerce-ia-inscricoes",
+   "fonte": "Casa do Dev",
+   "idioma": "pt",
+   "tipo": "curso",
+   "nivel": [],
+   "publicado": "2027-01-01",
+   "prazo": null,
+   "lista": false,
+   "achado": "2027-01-01"
   },
   {
    "id": "32b109216c81",
